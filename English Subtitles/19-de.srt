@@ -1,1340 +1,1332 @@
 1
 00:00:03,200 --> 00:00:09,400
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:12,200 --> 00:00:17,400
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:20,200 --> 00:00:24,200
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:24,200 --> 00:00:28,200
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:28,200 --> 00:00:32,200
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:32,200 --> 00:00:36,200
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:36,200 --> 00:00:40,200
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:40,200 --> 00:00:44,200
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:44,200 --> 00:00:48,200
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:48,200 --> 00:00:52,200
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:52,200 --> 00:01:01,200
-<i>Holadio</i>
+00:00:52,200 --> 00:00:56,400
+[Jodeln]
 
 12
-00:01:01,200 --> 00:01:02,200
-<i>Holadio</i>
+00:01:06,200 --> 00:01:10,200
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:02,200 --> 00:01:06,200
-<i>Holadio</i>
+00:01:10,200 --> 00:01:12,200
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:06,200 --> 00:01:10,200
-<i>Heidi, Heidi,</i>
+00:01:12,200 --> 00:01:14,200
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:10,200 --> 00:01:12,200
-<i>komm doch heim</i>
+00:01:14,200 --> 00:01:19,400
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:12,200 --> 00:01:14,200
-<i>find dein Glück</i>
-
-17
-00:01:14,200 --> 00:01:19,400
-<i>komm doch wieder zurück</i>
-
-18
 00:01:23,060 --> 00:01:25,789
 Am schönen Frühlingstag
 war Tante Dete auf die
 
-19
+17
 00:01:25,789 --> 00:01:28,554
 Alm gestiegen und hatte Heidi mitgenommen.
 
-20
+18
 00:01:28,980 --> 00:01:33,400
 Sie wollte Heidi nach Frankfurt bringen,
 wo diese im Hause des wohlhabenden
 
-21
+19
 00:01:33,400 --> 00:01:36,176
 Kaufmanns Sesemann als
 Spielgefährtin für die
 
-22
+20
 00:01:36,176 --> 00:01:39,460
 gelähmte Tochter Klara
 aufgenommen werden sollte.
 
-23
+21
 00:01:40,040 --> 00:01:42,120
 Heidi wusste nichts von dem Plan.
 
-24
+22
 00:01:42,160 --> 00:01:45,140
 Sie dachte, Frankfurt läge
 irgendwo in der Nähe und
 
-25
+23
 00:01:45,140 --> 00:01:48,320
 sie wäre rechtzeitig wieder
 zum Abendessen zurück.
 
-26
+24
 00:01:50,640 --> 00:01:51,993
 Das ist also Frankfurt.
 
-27
+25
 00:01:52,500 --> 00:01:55,440
 Warte hier, ich muss etwas einkaufen.
 
-28
+26
 00:02:20,790 --> 00:02:21,790
 Oh ja.
 
-29
+27
 00:02:22,770 --> 00:02:24,390
 Hast du weiße Brötchen?
 
-30
+28
 00:02:24,790 --> 00:02:26,230
 Das ist für dich zum Essen.
 
-31
+29
 00:02:26,270 --> 00:02:27,270
 Danke.
 
-32
+30
 00:02:27,510 --> 00:02:28,890
 Und wo sind die Brötchen?
 
-33
+31
 00:02:28,930 --> 00:02:30,310
 Hier kann man keine Brötchen bekommen.
 
-34
+32
 00:02:30,350 --> 00:02:32,090
 Aber du hast es doch gesagt.
 
-35
+33
 00:02:32,250 --> 00:02:33,330
 Nun komm schon.
 
-36
+34
 00:02:33,370 --> 00:02:34,770
 Nein, ich will nach Hause.
 
-37
+35
 00:02:34,810 --> 00:02:37,730
 Großvater hat gesagt, ich soll immer
 zu Hause sein, bevor es dunkel wird.
 
-38
+36
 00:02:37,770 --> 00:02:38,990
 Und es ist bald dunkel.
 
-39
+37
 00:02:39,030 --> 00:02:41,559
 Und ich sage dir, du kommst mit.
 
-40
+38
 00:02:57,110 --> 00:02:58,230
 Wann sind wir denn in Frankfurt?
 
-41
+39
 00:02:58,270 --> 00:02:59,830
 Noch weiter kann es doch gar nicht sein.
 
-42
+40
 00:02:59,870 --> 00:03:01,210
 Mir tun die Füße so weh.
 
-43
+41
 00:03:01,230 --> 00:03:01,730
 Lange nicht.
 
-44
+42
 00:03:01,770 --> 00:03:03,390
 Jetzt sind wir erst einmal in Maienfeld.
 
-45
+43
 00:03:03,430 --> 00:03:05,270
 Wir sind in Maienfeld?
 
-46
+44
 00:03:05,310 --> 00:03:06,310
 Ja.
 
-47
+45
 00:03:08,500 --> 00:03:10,800
 Du hast mich angelogen!
 
-48
+46
 00:03:11,100 --> 00:03:14,806
 Du hast vorhin gesagt,
 ich kann heute Abend wieder zurück sein.
 
-49
+47
 00:03:14,900 --> 00:03:16,900
 Oh, hab ich das wirklich gesagt?
 
-50
+48
 00:03:17,100 --> 00:03:18,640
 Ja, das hast du gesagt.
 
-51
+49
 00:03:18,980 --> 00:03:20,627
 Dann hab ich es eben gesagt.
 
-52
+50
 00:03:20,900 --> 00:03:22,620
 Ich hab mich wohl geirrt, Heidi.
 
-53
+51
 00:03:22,660 --> 00:03:23,860
 Nun bleib nicht dauernd stehen.
 
-54
+52
 00:03:23,900 --> 00:03:27,280
 Aber ich habe auch gesagt,
 Frankfurt ist eine schöne Stadt, die dir gefällt.
 
-55
+53
 00:03:27,320 --> 00:03:28,840
 Und das war keine Lüge.
 
-56
+54
 00:03:28,880 --> 00:03:30,440
 Ich will wieder nach Hause.
 
-57
+55
 00:03:30,480 --> 00:03:31,340
 Ich will in die Berge.
 
-58
+56
 00:03:31,380 --> 00:03:32,880
 Heidi, nein, bleib stehen.
 
-59
+57
 00:03:32,920 --> 00:03:35,000
 Langsam bin ich mit meiner Geduld am Ende.
 
-60
+58
 00:03:35,040 --> 00:03:35,820
 Benimm dich.
 
-61
+59
 00:03:35,860 --> 00:03:38,200
 Wir nehmen einen Zug und
 fahren nach Frankfurt.
 
-62
+60
 00:03:38,240 --> 00:03:39,340
 Nein, ich will nicht.
 
-63
+61
 00:03:39,380 --> 00:03:40,380
 Bleib stehen.
 
-64
+62
 00:03:56,880 --> 00:03:57,960
 Das ist unser Zug, Heidi.
 
-65
+63
 00:03:58,000 --> 00:03:58,980
 Wir müssen uns beeilen.
 
-66
+64
 00:03:59,020 --> 00:03:59,660
 Komm!
 
-67
+65
 00:03:59,700 --> 00:04:01,780
 Nein, ich fahre nicht mit dir in dem Zug.
 
-68
+66
 00:04:01,820 --> 00:04:02,960
 Ach, los jetzt!
 
-69
+67
 00:04:03,300 --> 00:04:06,000
 Nein, Tante Dete, ich will nicht.
 
-70
+68
 00:04:08,200 --> 00:04:11,000
 Hör auf zu schreien.
 
-71
+69
 00:04:16,370 --> 00:04:17,370
 Abfahren!
 
-72
+70
 00:04:29,600 --> 00:04:31,060
 Lass mich los!
 
-73
+71
 00:04:31,100 --> 00:04:33,960
 Der Großvater wartet!
 
-74
+72
 00:04:34,000 --> 00:04:37,600
 Ich will nach Hause!
 
-75
+73
 00:04:37,900 --> 00:04:39,760
 Was sollen denn die Leute denken?
 
-76
+74
 00:04:39,800 --> 00:04:41,080
 Benimm dich endlich!
 
-77
+75
 00:04:41,120 --> 00:04:42,760
 Das ist mir doch ganz egal!
 
-78
+76
 00:04:42,800 --> 00:04:44,859
 Lass mich los, ich will nach Hause!
 
-79
+77
 00:04:45,200 --> 00:04:46,200
 Heidi!
 
-80
+78
 00:06:31,220 --> 00:06:35,120
 Du, Heidi, ich kann mir sehr gut vorstellen,
 dass du jetzt traurig bist.
 
-81
+79
 00:06:35,160 --> 00:06:37,014
 Ich kann dir erklären,
 warum ich das gemacht habe,
 
-82
+80
 00:06:37,014 --> 00:06:38,740
 und vielleicht verstehst du mich dann.
 
-83
+81
 00:06:38,780 --> 00:06:41,721
 Ich möchte, dass du einmal
 glücklich wirst, Heidi.
 
-84
+82
 00:06:45,620 --> 00:06:48,220
 Ich hatte für dich ein
 Käsebrot eingepackt.
 
-85
+83
 00:06:48,220 --> 00:06:49,260
 Du musst doch Hunger haben.
 
-86
+84
 00:06:49,300 --> 00:06:50,829
 Bitte nimm es, ja?
 
-87
+85
 00:06:50,900 --> 00:06:52,200
 Heidi, du musst essen.
 
-88
+86
 00:06:52,240 --> 00:06:53,593
 Die Bahnfahrt ist lang.
 
-89
+87
 00:06:55,990 --> 00:06:58,051
 Und wenn ich jetzt ein paar
 Tage in Frankfurt bleibe
 
-90
+88
 00:06:58,051 --> 00:07:00,470
 und es gefällt mir nicht,
 darf ich dann wieder zurück?
 
-91
+89
 00:07:00,510 --> 00:07:02,270
 Wenn es dir wirklich nicht gefällt.
 
-92
+90
 00:07:02,310 --> 00:07:04,805
 Hast du wenigstens nicht gelogen,
 als du gesagt hast,
 
-93
+91
 00:07:04,805 --> 00:07:07,010
 es gibt da weiße Brötchen
 für die Großmutter?
 
-94
+92
 00:07:07,050 --> 00:07:08,559
 Da, wo ich dich hinbringen werde,
 
-95
+93
 00:07:08,559 --> 00:07:11,912
 gibt es jeden Morgen zum
 Frühstück deine weißen Brötchen.
 
-96
+94
 00:07:13,970 --> 00:07:17,441
 Willst du jetzt nicht doch
 mal in das Käsebrot beißen?
 
-97
+95
 00:07:31,440 --> 00:07:33,900
 Vielleicht ist es in Frankfurt ja
 gar nicht so schlimm, wie du meinst.
 
-98
+96
 00:07:33,940 --> 00:07:35,260
 Vielleicht gefällt es dir ja doch.
 
-99
+97
 00:07:35,300 --> 00:07:39,420
 Du wirst ein eigenes Zimmer haben und jeden
 Tag mit Klara zusammen lernen können.
 
-100
+98
 00:07:39,460 --> 00:07:40,200
 Lesen lernen?
 
-101
+99
 00:07:40,240 --> 00:07:43,100
 Ja, und rechnen und schreiben
 und noch vieles mehr.
 
-102
+100
 00:07:43,140 --> 00:07:48,022
 Ihr habt einen eigenen Lehrer,
 und der bringt euch alles bei, was ihr wissen müsst.
 
-103
+101
 00:09:12,050 --> 00:09:16,050
 Ich weiß, was du denkst,
 aber deine Heidi ist nicht unten in Dörfli.
 
-104
+102
 00:10:00,560 --> 00:10:03,054
 Ich weiß nicht, Brigitte,
 ob wir sie jemals wiedersehen.
 
-105
+103
 00:10:03,054 --> 00:10:05,407
 Vielleicht kommt sie ja nie mehr zurück.
 
-106
+104
 00:10:06,360 --> 00:10:09,301
 Ich wünschte,
 ich könnte es dir sagen, Großmutter.
 
-107
+105
 00:10:45,430 --> 00:10:47,470
 Habt ihr gesehen,
 was er für ein Gesicht macht?
 
-108
+106
 00:10:47,510 --> 00:10:48,510
 Komisch, ich weiß nicht.
 
-109
+107
 00:10:48,510 --> 00:10:50,110
 Er tut mir auf einmal irgendwie leid.
 
-110
+108
 00:10:50,150 --> 00:10:51,650
 Ich kann mir nicht helfen, mir auch.
 
-111
+109
 00:10:51,690 --> 00:10:54,130
 Hoffentlich haben wir
 ihm nicht unrecht getan.
 
-112
+110
 00:10:54,170 --> 00:10:55,930
 Nein, er hat selbst Schuld.
 
-113
+111
 00:10:56,070 --> 00:11:00,510
 Warum haust er auch da oben alleine und
 lässt sie nicht in die Schule gehen, hä?
 
-114
+112
 00:11:00,550 --> 00:11:03,197
 Ja, von dieser Seite
 muss man das wohl sehen.
 
-115
+113
 00:11:03,430 --> 00:11:04,430
 Trotzdem.
 
-116
+114
 00:11:04,930 --> 00:11:06,570
 Sein Gesicht gefällt mir gar nicht.
 
-117
+115
 00:11:06,610 --> 00:11:09,728
 Er soll ja doch wohl sehr
 an dem Kind gehangen haben.
 
-118
+116
 00:12:13,970 --> 00:12:17,430
 Aber mein Kleines, wer wird sich
 denn so aufregen? Ist ja schon gut.
 
-119
+117
 00:12:17,470 --> 00:12:19,705
 Weine doch nicht, mein liebes Kleines.
 
-120
+118
 00:12:20,400 --> 00:12:22,000
 Die ist hier.
 
-121
+119
 00:12:22,900 --> 00:12:23,760
 Da ist sie.
 
-122
+120
 00:12:23,800 --> 00:12:24,800
 Na?
 
-123
+121
 00:12:25,260 --> 00:12:26,580
 Aber ich war...
 
-124
+122
 00:13:09,540 --> 00:13:10,834
 Frankfurt, Endstation!
 
-125
+123
 00:13:21,240 --> 00:13:22,240
 Wir sind da!
 
-126
+124
 00:13:40,690 --> 00:13:41,750
 Warum bleibst du stehen?
 
-127
+125
 00:13:41,790 --> 00:13:44,870
 Bist du wohl doch ein bisschen
 überrascht über Frankfurt, hm?
 
-128
+126
 00:13:44,910 --> 00:13:45,910
 Komm weiter.
 
-129
+127
 00:13:52,240 --> 00:13:54,617
 Nun war Heidi also in Frankfurt,
 in der Stadt,
 
-130
+128
 00:13:54,617 --> 00:13:57,852
 in der sie jetzt gegen
 ihren Willen leben sollte.
 
-131
+129
 00:13:57,920 --> 00:13:59,380
 Tante Dete hatte recht.
 
-132
+130
 00:13:59,460 --> 00:14:01,420
 Heidi war wirklich überrascht.
 
-133
+131
 00:14:01,460 --> 00:14:05,110
 Nie im Leben hätte sie geglaubt,
 dass es in einer einzigen
 
-134
+132
 00:14:05,110 --> 00:14:08,520
 Stadt so viele große und
 hohe Häuser geben könnte.
 
-135
+133
 00:14:08,860 --> 00:14:11,476
 Mit offenem Mund und
 aufgerissenen Augen ging
 
-136
+134
 00:14:11,476 --> 00:14:14,560
 Heidi durch die Straßen
 und schaute sich alles an.
 
-137
+135
 00:14:14,600 --> 00:14:19,500
 Und immer wieder fragte sie sich: Gefällt
 es mir nun, oder gefällt es mir nicht?
 
-138
+136
 00:14:19,830 --> 00:14:23,654
 Möchte ich nun hierbleiben,
 oder möchte ich sofort wieder zurück?
 
-139
+137
 00:14:26,290 --> 00:14:29,551
 Aber noch bevor sie mit Tante
 Dete am Hause der Familie
 
-140
+138
 00:14:29,551 --> 00:14:33,190
 Sesemann angekommen war,
 wusste Heidi, sie wollte zurück.
 
-141
+139
 00:14:33,610 --> 00:14:37,786
 Gleich morgen früh wollte sie in den
 Zug steigen und nach Hause fahren.
 
-142
+140
 00:14:38,410 --> 00:14:41,536
 Während Heidi durch die
 Straßen Frankfurts ging,
 
-143
+141
 00:14:41,536 --> 00:14:43,750
 wartete Klara Sesemann ungeduldig
 
-144
+142
 00:14:43,750 --> 00:14:48,691
 auf die Ankunft des kleinen Mädchens,
 das ihr in Zukunft die Zeit vertreiben sollte.
 
-145
+143
 00:14:49,150 --> 00:14:52,510
 Klara war die einzige Tochter
 des Kaufmanns Sesemann.
 
-146
+144
 00:14:53,240 --> 00:14:57,260
 Sie war sehr krank und musste den
 ganzen Tag im Rollstuhl sitzen.
 
-147
+145
 00:14:58,140 --> 00:14:59,680
 Es dauert so lange.
 
-148
+146
 00:14:59,720 --> 00:15:01,420
 Die Zeit will und will nicht vergehen.
 
-149
+147
 00:15:01,460 --> 00:15:03,040
 Vielleicht ist die Uhr stehen geblieben.
 
-150
+148
 00:15:03,080 --> 00:15:05,280
 Sie müssten doch schon längst hier sein.
 
-151
+149
 00:15:05,320 --> 00:15:07,020
 Ich verstehe das nicht.
 
-152
+150
 00:15:08,480 --> 00:15:12,280
 Klara, Klara, langsam kommst du mir
 vor wie eine zerbrochene Spieluhr.
 
-153
+151
 00:15:12,320 --> 00:15:14,000
 Du sagst dauernd dasselbe.
 
-154
+152
 00:15:14,000 --> 00:15:16,294
 Fällt dir denn gar nichts Neues ein?
 
-155
+153
 00:15:17,620 --> 00:15:18,620
 Nein.
 
-156
+154
 00:15:42,130 --> 00:15:44,202
 Ich will nicht aufdringlich sein,
 aber ob ich das
 
-157
+155
 00:15:44,202 --> 00:15:46,410
 Fräulein Rottenmeier noch
 so spät stören kann?
 
-158
+156
 00:15:46,450 --> 00:15:47,950
 Ich habe keine Ahnung.
 
-159
+157
 00:15:48,150 --> 00:15:51,310
 Ich hatte Fräulein Rottenmeier versprochen,
 mit dem Kind vorbeizukommen.
 
-160
+158
 00:15:51,350 --> 00:15:54,232
 Wissen Sie,
 ob sie zu Hause ist heute Nachmittag?
 
-161
+159
 00:15:54,590 --> 00:15:59,130
 Dann klingeln Sie doch dem Sebastian,
 der ist bestimmt da, der weiß genau Bescheid.
 
-162
+160
 00:15:59,170 --> 00:16:00,464
 Ja, wenn Sie meinen.
 
-163
+161
 00:16:00,850 --> 00:16:01,850
 Danke.
 
-164
+162
 00:16:12,520 --> 00:16:14,240
 Heidi, komm, was ist denn?
 
-165
+163
 00:16:16,760 --> 00:16:17,760
 Hast du Angst?
 
-166
+164
 00:16:18,620 --> 00:16:21,360
 Du kommst ja aus dem Staunen
 gar nicht mehr raus.
 
-167
+165
 00:16:21,400 --> 00:16:25,100
 Die Familie Sesemann ist eine der
 reichsten Familien hier in Frankfurt.
 
-168
+166
 00:16:25,140 --> 00:16:27,000
 Dir wird es bestimmt gefallen.
 
-169
+167
 00:16:27,040 --> 00:16:28,120
 Sie sind sehr nett.
 
-170
+168
 00:16:28,160 --> 00:16:29,689
 Hier soll ich bleiben?
 
-171
+169
 00:16:33,940 --> 00:16:35,440
 Womit kann ich dienen?
 
-172
+170
 00:16:35,480 --> 00:16:37,320
 Ich möchte Fräulein Rottenmeier sprechen.
 
-173
+171
 00:16:37,360 --> 00:16:39,242
 Wissen Sie, ob sie zu Hause ist?
 
-174
+172
 00:16:42,610 --> 00:16:44,630
 Das ist schwer zu beantworten.
 
-175
+173
 00:16:44,670 --> 00:16:45,670
 Wieso?
 
-176
+174
 00:16:46,910 --> 00:16:51,557
 Bedauerlicherweise müssen Sie noch einmal
 klingeln und Fräulein Tinette fragen.
 
-177
+175
 00:17:01,300 --> 00:17:03,160
 Ja, bitte schön, was wünschen, Madame?
 
-178
+176
 00:17:03,200 --> 00:17:05,360
 Ich möchte gern Fräulein
 Rottenmeier sprechen.
 
-179
+177
 00:17:05,400 --> 00:17:06,600
 Mein Name ist Dete.
 
-180
+178
 00:17:06,640 --> 00:17:08,390
 Ich bin mit Fräulein
 Rottenmeier verabredet,
 
-181
+179
 00:17:08,390 --> 00:17:10,860
 wenn Sie ihr bitte sagen, dass ich da bin.
 
-182
+180
 00:17:11,160 --> 00:17:12,160
 Na gut.
 
-183
+181
 00:17:14,550 --> 00:17:15,550
 Oh!
 
-184
+182
 00:17:17,070 --> 00:17:18,950
 Lass uns wieder nach Hause fahren.
 
-185
+183
 00:17:18,990 --> 00:17:20,510
 Rede doch kein dummes Zeug.
 
-186
+184
 00:17:20,510 --> 00:17:21,430
 Wir können nicht zurück.
 
-187
+185
 00:17:21,470 --> 00:17:23,470
 Begreif das doch endlich mal.
 
-188
+186
 00:17:25,170 --> 00:17:26,390
 Sie werden erwartet.
 
-189
+187
 00:17:26,790 --> 00:17:29,290
 Oh, danke schön,
 das ist sehr freundlich von Ihnen.
 
-190
+188
 00:17:29,330 --> 00:17:32,036
 So, geh, Heidi, und benimm dich, ja?
 
-191
+189
 00:17:34,260 --> 00:17:37,720
 Sei immer schön höflich, und wenn man dich fragt,
 dann antwortest du, und wenn du
 
-192
+190
 00:17:37,720 --> 00:17:42,014
 Guten Tag sagst, dann machst du einen Knicks,
 und bohr nicht in der Nase.
 
-193
+191
 00:18:09,400 --> 00:18:10,635
 Fräulein Dete ist da.
 
-194
+192
 00:18:12,400 --> 00:18:13,400
 Aha!
 
-195
+193
 00:18:23,000 --> 00:18:24,080
 Da sind wir also!
 
-196
+194
 00:18:26,070 --> 00:18:27,070
 Ja.
 
-197
+195
 00:18:28,560 --> 00:18:29,860
 Das ist Heidi, meine Nichte.
 
-198
+196
 00:18:29,900 --> 00:18:30,900
 Guten Tag.
 
-199
+197
 00:18:31,000 --> 00:18:32,420
 Ich habe Ihnen ja von ihr erzählt.
 
-200
+198
 00:18:32,420 --> 00:18:34,596
 Wir sind gerade eben erst angekommen.
 
-201
+199
 00:18:40,530 --> 00:18:41,530
 Aha!
 
-202
+200
 00:18:49,560 --> 00:18:50,972
 Wohin starrst du?
 
-203
+201
 00:18:51,420 --> 00:18:55,200
 Nun steh doch nicht rum wie angenagelt,
 sag irgendetwas.
 
-204
+202
 00:18:55,240 --> 00:18:57,320
 Sie schweigen, hier redet nur einer.
 
-205
+203
 00:18:57,360 --> 00:18:58,740
 Ja, natürlich, Verzeihung.
 
-206
+204
 00:18:58,780 --> 00:19:02,400
 Wenn du zufälligerweise sprechen kannst,
 darfst du mir sagen, wie du heißt.
 
-207
+205
 00:19:02,440 --> 00:19:03,440
 Heidi.
 
-208
+206
 00:19:03,940 --> 00:19:05,587
 Erbarmung, was für ein Name!
 
-209
+207
 00:19:06,060 --> 00:19:07,800
 Das ist doch nicht dein richtiger Name.
 
-210
+208
 00:19:07,840 --> 00:19:09,880
 Auf welchen Namen bist
 du denn getauft worden?
 
-211
+209
 00:19:09,920 --> 00:19:12,660
 Und wenn das Fräulein nicht zu bequem ist,
 dann hat es vielleicht
 
-212
+210
 00:19:12,660 --> 00:19:15,370
 sogar die Freundlichkeit,
 mir diesen Namen mitzuteilen.
 
-213
+211
 00:19:15,410 --> 00:19:16,950
 Ich hab ihn doch schon gesagt.
 
-214
+212
 00:19:16,990 --> 00:19:19,170
 Wie wagst du es, so mit mir zu sprechen?
 
-215
+213
 00:19:19,210 --> 00:19:21,340
 Ist das Kind nicht ganz gescheit im Kopf,
 
-216
+214
 00:19:21,340 --> 00:19:23,790
 oder ist es nur ungezogen,
 frech und vorlaut?
 
-217
+215
 00:19:23,830 --> 00:19:26,242
 Sie hat nur etwas Angst im Moment.
 
-218
+216
 00:19:26,470 --> 00:19:28,790
 Vielleicht darf ich
 ausnahmsweise für sie antworten.
 
-219
+217
 00:19:28,810 --> 00:19:31,339
 Sie ist eine solche
 Umgebung nicht gewöhnt.
 
-220
+218
 00:19:31,450 --> 00:19:33,670
 Sie ist weder frech noch ungezogen.
 
-221
+219
 00:19:33,710 --> 00:19:36,310
 Sie sagt nur immer genau das,
 was sie denkt.
 
-222
+220
 00:19:36,350 --> 00:19:38,997
 Heidi hat, soviel ich weiß,
 noch nie gelogen.
 
-223
+221
 00:19:40,090 --> 00:19:41,670
 Warum stößt du mich an?
 
-224
+222
 00:19:45,760 --> 00:19:48,040
 Aber selbstverständlich hat
 Heidi auch einen Taufnamen.
 
-225
+223
 00:19:48,040 --> 00:19:49,060
 Sie heißt Adelheid.
 
-226
+224
 00:19:49,100 --> 00:19:50,692
 Sie ist nach ihrer Mutter genannt worden,
 
-227
+225
 00:19:50,692 --> 00:19:52,520
 nach meiner verstorbenen
 Schwester Adelheid.
 
-228
+226
 00:19:52,560 --> 00:19:54,140
 Aber wir haben sie nie so genannt.
 
-229
+227
 00:19:54,140 --> 00:19:55,500
 Deshalb weiß sie es nicht.
 
-230
+228
 00:19:55,540 --> 00:19:57,240
 Heidi ist kürzer und ruft sich besser.
 
-231
+229
 00:19:57,280 --> 00:19:58,740
 Aha, ich verstehe schon.
 
-232
+230
 00:19:59,000 --> 00:20:00,640
 Ein sehr guter Name.
 
-233
+231
 00:20:02,130 --> 00:20:03,430
 Ich kann mir nicht helfen.
 
-234
+232
 00:20:03,470 --> 00:20:06,130
 Aber haben Sie mich nicht
 missverstanden, Dete?
 
-235
+233
 00:20:06,170 --> 00:20:06,690
 Missverstanden?
 
-236
+234
 00:20:06,730 --> 00:20:09,650
 Ja, ich suchte eine
 Spielgefährtin in Klaras Alter.
 
-237
+235
 00:20:09,690 --> 00:20:11,270
 Sie ist doch niemals zwölf.
 
-238
+236
 00:20:11,270 --> 00:20:15,070
 Ich sagte doch ausdrücklich,
 dass ich jemanden suche, der in der Lage ist, mit
 
-239
+237
 00:20:15,070 --> 00:20:18,370
 Klara zu studieren,
 der ihr geistig gewachsen ist.
 
-240
+238
 00:20:18,930 --> 00:20:20,230
 Aber das ist sie bestimmt.
 
-241
+239
 00:20:20,270 --> 00:20:21,490
 Heidi begreift sehr schnell.
 
-242
+240
 00:20:21,530 --> 00:20:24,150
 Sie ist ein ausgesprochen
 kluges Kind und sehr lebendig.
 
-243
+241
 00:20:24,150 --> 00:20:26,450
 Ich weiß, sie ist etwas klein,
 aber das täuscht.
 
-244
+242
 00:20:26,490 --> 00:20:27,670
 Genau weiß ich es nicht.
 
-245
+243
 00:20:27,710 --> 00:20:29,530
 Ich glaube,
 sie ist etwas über zehn oder...
 
-246
+244
 00:20:29,530 --> 00:20:30,270
 Aber ich weiß es.
 
-247
+245
 00:20:30,310 --> 00:20:32,910
 Großvater hat gesagt,
 ich bin acht Jahre alt.
 
-248
+246
 00:20:32,950 --> 00:20:34,790
 Erbarmung,
 das Kind ist erst acht Jahre alt?
 
-249
+247
 00:20:34,830 --> 00:20:35,470
 Wie schrecklich.
 
-250
+248
 00:20:35,510 --> 00:20:37,010
 Rede doch nicht immer so ein dummes Zeug.
 
-251
+249
 00:20:37,010 --> 00:20:39,304
 Ist es denn schlimm, wenn man acht ist?
 
-252
+250
 00:20:40,390 --> 00:20:42,870
 Dete, sie ist vier Jahre jünger als Klara.
 
-253
+251
 00:20:42,910 --> 00:20:45,160
 Was sollen die beiden wohl
 miteinander anfangen?
 
-254
+252
 00:20:45,200 --> 00:20:48,000
 Aber Heidi ist ganz besonders
 klug für ihr Alter, wirklich.
 
-255
+253
 00:20:48,040 --> 00:20:51,452
 Und welches Buch haben wir für
 unsere Lesestudien benutzt?
 
-256
+254
 00:20:51,520 --> 00:20:53,240
 Ich hab noch nie ein Buch gehabt.
 
-257
+255
 00:20:53,280 --> 00:20:54,960
 Ich glaube, jetzt werde ich
 gleich vom Schlag getroffen.
 
-258
+256
 00:20:55,000 --> 00:20:58,240
 Wolltest du damit sagen, dass du überhaupt
 nicht lesen und nicht schreiben kannst?
 
-259
+257
 00:20:58,280 --> 00:21:01,080
 Peter kann auch nicht lesen,
 und der ist sogar schon mal zur Schule gegangen.
 
-260
+258
 00:21:01,120 --> 00:21:04,640
 Du bist noch nicht einmal zur Schule gegangen?
 Du lügst, mein Kind.
 
-261
+259
 00:21:04,680 --> 00:21:06,974
 Oder sagst du etwa doch die Wahrheit?
 
-262
+260
 00:21:07,200 --> 00:21:09,300
 Und so etwas in unserem Hause!
 
-263
+261
 00:21:09,340 --> 00:21:12,970
 Oh Welt, was soll aus dir werden
 bei so viel ungebildeten Menschen?
 
-264
+262
 00:21:13,010 --> 00:21:15,750
 Hast du überhaupt schon mal
 etwas gelernt in deinem Leben?
 
-265
+263
 00:21:15,790 --> 00:21:17,202
 Also, Sie fragen Sachen.
 
-266
+264
 00:21:18,390 --> 00:21:22,930
 Ich kann auf den Fingern pfeifen und auf
 die Ziegen aufpassen und sogar melken.
 
-267
+265
 00:21:22,970 --> 00:21:23,970
 Erbarmung!
 
-268
+266
 00:21:26,370 --> 00:21:28,350
 Kein Wunder, dass ich Kopfschmerzen habe.
 
-269
+267
 00:21:28,390 --> 00:21:32,190
 Ich frage mich nur, warum du dieses Kind
 überhaupt hierhergebracht hast, Dete.
 
-270
+268
 00:21:32,230 --> 00:21:35,690
 Weil Heidi ganz genauso ist wie das Mädchen,
 das Sie für Klara suchten.
 
-271
+269
 00:21:35,690 --> 00:21:38,278
 So jedenfalls haben Sie
 sie mir beschrieben.
 
-272
+270
 00:21:38,370 --> 00:21:38,790
 Niemals!
 
-273
+271
 00:21:38,830 --> 00:21:40,290
 Oh ja, das haben Sie.
 
-274
+272
 00:21:40,330 --> 00:21:42,710
 Sie suchten ein Mädchen
 mit einem guten Charakter.
 
-275
+273
 00:21:42,750 --> 00:21:44,790
 Es sollte gut erzogen sein, nicht lügen,
 
-276
+274
 00:21:44,790 --> 00:21:47,310
 schnell begreifen und
 Klara die Zeit vertreiben.
 
-277
+275
 00:21:47,350 --> 00:21:49,490
 Und diese Beschreibung
 passt genau auf Heidi.
 
-278
+276
 00:21:49,530 --> 00:21:51,799
 Sie sollten sich erst einmal
 besser mit ihr beschäftigen,
 
-279
+277
 00:21:51,799 --> 00:21:54,682
 dann werden Sie schon sehen,
 dass ich recht habe.
 
-280
+278
 00:21:58,000 --> 00:21:59,380
 Es tut mir leid, ich muss gehen.
 
-281
+279
 00:21:59,400 --> 00:22:00,960
 Meine Herrschaft erwartet mich.
 
-282
+280
 00:22:01,000 --> 00:22:04,680
 Ich komme dann in den nächsten Tagen
 vorbei und schaue nach, wie es ihr geht.
 
-283
+281
 00:22:04,720 --> 00:22:07,680
 Untersteh dich, zu gehen und
 das Kind einfach hierzulassen.
 
-284
+282
 00:22:07,720 --> 00:22:09,620
 Dete, kommst du zurück!
 
-285
+283
 00:22:22,100 --> 00:22:27,260
 Tante Dete hatte sie allein gelassen in
 diesem fremden großen Haus, mit diesem
 
-286
+284
 00:22:27,260 --> 00:22:31,960
 fremden Mädchen und mit Fräulein Rottenmeier,
 die immer "Erbarmung" sagte.
 
-287
+285
 00:22:32,700 --> 00:22:36,280
 Klara war ganz nett,
 aber die anderen, wie waren sie?
 
-288
+286
 00:22:36,880 --> 00:22:40,880
 Heidi fühlte sich zum ersten Mal
 in ihrem Leben sehr, sehr einsam.
 
-289
+287
 00:22:41,620 --> 00:22:45,248
 So viele Menschen gab es
 hier in dieser großen Stadt,
 
-290
+288
 00:22:45,248 --> 00:22:48,460
 aber sie kannte außer
 Tante Dete niemanden.
 
-291
+289
 00:22:50,700 --> 00:22:51,600
 Frankfurt.
 
-292
+290
 00:22:51,640 --> 00:22:55,320
 Wie sollte Heidi von hier aus die
 Berge sehen, die sie so liebte?
 
-293
+291
 00:22:55,360 --> 00:22:59,380
 Das Haus, der große Kronleuchter,
 das alles machte ihr Angst.
 
-294
+292
 00:22:59,760 --> 00:23:04,420
 Die vielen Gabeln und Messer auf dem Tisch,
 das weiße Tischtuch, die Ermahnungen
 
-295
+293
 00:23:04,420 --> 00:23:09,040
 und Erklärungen von Fräulein Rottenmeier,
 alles war ungewohnt und neu für Heidi.
 
-296
+294
 00:23:09,080 --> 00:23:10,991
 Da war Tinette, das Stubenmädchen,
 
-297
+295
 00:23:10,991 --> 00:23:14,480
 das sich immer bei Klara über
 den Diener Sebastian beklagte.
 
-298
+296
 00:23:14,520 --> 00:23:16,500
 Und da war natürlich Klara.
 
-299
+297
 00:23:17,040 --> 00:23:20,600
 Ob Klara jemals so ein guter
 Freund wie Peter werden könnte?
 
-300
+298
 00:23:20,920 --> 00:23:23,700
 Heidi dachte nach und
 fasste einen Entschluss.
 
-301
+299
 00:23:23,840 --> 00:23:28,020
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-302
+300
 00:23:28,600 --> 00:23:36,260
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+301
+00:23:36,300 --> 00:23:44,200
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+302
+00:23:44,400 --> 00:23:50,960
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 303
-00:23:36,300 --> 00:23:44,200
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-304
-00:23:44,400 --> 00:23:50,960
-<i>Heidi, Heidi, komm doch heim</i>
-
-305
 00:23:51,000 --> 00:23:55,400
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

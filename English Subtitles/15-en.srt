@@ -1,1575 +1,1568 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Yodeling]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Yodeling]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>your world is the mountains</i>
+<i>♪ your world is the mountains ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>for up here you are at home</i>
+<i>♪ for up here you are at home ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dark fir trees,</i>
+<i>♪ Dark fir trees, ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>green meadows in the sunshine,</i>
+<i>♪ green meadows in the sunshine, ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>that's what you need to be happy</i>
+<i>♪ that's what you
+need to be happy ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Yodeling]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ come back home, ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find your happiness, ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>come back home,</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ come back again ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find your happiness,</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>come back again</i>
-
-18
 00:01:30,200 --> 00:01:32,400
 Yes, yes, yes, all right.
 
-19
+17
 00:01:33,340 --> 00:01:34,340
 Slowly.
 
-20
+18
 00:01:34,660 --> 00:01:35,660
 Go on, run!
 
-21
+19
 00:01:37,450 --> 00:01:38,050
 Mother!
 
-22
+20
 00:01:38,090 --> 00:01:39,090
 Yes?
 
-23
+21
 00:01:40,010 --> 00:01:42,090
 Did you let the goat out again?
 
-24
+22
 00:01:42,130 --> 00:01:44,030
 You know that I want to
 take her away today.
 
-25
+23
 00:01:44,070 --> 00:01:44,990
 Why are you doing that?
 
-26
+24
 00:01:45,030 --> 00:01:46,470
 I can tell you why.
 
-27
+25
 00:01:48,380 --> 00:01:51,060
 Last night she gave a little
 milk for the first time.
 
-28
+26
 00:01:51,100 --> 00:01:52,380
 I'm going to keep her.
 
-29
+27
 00:01:52,420 --> 00:01:54,400
 I don't think that means anything.
 
-30
+28
 00:01:54,440 --> 00:01:56,060
 That's most likely just a coincidence.
 
-31
+29
 00:01:56,100 --> 00:01:57,335
 Tomorrow she goes.
 
-32
+30
 00:01:58,080 --> 00:01:59,260
 Out of the question.
 
-33
+31
 00:02:00,440 --> 00:02:02,180
 How are things going with Schnucki?
 
-34
+32
 00:02:02,220 --> 00:02:03,580
 A little better every day.
 
-35
+33
 00:02:03,620 --> 00:02:05,560
 Has she started giving milk yet?
 
-36
+34
 00:02:05,600 --> 00:02:07,980
 Yes, last night for the first time.
 
-37
+35
 00:02:08,040 --> 00:02:10,000
 I guess it wasn't so easy
 to deal with her, was it?
 
-38
+36
 00:02:10,040 --> 00:02:11,640
 Yes, you can say that again.
 
-39
+37
 00:02:11,680 --> 00:02:12,680
 There she is.
 
-40
+38
 00:02:15,830 --> 00:02:18,595
 Well, Schnucki,
 you're getting later every day.
 
-41
+39
 00:02:19,800 --> 00:02:24,800
 Not so slow, we want to get going!
 
-42
+40
 00:02:25,890 --> 00:02:26,410
 Peter!
 
-43
+41
 00:02:26,410 --> 00:02:27,410
 Yes?
 
-44
+42
 00:02:27,590 --> 00:02:29,110
 Be a dear and wait a moment.
 
-45
+43
 00:02:29,150 --> 00:02:30,150
 What is it?
 
-46
+44
 00:02:31,960 --> 00:02:34,020
 I'm afraid I don't have very good news.
 
-47
+45
 00:02:34,040 --> 00:02:36,460
 He wants to take Schnucki to
 town tomorrow and sell her.
 
-48
+46
 00:02:36,500 --> 00:02:37,100
 No!
 
-49
+47
 00:02:37,140 --> 00:02:41,375
 Yes. I tried to talk to him,
 but it's no use.
 
-50
+48
 00:02:57,490 --> 00:03:00,170
 They're all so stupid it ought to hurt.
 
-51
+49
 00:03:00,210 --> 00:03:02,739
 And you don't even know what it's about.
 
-52
+50
 00:03:03,900 --> 00:03:07,480
 There you are,
 working from morning till night.
 
-53
+51
 00:03:07,520 --> 00:03:09,280
 Schnucki was to be sold.
 
-54
+52
 00:03:09,320 --> 00:03:13,120
 All the trouble, worries and dangers
 of the last few days had been in vain.
 
-55
+53
 00:03:13,160 --> 00:03:17,200
 That morning, the climb up to the
 Alm was very, very hard for Peter.
 
-56
+54
 00:03:19,480 --> 00:03:21,640
 That ought to be enough
 even for Peter's appetite.
 
-57
+55
 00:03:21,680 --> 00:03:23,740
 We want to climb much farther up today.
 
-58
+56
 00:03:23,740 --> 00:03:27,620
 I'm sure there are much better herbs
 growing up there than down here.
 
-59
+57
 00:03:27,660 --> 00:03:30,580
 But be careful,
 it's getting very windy these days.
 
-60
+58
 00:03:30,620 --> 00:03:32,100
 Yes, yes, that's true.
 
-61
+59
 00:03:32,260 --> 00:03:34,040
 We're always careful.
 
-62
+60
 00:03:34,080 --> 00:03:36,500
 Do you promise me that
 you'll obey Peter today?
 
-63
+61
 00:03:36,540 --> 00:03:39,340
 If he says it's getting too dangerous,
 then he's right.
 
-64
+62
 00:03:39,380 --> 00:03:41,080
 Are you even listening to me?
 
-65
+63
 00:03:41,120 --> 00:03:42,360
 Yes, of course.
 
-66
+64
 00:03:42,400 --> 00:03:43,480
 I understood everything.
 
-67
+65
 00:03:43,480 --> 00:03:44,715
 I have to go now.
 
-68
+66
 00:03:46,160 --> 00:03:47,240
 Goodbye. See you tonight!
 
-69
+67
 00:03:47,280 --> 00:03:48,600
 Good morning, Peter!
 
-70
+68
 00:03:52,530 --> 00:03:54,550
 Which goat's coming into my arms?
 
-71
+69
 00:03:54,690 --> 00:03:56,070
 Dear little Schnucki.
 
-72
+70
 00:03:56,110 --> 00:03:58,170
 Have you given any milk yet, Schnucki?
 
-73
+71
 00:03:58,210 --> 00:03:59,210
 Peter!
 
-74
+72
 00:03:59,390 --> 00:04:00,890
 Good morning, Heidi.
 
-75
+73
 00:04:01,190 --> 00:04:02,730
 Good morning, Peter!
 
-76
+74
 00:04:03,710 --> 00:04:04,710
 Oh, yes.
 
-77
+75
 00:04:05,250 --> 00:04:07,070
 Have you put on weight yet?
 
-78
+76
 00:04:07,150 --> 00:04:08,370
 Let me see.
 
-79
+77
 00:04:14,740 --> 00:04:15,500
 What's this?
 
-80
+78
 00:04:15,540 --> 00:04:17,920
 I can hardly lift her anymore,
 she's put on so much weight.
 
-81
+79
 00:04:17,960 --> 00:04:19,800
 She's already much heavier than yesterday.
 
-82
+80
 00:04:19,840 --> 00:04:21,220
 Peter, good morning.
 
-83
+81
 00:04:22,660 --> 00:04:23,820
 Did you see that?
 
-84
+82
 00:04:23,860 --> 00:04:28,684
 Heidi says you want to go even higher up today.
 I don't like that one bit.
 
-85
+83
 00:04:29,430 --> 00:04:32,770
 Neither do I, but we're not
 climbing up anywhere today anyway.
 
-86
+84
 00:04:32,810 --> 00:04:34,190
 What's that supposed to mean?
 
-87
+85
 00:04:34,230 --> 00:04:36,470
 Do you know a better place farther down?
 
-88
+86
 00:04:36,510 --> 00:04:38,870
 No, I don't know any
 better place farther down.
 
-89
+87
 00:04:38,910 --> 00:04:41,430
 And even if I knew one,
 we wouldn't need it anymore.
 
-90
+88
 00:04:41,470 --> 00:04:42,610
 What do you mean by that?
 
-91
+89
 00:04:42,650 --> 00:04:45,474
 Are you letting that
 bit of wind scare you?
 
-92
+90
 00:04:45,610 --> 00:04:47,210
 There's no point in any of it anymore.
 
-93
+91
 00:04:47,250 --> 00:04:49,050
 They're going to sell Schnucki tomorrow.
 
-94
+92
 00:04:49,090 --> 00:04:50,090
 No!
 
-95
+93
 00:05:07,300 --> 00:05:10,400
 Oh dear.
 
-96
+94
 00:05:23,730 --> 00:05:25,850
 Now show that you're a good goatherd.
 
-97
+95
 00:05:25,890 --> 00:05:29,130
 A goatherd loves all his goats
 and not just a single one.
 
-98
+96
 00:05:29,170 --> 00:05:30,170
 Come along.
 
-99
+97
 00:05:30,890 --> 00:05:31,590
 Leave me alone.
 
-100
+98
 00:05:31,630 --> 00:05:33,410
 That won't do any good, either.
 
-101
+99
 00:05:33,450 --> 00:05:34,450
 Come on.
 
-102
+100
 00:05:34,690 --> 00:05:36,490
 Leave me alone, I don't want to.
 
-103
+101
 00:05:36,530 --> 00:05:39,236
 Stop crying. That won't help, either.
 
-104
+102
 00:06:03,990 --> 00:06:06,770
 Haven't they noticed that she's grown?
 
-105
+103
 00:06:06,810 --> 00:06:07,290
 Stop!
 
-106
+104
 00:06:07,290 --> 00:06:08,090
 What is it?
 
-107
+105
 00:06:08,130 --> 00:06:10,770
 No, no, no, I'm not taking another step.
 
-108
+106
 00:06:10,810 --> 00:06:12,339
 Come on, let's keep going.
 
-109
+107
 00:06:12,850 --> 00:06:14,615
 There's nothing we can do.
 
-110
+108
 00:06:19,430 --> 00:06:21,570
 I simply can't understand them.
 
-111
+109
 00:06:21,610 --> 00:06:24,257
 Schnucki's already gotten much bigger.
 
-112
+110
 00:06:32,760 --> 00:06:34,360
 Heidi, calm down now, will you?
 
-113
+111
 00:06:34,400 --> 00:06:35,880
 There's nothing I can do about it, either.
 
-114
+112
 00:06:35,920 --> 00:06:37,730
 If I were rich,
 I'd buy Schnucki for the two of us,
 
-115
+113
 00:06:37,730 --> 00:06:39,540
 but I just don't have any money.
 
-116
+114
 00:06:39,560 --> 00:06:40,640
 What am I supposed to do?
 
-117
+115
 00:06:40,680 --> 00:06:43,180
 Now stop this endless crying.
 
-118
+116
 00:06:43,220 --> 00:06:44,920
 That doesn't get us anywhere.
 
-119
+117
 00:06:44,960 --> 00:06:48,200
 But it helps me.
 I think better when I cry.
 
-120
+118
 00:06:48,240 --> 00:06:50,593
 Maybe I'll still come up with something.
 
-121
+119
 00:06:52,320 --> 00:06:55,967
 I really don't know what else
 anyone could come up with.
 
-122
+120
 00:07:01,810 --> 00:07:04,030
 Come on, Heidi, let's keep going.
 
-123
+121
 00:07:04,070 --> 00:07:05,570
 There's nothing we can do right now.
 
-124
+122
 00:07:05,610 --> 00:07:07,170
 I'm not going any farther.
 
-125
+123
 00:07:07,210 --> 00:07:10,386
 I'm going to sit here until
 I've thought of something.
 
-126
+124
 00:07:24,300 --> 00:07:27,200
 Yes, Schnucki, yes, Schnucki.
 
-127
+125
 00:07:37,100 --> 00:07:41,660
 Over here, Schnucki! Faster, this way!
 
-128
+126
 00:07:41,700 --> 00:07:46,100
 Over here, Schnucki, to me!
 I've thought of something! Hooray!
 
-129
+127
 00:07:47,100 --> 00:07:50,860
 See if you can do this!
 I jump higher than you. Watch out, heave-ho!
 
-130
+128
 00:07:50,900 --> 00:07:55,360
 Round and round in a circle,
 round and round...
 
-131
+129
 00:07:55,400 --> 00:08:00,200
 And one and two and one and two...
 
-132
+130
 00:08:02,300 --> 00:08:03,500
 Watch out!
 
-133
+131
 00:08:04,300 --> 00:08:07,006
 And you come into my arms, really fast!
 
-134
+132
 00:08:07,300 --> 00:08:08,500
 Watch out!
 
-135
+133
 00:08:09,300 --> 00:08:11,400
 Ow! Ow!
 
-136
+134
 00:08:11,600 --> 00:08:15,260
 You won't catch up with me!
 Don't bother! I'm faster!
 
-137
+135
 00:08:15,300 --> 00:08:18,200
 Now it's your turn to run after me again!
 
-138
+136
 00:08:19,000 --> 00:08:21,460
 Their eyes will pop down there!
 They'll be amazed!
 
-139
+137
 00:08:21,500 --> 00:08:22,960
 What do you think, Peter?
 
-140
+138
 00:08:23,000 --> 00:08:25,200
 We'll show them!
 
-141
+139
 00:08:27,200 --> 00:08:29,600
 Say something.
 
-142
+140
 00:08:31,000 --> 00:08:33,600
 And you, give it all you've got!
 
-143
+141
 00:08:54,320 --> 00:08:56,202
 And what if it doesn't work out?
 
-144
+142
 00:09:18,520 --> 00:09:20,461
 You haven't eaten a bite yet.
 
-145
+143
 00:09:21,720 --> 00:09:22,940
 At least say something.
 
-146
+144
 00:09:22,980 --> 00:09:24,840
 I don't know what to say.
 
-147
+145
 00:09:24,880 --> 00:09:26,704
 And I'm not hungry, either.
 
-148
+146
 00:09:55,000 --> 00:09:55,880
 Peter, look!
 
-149
+147
 00:09:55,920 --> 00:09:56,660
 There!
 
-150
+148
 00:09:56,700 --> 00:09:57,760
 And over there!
 
-151
+149
 00:09:57,800 --> 00:09:58,859
 It's full of them!
 
-152
+150
 00:10:45,800 --> 00:10:48,000
 Peter?
 
-153
+151
 00:10:48,800 --> 00:10:50,800
 Yes, what is it?
 
-154
+152
 00:10:52,210 --> 00:10:54,270
 What if he forbids it?
 Maybe he doesn't even want to have her.
 
-155
+153
 00:10:54,310 --> 00:10:55,690
 Where will we take her then?
 
-156
+154
 00:10:55,730 --> 00:10:56,910
 I'm kind of scared.
 
-157
+155
 00:10:56,950 --> 00:10:57,610
 Yes?
 
-158
+156
 00:10:57,650 --> 00:10:58,670
 Do you think he'll do that?
 
-159
+157
 00:10:58,710 --> 00:10:59,945
 I don't think so.
 
-160
+158
 00:11:00,010 --> 00:11:01,410
 Josef, be quiet today for once.
 
-161
+159
 00:11:01,450 --> 00:11:04,830
 Not one single bark,
 and you're not allowed to bleat.
 
-162
+160
 00:11:04,870 --> 00:11:07,270
 You're not going to do
 it in secret, are you?
 
-163
+161
 00:11:07,310 --> 00:11:08,170
 Yes, why not?
 
-164
+162
 00:11:08,210 --> 00:11:09,570
 Can you think of anything better?
 
-165
+163
 00:11:09,610 --> 00:11:11,170
 We have to gain time, don't we?
 
-166
+164
 00:11:11,210 --> 00:11:12,310
 Yes, but...
 
-167
+165
 00:11:12,310 --> 00:11:13,810
 Don't make a face like that.
 
-168
+166
 00:11:13,850 --> 00:11:15,430
 I'm not trying to steal her at all.
 
-169
+167
 00:11:15,450 --> 00:11:16,730
 I'm only borrowing her.
 
-170
+168
 00:11:16,770 --> 00:11:17,829
 Come on, Schnucki.
 
-171
+169
 00:11:19,990 --> 00:11:21,210
 This can't end well.
 
-172
+170
 00:11:21,250 --> 00:11:22,426
 Hey, wait for me!
 
-173
+171
 00:11:22,510 --> 00:11:24,250
 You can't do that in secret.
 
-174
+172
 00:11:24,290 --> 00:11:25,830
 We need the Alm-Öhi's help.
 
-175
+173
 00:11:25,870 --> 00:11:29,694
 And what are we supposed to do
 if he forbids it, smarty-pants?
 
-176
+174
 00:11:29,750 --> 00:11:32,270
 If it gets out,
 they'll blame me for everything.
 
-177
+175
 00:11:32,310 --> 00:11:33,730
 So what? Then let them blame you.
 
-178
+176
 00:11:33,770 --> 00:11:36,870
 That's still better than selling Schnucki.
 
-179
+177
 00:11:36,910 --> 00:11:40,290
 You could at least spare one second
 to think about what'll become of me.
 
-180
+178
 00:11:40,330 --> 00:11:41,830
 But you agreed to it.
 
-181
+179
 00:11:41,870 --> 00:11:46,105
 I really don't understand why you're
 making such a fuss all of a sudden.
 
-182
+180
 00:11:48,050 --> 00:11:49,490
 Oh, she's so pigheaded.
 
-183
+181
 00:11:49,530 --> 00:11:53,824
 What annoys me is that I never
 think of what to say fast enough.
 
-184
+182
 00:12:20,500 --> 00:12:21,700
 Shh! Grandfather mustn't hear you.
 
-185
+183
 00:12:21,740 --> 00:12:22,740
 Heidi?
 
-186
+184
 00:12:23,840 --> 00:12:24,840
 Yes?
 
-187
+185
 00:12:25,820 --> 00:12:27,540
 Are you having a fight with Peter?
 
-188
+186
 00:12:27,580 --> 00:12:29,700
 No, yes, yes, no.
 
-189
+187
 00:12:30,380 --> 00:12:32,540
 So are the two of you
 having a fight or not?
 
-190
+188
 00:12:32,580 --> 00:12:34,180
 What's that supposed to mean?
 
-191
+189
 00:12:34,220 --> 00:12:35,740
 Come on, tell me.
 
-192
+190
 00:12:45,040 --> 00:12:46,480
 What's the matter with you, Josef?
 
-193
+191
 00:12:46,520 --> 00:12:48,167
 Has he been up to something?
 
-194
+192
 00:12:48,220 --> 00:12:50,820
 Everything's fine. He's just tired.
 
-195
+193
 00:12:50,860 --> 00:12:53,566
 Well, Heidi,
 are you hiding something from me?
 
-196
+194
 00:12:53,680 --> 00:12:55,460
 I'm sure it's nothing bad.
 
-197
+195
 00:12:55,500 --> 00:12:56,400
 Where are you going?
 
-198
+196
 00:12:56,440 --> 00:12:57,440
 What is it?
 
-199
+197
 00:12:59,380 --> 00:13:01,940
 Schwänli and Bärli ate a whole lot today.
 
-200
+198
 00:13:01,940 --> 00:13:04,440
 I'm glad. They'll give a
 lot of milk tonight, then.
 
-201
+199
 00:13:04,480 --> 00:13:07,539
 I'll give them some salt,
 too. That's good for them.
 
-202
+200
 00:13:08,040 --> 00:13:09,864
 Schwänli, Bärli, come here!
 
-203
+201
 00:13:24,240 --> 00:13:25,240
 Schnucki?
 
-204
+202
 00:13:30,840 --> 00:13:34,420
 You're not trying to tell me that
 you lost Schnucki on the way.
 
-205
+203
 00:13:34,460 --> 00:13:35,600
 Do you expect me to believe that?
 
-206
+204
 00:13:35,640 --> 00:13:36,640
 Answer me!
 
-207
+205
 00:13:38,420 --> 00:13:39,539
 Have you lost your tongue,
 
-208
+206
 00:13:39,539 --> 00:13:42,774
 or did your own lies scare you?
 
-209
+207
 00:13:43,380 --> 00:13:45,460
 Get moving and bring Schnucki back here,
 
-210
+208
 00:13:45,460 --> 00:13:47,640
 or do I have to light a fire
 under you first, sonny?
 
-211
+209
 00:13:47,680 --> 00:13:48,680
 No!
 
-212
+210
 00:13:48,780 --> 00:13:50,660
 All right, then out with it.
 
-213
+211
 00:13:50,660 --> 00:13:52,040
 Where did you leave the goat?
 
-214
+212
 00:13:52,040 --> 00:13:53,334
 Did you hide her?
 
-215
+213
 00:13:56,050 --> 00:13:57,403
 She's at the Alm-Öhi's!
 
-216
+214
 00:13:59,350 --> 00:14:00,950
 Heidi kept her up there.
 
-217
+215
 00:14:00,990 --> 00:14:02,910
 She wants to feed her some more first.
 
-218
+216
 00:14:02,950 --> 00:14:04,010
 It's my goat!
 
-219
+217
 00:14:04,050 --> 00:14:05,390
 And everybody knows that.
 
-220
+218
 00:14:05,430 --> 00:14:06,750
 Apparently you don't.
 
-221
+219
 00:14:07,630 --> 00:14:10,454
 Otherwise you'd have
 brought her back with you.
 
-222
+220
 00:14:31,100 --> 00:14:32,260
 Heidi?
 
-223
+221
 00:14:32,300 --> 00:14:33,360
 Yes?
 
-224
+222
 00:14:33,400 --> 00:14:37,459
 Heidi, I hope you know that
 we can't keep Schnucki.
 
-225
+223
 00:14:37,780 --> 00:14:38,780
 Hold still!
 
-226
+224
 00:14:42,610 --> 00:14:43,610
 Stay here!
 
-227
+225
 00:14:51,480 --> 00:14:54,774
 Let's just see if we can't do that, too.
 
-228
+226
 00:14:55,860 --> 00:14:56,860
 There.
 
-229
+227
 00:15:03,090 --> 00:15:04,050
 Do you hear that, Schnucki?
 
-230
+228
 00:15:04,070 --> 00:15:05,070
 It works!
 
-231
+229
 00:15:14,070 --> 00:15:16,894
 When you're done,
 please come inside, all right?
 
-232
+230
 00:15:27,120 --> 00:15:29,591
 Look, Schnucki, you can be proud.
 
-233
+231
 00:15:38,000 --> 00:15:39,000
 Very good.
 
-234
+232
 00:15:39,180 --> 00:15:44,120
 Grandfather, Grandfather,
 will you try a sip of this milk, too?
 
-235
+233
 00:15:45,080 --> 00:15:46,940
 Yes, let me see.
 
-236
+234
 00:15:51,190 --> 00:15:52,661
 A big sip, all right?
 
-237
+235
 00:16:04,280 --> 00:16:05,200
 Very, very good.
 
-238
+236
 00:16:05,240 --> 00:16:07,780
 The milk tastes excellent, really.
 
-239
+237
 00:16:08,400 --> 00:16:11,120
 As good as any other goat's milk?
 
-240
+238
 00:16:13,840 --> 00:16:16,480
 We did it, we did it!
 Schnucki gives milk, real,
 
-241
+239
 00:16:16,480 --> 00:16:18,892
 wonderful goat's milk that tastes good!
 
-242
+240
 00:16:42,100 --> 00:16:44,000
 Good morning, Peter.
 
-243
+241
 00:16:44,500 --> 00:16:47,200
 Hurry up, I have to tell you something.
 
-244
+242
 00:16:47,900 --> 00:16:51,000
 I have a surprise for you.
 
-245
+243
 00:16:55,830 --> 00:16:57,889
 Is there someone coming with Peter?
 
-246
+244
 00:16:58,510 --> 00:16:59,630
 Leave the talking to me.
 
-247
+245
 00:16:59,670 --> 00:17:01,330
 I know how to deal with him.
 
-248
+246
 00:17:01,370 --> 00:17:02,190
 Be brave.
 
-249
+247
 00:17:02,230 --> 00:17:04,550
 Do you still think that
 what you did was right?
 
-250
+248
 00:17:04,590 --> 00:17:05,590
 Oh, I see.
 
-251
+249
 00:17:06,050 --> 00:17:08,930
 I'd better disappear for a moment.
 
-252
+250
 00:17:28,210 --> 00:17:30,110
 All right, come out, Alm-Öhi!
 
-253
+251
 00:17:30,310 --> 00:17:32,850
 I want to know what
 you've done with my goat.
 
-254
+252
 00:17:32,890 --> 00:17:36,290
 I know you're in there.
 Or do you want me to break down the door?
 
-255
+253
 00:17:36,330 --> 00:17:39,010
 You thief, why don't you say anything?
 
-256
+254
 00:17:39,510 --> 00:17:42,170
 It's easier to talk inside the hut.
 Come in.
 
-257
+255
 00:17:42,210 --> 00:17:45,930
 You never let anyone into your hut.
 What's this all of a sudden?
 
-258
+256
 00:17:45,970 --> 00:17:48,510
 It's nothing.
 I want to talk to you, that's all.
 
-259
+257
 00:17:48,550 --> 00:17:49,550
 Why?
 
-260
+258
 00:17:57,820 --> 00:18:00,880
 Schnucki's with me,
 and she's in very good hands here.
 
-261
+259
 00:18:00,920 --> 00:18:02,300
 Oh, in good hands.
 
-262
+260
 00:18:02,340 --> 00:18:05,516
 And you even admit that you stole her!
 
-263
+261
 00:18:06,710 --> 00:18:07,390
 What do you want?
 
-264
+262
 00:18:07,390 --> 00:18:08,170
 What's this?
 
-265
+263
 00:18:08,210 --> 00:18:09,210
 Go on, drink.
 
-266
+264
 00:18:09,350 --> 00:18:11,470
 Who knows what kind of stuff that is.
 
-267
+265
 00:18:11,510 --> 00:18:13,804
 It's pure goat's milk. Try it.
 
-268
+266
 00:18:16,880 --> 00:18:17,240
 Goat's milk?
 
-269
+267
 00:18:17,260 --> 00:18:19,613
 I know what goat's milk tastes like.
 
-270
+268
 00:18:23,060 --> 00:18:24,280
 How do you like the milk?
 
-271
+269
 00:18:24,320 --> 00:18:26,380
 Does it taste worse
 than other goat's milk?
 
-272
+270
 00:18:26,420 --> 00:18:28,340
 No, not at all.
 
-273
+271
 00:18:28,380 --> 00:18:30,180
 You can be proud of your goat.
 
-274
+272
 00:18:30,220 --> 00:18:31,800
 I had nothing to do with it.
 
-275
+273
 00:18:31,840 --> 00:18:34,520
 If anyone here has reason
 to be proud, it's you.
 
-276
+274
 00:18:34,560 --> 00:18:37,214
 This milk is from your own goat,
 
-277
+275
 00:18:37,214 --> 00:18:40,214
 from the goat that you want
 to sell to the butcher.
 
-278
+276
 00:18:40,480 --> 00:18:42,520
 And that's what the children
 wanted to prove to you.
 
-279
+277
 00:18:42,520 --> 00:18:45,696
 That's the only reason they
 hid Schnucki here with me.
 
-280
+278
 00:18:46,220 --> 00:18:48,144
 But fools can't see what they've
 
-281
+279
 00:18:48,144 --> 00:18:50,040
 got in a goat like that, of course.
 
-282
+280
 00:18:50,080 --> 00:18:51,540
 Don't you dare call me that!
 
-283
+281
 00:18:51,580 --> 00:18:54,040
 You think you're so clever, don't you?
 
-284
+282
 00:18:54,060 --> 00:18:56,800
 If anyone here's a fool, it's you.
 
-285
+283
 00:18:56,840 --> 00:18:58,160
 Who do you think you are?
 
-286
+284
 00:18:58,200 --> 00:18:59,929
 You don't expect me to believe that
 
-287
+285
 00:18:59,929 --> 00:19:01,620
 this milk is from Schnucki, do you?
 
-288
+286
 00:19:01,660 --> 00:19:03,623
 I just thought I could talk to
 
-289
+287
 00:19:03,623 --> 00:19:06,060
 you like a sensible person.
 
-290
+288
 00:19:06,100 --> 00:19:06,980
 What?
 
-291
+289
 00:19:07,020 --> 00:19:09,844
 Keep your nose out of my business.
 
-292
+290
 00:19:10,460 --> 00:19:12,200
 It's all my fault.
 
-293
+291
 00:19:13,170 --> 00:19:14,330
 Grandfather's not to blame.
 
-294
+292
 00:19:14,370 --> 00:19:16,488
 He didn't even want to do it.
 
-295
+293
 00:19:17,390 --> 00:19:19,793
 I hid Schnucki from you because I didn't
 
-296
+294
 00:19:19,793 --> 00:19:21,350
 want you to sell her to the butcher.
 
-297
+295
 00:19:21,390 --> 00:19:22,230
 That's all.
 
-298
+296
 00:19:22,270 --> 00:19:23,330
 What's she saying?
 
-299
+297
 00:19:28,660 --> 00:19:30,778
 All summer long, we looked for fresh herbs
 
-300
+298
 00:19:30,778 --> 00:19:32,740
 for her so that she'd give good milk.
 
-301
+299
 00:19:32,780 --> 00:19:35,740
 And she does give good milk,
 and she's grown, too.
 
-302
+300
 00:19:35,780 --> 00:19:38,120
 But Schnucki's my goat. She belongs to me.
 
-303
+301
 00:19:38,160 --> 00:19:40,060
 Who told you to do that?
 
-304
+302
 00:19:40,100 --> 00:19:41,500
 Nobody told us to.
 
-305
+303
 00:19:41,540 --> 00:19:43,503
 Peter and I did it all on our own,
 
-306
+304
 00:19:43,503 --> 00:19:45,940
 because we both love Schnucki very,
 very much.
 
-307
+305
 00:19:45,980 --> 00:19:47,780
 She's the most beautiful
 goat in the world.
 
-308
+306
 00:19:47,820 --> 00:19:49,640
 And besides, she's my friend.
 
-309
+307
 00:19:49,680 --> 00:19:50,960
 Huh, friend?
 
-310
+308
 00:19:51,800 --> 00:19:55,340
 Yes, she's my friend, and I'd very much
 like to show you how she gives milk.
 
-311
+309
 00:19:55,380 --> 00:19:57,060
 No other goat gives milk that good.
 
-312
+310
 00:19:57,100 --> 00:20:00,629
 How am I supposed to show
 you if you don't come along?
 
-313
+311
 00:20:07,900 --> 00:20:11,140
 No, I can't and won't believe that.
 
-314
+312
 00:20:11,180 --> 00:20:12,280
 But you can see it!
 
-315
+313
 00:20:12,320 --> 00:20:14,849
 Yes, but I don't believe what I'm seeing.
 
-316
+314
 00:20:18,170 --> 00:20:20,590
 Here, please try the milk.
 
-317
+315
 00:20:20,810 --> 00:20:22,670
 Not much, but very good.
 
-318
+316
 00:20:22,930 --> 00:20:24,450
 Why aren't you drinking?
 
-319
+317
 00:20:24,490 --> 00:20:26,190
 Is something wrong with the milk?
 
-320
+318
 00:20:26,230 --> 00:20:27,230
 No.
 
-321
+319
 00:20:38,730 --> 00:20:39,450
 Good.
 
-322
+320
 00:20:39,490 --> 00:20:40,670
 What did I say?
 
-323
+321
 00:20:40,710 --> 00:20:42,050
 Not much, but very good.
 
-324
+322
 00:20:42,090 --> 00:20:43,090
 Yes.
 
-325
+323
 00:20:44,190 --> 00:20:46,830
 Peter, why didn't you tell me
 about this down in the village?
 
-326
+324
 00:20:46,870 --> 00:20:49,610
 I asked you often enough what
 was going on with the goat.
 
-327
+325
 00:20:49,650 --> 00:20:50,410
 I couldn't.
 
-328
+326
 00:20:50,450 --> 00:20:53,630
 Every time I wanted to tell you,
 you yelled at me.
 
-329
+327
 00:20:53,670 --> 00:20:54,770
 I did want to.
 
-330
+328
 00:20:54,810 --> 00:20:56,750
 But you never let me finish.
 
-331
+329
 00:20:56,790 --> 00:20:59,010
 Please, please,
 please don't sell Schnucki.
 
-332
+330
 00:20:59,050 --> 00:21:01,050
 She's so sweet and so little.
 
-333
+331
 00:21:02,040 --> 00:21:05,107
 Please, please don't!
 We'll take great care of her,
 
-334
+332
 00:21:05,107 --> 00:21:09,696
 and then she'll grow and get huge and
 give more milk than all the other goats.
 
-335
+333
 00:21:10,930 --> 00:21:13,510
 I don't know, what can anyone say to that?
 
-336
+334
 00:21:13,550 --> 00:21:15,670
 You really seem to love this goat.
 
-337
+335
 00:21:15,710 --> 00:21:17,651
 Why don't you just say yes?
 
-338
+336
 00:21:18,370 --> 00:21:20,150
 Yes, all right.
 
-339
+337
 00:21:20,190 --> 00:21:22,330
 Go ahead and show what you can do.
 
-340
+338
 00:21:22,370 --> 00:21:25,870
 I'll give you one year to turn
 Schnucki into a proper goat.
 
-341
+339
 00:21:25,910 --> 00:21:27,170
 Yes, hooray!
 
-342
+340
 00:21:27,450 --> 00:21:28,450
 Thank you!
 
-343
+341
 00:21:29,750 --> 00:21:31,710
 Well, congratulations.
 
-344
+342
 00:21:32,150 --> 00:21:34,070
 Peter, Schnucki,
 we have to celebrate that.
 
-345
+343
 00:21:34,070 --> 00:21:34,730
 Come on, quick!
 
-346
+344
 00:21:34,770 --> 00:21:35,946
 Yes, I'm coming!
 
-347
+345
 00:21:37,440 --> 00:21:38,920
 Come on, Josef!
 
-348
+346
 00:21:59,190 --> 00:22:01,543
 He was as soft as butter in the end.
 
-349
+347
 00:22:04,150 --> 00:22:07,036
 It's understandable that Heidi
 and Peter were so happy and
 
-350
+348
 00:22:07,036 --> 00:22:09,170
 high-spirited that they didn't
 know what to do with themselves.
 
-351
+349
 00:22:09,210 --> 00:22:12,530
 They jumped and ran and
 romped all day long.
 
-352
+350
 00:22:12,590 --> 00:22:17,510
 And even Josef, who so loves to sleep,
 couldn't sit still.
 
-353
+351
 00:22:18,930 --> 00:22:22,150
 They had a whole year to
 tend and care for Schnucki.
 
-354
+352
 00:22:22,190 --> 00:22:26,450
 And without having to say it,
 they both firmly resolved to find all the herbs
 
-355
+353
 00:22:26,450 --> 00:22:29,990
 that were needed to make a good
 milk goat out of Schnucki.
 
-356
+354
 00:22:30,030 --> 00:22:31,750
 And even if they had to
 climb higher still and walk
 
-357
+355
 00:22:31,750 --> 00:22:34,691
 farther still,
 they were ready to do anything.
 
-358
+356
 00:22:45,750 --> 00:22:47,310
 The summer was soon over.
 
-359
+357
 00:22:47,350 --> 00:22:48,730
 The first snow fell.
 
-360
+358
 00:22:48,770 --> 00:22:52,910
 And for Heidi, the long wait for
 sun and firm snow began again.
 
-361
+359
 00:22:52,950 --> 00:22:55,556
 Every morning she looked
 forward to Peter picking her
 
-362
+360
 00:22:55,556 --> 00:22:58,792
 up with the sled and taking
 her down to the valley.
 
-363
+361
 00:23:04,600 --> 00:23:08,600
 Heidi liked riding down, because in the
 village she could meet old acquaintances.
 
-364
+362
 00:23:08,640 --> 00:23:11,235
 There were many surprises for her there,
 
-365
+363
 00:23:11,235 --> 00:23:14,058
 sometimes good ones,
 sometimes not so good ones.
 
-366
+364
 00:23:14,220 --> 00:23:17,320
 Heidi was never bored in the village.
 
-367
+365
 00:23:17,440 --> 00:23:21,060
 But we'll tell you about
 that in our next story.
 
-368
+366
 00:23:21,100 --> 00:23:28,760
-<i>Heidi, Heidi,
-your world is the mountains</i>
+<i>♪ Heidi, Heidi,
+your world is the mountains ♪</i>
+
+367
+00:23:28,800 --> 00:23:36,700
+<i>♪ Heidi, Heidi,
+for up here you are at home ♪</i>
+
+368
+00:23:36,900 --> 00:23:43,460
+<i>♪ Heidi, Heidi, come back home ♪</i>
 
 369
-00:23:28,800 --> 00:23:36,700
-<i>Heidi, Heidi,
-for up here you are at home</i>
-
-370
-00:23:36,900 --> 00:23:43,460
-<i>Heidi, Heidi, come back home</i>
-
-371
 00:23:43,500 --> 00:23:47,900
-<i>find your happiness,
-come back again</i>
+<i>♪ find your happiness,
+come back again ♪</i>

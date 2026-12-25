@@ -1,1605 +1,1597 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Jodeln]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>komm doch heim</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find dein Glück</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>komm doch wieder zurück</i>
-
-18
 00:01:30,200 --> 00:01:32,400
 Ja, ja, ja, ist ja schon gut.
 
-19
+17
 00:01:33,340 --> 00:01:34,340
 Langsam.
 
-20
+18
 00:01:34,660 --> 00:01:35,660
 Lauf!
 
-21
+19
 00:01:37,450 --> 00:01:38,050
 Mutter!
 
-22
+20
 00:01:38,090 --> 00:01:39,090
 Ja?
 
-23
+21
 00:01:40,010 --> 00:01:42,090
 Hast du die Ziege schon
 wieder rausgelassen?
 
-24
+22
 00:01:42,130 --> 00:01:44,030
 Du weißt doch,
 dass ich sie heute wegbringen will.
 
-25
+23
 00:01:44,070 --> 00:01:44,990
 Warum machst du das?
 
-26
+24
 00:01:45,030 --> 00:01:46,470
 Das kann ich dir sagen.
 
-27
+25
 00:01:48,380 --> 00:01:51,060
 Gestern Abend hat sie zum
 ersten Mal etwas Milch gegeben.
 
-28
+26
 00:01:51,100 --> 00:01:52,380
 Ich werde sie behalten.
 
-29
+27
 00:01:52,420 --> 00:01:54,400
 Ich glaube nicht,
 dass das was zu sagen hat.
 
-30
+28
 00:01:54,440 --> 00:01:56,060
 Das ist sehr wahrscheinlich reiner Zufall.
 
-31
+29
 00:01:56,100 --> 00:01:57,335
 Morgen kommt sie weg.
 
-32
+30
 00:01:58,080 --> 00:01:59,260
 Kommt nicht infrage.
 
-33
+31
 00:02:00,440 --> 00:02:02,180
 Wie geht es denn mit Schnucki?
 
-34
+32
 00:02:02,220 --> 00:02:03,580
 Jeden Tag etwas besser.
 
-35
+33
 00:02:03,620 --> 00:02:05,560
 Hat sie denn schon angefangen,
 Milch zu geben?
 
-36
+34
 00:02:05,600 --> 00:02:07,980
 Ja, gestern Abend zum ersten Mal.
 
-37
+35
 00:02:08,040 --> 00:02:10,000
 War wohl gar nicht so
 einfach mit ihr, oder?
 
-38
+36
 00:02:10,040 --> 00:02:11,640
 Ja, das kann man wohl sagen.
 
-39
+37
 00:02:11,680 --> 00:02:12,680
 Da ist sie ja.
 
-40
+38
 00:02:15,830 --> 00:02:18,595
 Na, Schnucki,
 du kommst auch jeden Tag später.
 
-41
+39
 00:02:19,800 --> 00:02:24,800
 Nicht so langsam, wir wollen los!
 
-42
+40
 00:02:25,890 --> 00:02:26,410
 Peter!
 
-43
+41
 00:02:26,410 --> 00:02:27,410
 Ja?
 
-44
+42
 00:02:27,590 --> 00:02:29,110
 Sei so lieb und warte mal.
 
-45
+43
 00:02:29,150 --> 00:02:30,150
 Was ist denn?
 
-46
+44
 00:02:31,960 --> 00:02:34,020
 Ich habe leider keine sehr gute Nachricht.
 
-47
+45
 00:02:34,040 --> 00:02:36,460
 Er will Schnucki morgen in die
 Stadt bringen und verkaufen.
 
-48
+46
 00:02:36,500 --> 00:02:37,100
 Nein!
 
-49
+47
 00:02:37,140 --> 00:02:41,375
 Doch, ich habe noch versucht,
 mit ihm zu reden, aber es hat keinen Sinn.
 
-50
+48
 00:02:57,490 --> 00:03:00,170
 Alle miteinander sind sie so dumm,
 dass es ihnen wehtun müsste.
 
-51
+49
 00:03:00,210 --> 00:03:02,739
 Und du weißt noch nicht mal,
 worum es geht.
 
-52
+50
 00:03:03,900 --> 00:03:07,480
 Da arbeitet man von morgens bis abends.
 
-53
+51
 00:03:07,520 --> 00:03:09,280
 Schnucki sollte verkauft werden.
 
-54
+52
 00:03:09,320 --> 00:03:13,120
 Alle Mühen, Sorgen und Gefahren
 der letzten Tage waren umsonst.
 
-55
+53
 00:03:13,160 --> 00:03:17,200
 An diesem Morgen fiel Peter der
 Aufstieg zur Alm sehr, sehr schwer.
 
-56
+54
 00:03:19,480 --> 00:03:21,640
 Das müsste sogar für
 Peters Hunger reichen.
 
-57
+55
 00:03:21,680 --> 00:03:23,740
 Wir wollen heute noch viel
 weiter hinaufsteigen.
 
-58
+56
 00:03:23,740 --> 00:03:27,620
 Da oben wachsen bestimmt noch viel
 bessere Kräuter als hier unten bei uns.
 
-59
+57
 00:03:27,660 --> 00:03:30,580
 Seid aber vorsichtig,
 es wird jetzt schon sehr windig.
 
-60
+58
 00:03:30,620 --> 00:03:32,100
 Ja, ja, das stimmt.
 
-61
+59
 00:03:32,260 --> 00:03:34,040
 Wir sind doch immer vorsichtig.
 
-62
+60
 00:03:34,080 --> 00:03:36,500
 Versprichst du mir auch,
 dass du heute dem Peter gehorchst?
 
-63
+61
 00:03:36,540 --> 00:03:39,340
 Wenn er sagt, es wird zu gefährlich,
 dann stimmt das auch.
 
-64
+62
 00:03:39,380 --> 00:03:41,080
 Hörst du mir eigentlich zu?
 
-65
+63
 00:03:41,120 --> 00:03:42,360
 Aber ja, natürlich.
 
-66
+64
 00:03:42,400 --> 00:03:43,480
 Ich hab alles verstanden.
 
-67
+65
 00:03:43,480 --> 00:03:44,715
 Ich muss jetzt gehen.
 
-68
+66
 00:03:46,160 --> 00:03:47,240
 Auf Wiedersehen. Bis heute Abend!
 
-69
+67
 00:03:47,280 --> 00:03:48,600
 Guten Morgen, Peter!
 
-70
+68
 00:03:52,530 --> 00:03:54,550
 Welche Ziege kommt in meine Arme?
 
-71
+69
 00:03:54,690 --> 00:03:56,070
 Liebes Schnuckilein.
 
-72
+70
 00:03:56,110 --> 00:03:58,170
 Hast du schon Milch gegeben, Schnucki?
 
-73
+71
 00:03:58,210 --> 00:03:59,210
 Peter!
 
-74
+72
 00:03:59,390 --> 00:04:00,890
 Guten Morgen, Heidi.
 
-75
+73
 00:04:01,190 --> 00:04:02,730
 Guten Morgen, Peter!
 
-76
+74
 00:04:03,710 --> 00:04:04,710
 Ach ja.
 
-77
+75
 00:04:05,250 --> 00:04:07,070
 Hast du schon zugenommen?
 
-78
+76
 00:04:07,150 --> 00:04:08,370
 Lass mal sehen.
 
-79
+77
 00:04:14,740 --> 00:04:15,500
 Was soll das?
 
-80
+78
 00:04:15,540 --> 00:04:17,920
 Ich kann sie kaum noch heben,
 so viel hat sie zugenommen.
 
-81
+79
 00:04:17,960 --> 00:04:19,800
 Sie ist schon viel schwerer als gestern.
 
-82
+80
 00:04:19,840 --> 00:04:21,220
 Peter, guten Morgen.
 
-83
+81
 00:04:22,660 --> 00:04:23,820
 Habt ihr es gesehen?
 
-84
+82
 00:04:23,860 --> 00:04:28,684
 Heidi sagt, ihr wollt heute noch höher hinauf,
 das gefällt mir ganz und gar nicht.
 
-85
+83
 00:04:29,430 --> 00:04:32,770
 Mir auch nicht, aber wir steigen
 heute sowieso nirgendwo mehr rauf.
 
-86
+84
 00:04:32,810 --> 00:04:34,190
 Was soll das heißen?
 
-87
+85
 00:04:34,230 --> 00:04:36,470
 Kennst du denn weiter unten
 einen besseren Platz?
 
-88
+86
 00:04:36,510 --> 00:04:38,870
 Nein, ich kenne keinen
 besseren Platz weiter unten.
 
-89
+87
 00:04:38,910 --> 00:04:41,430
 Und wenn ich einen wüsste,
 dann würden wir ihn überhaupt nicht mehr brauchen.
 
-90
+88
 00:04:41,470 --> 00:04:42,610
 Was meinst du damit?
 
-91
+89
 00:04:42,650 --> 00:04:45,474
 Lässt du dir von dem
 bisschen Wind Angst machen?
 
-92
+90
 00:04:45,610 --> 00:04:47,210
 Es hat alles keinen Sinn mehr.
 
-93
+91
 00:04:47,250 --> 00:04:49,050
 Sie wollen Schnucki morgen verkaufen.
 
-94
+92
 00:04:49,090 --> 00:04:50,090
 Nein!
 
-95
+93
 00:05:07,300 --> 00:05:10,400
 Oje.
 
-96
+94
 00:05:23,730 --> 00:05:25,850
 Zeig mal,
 dass du ein guter Ziegenhirte bist.
 
-97
+95
 00:05:25,890 --> 00:05:29,130
 Ein Hirte liebt alle seine Ziegen
 und nicht nur eine einzige.
 
-98
+96
 00:05:29,170 --> 00:05:30,170
 Komm mit.
 
-99
+97
 00:05:30,890 --> 00:05:31,590
 Lass mich.
 
-100
+98
 00:05:31,630 --> 00:05:33,410
 Das bringt doch auch nichts.
 
-101
+99
 00:05:33,450 --> 00:05:34,450
 Los, komm.
 
-102
+100
 00:05:34,690 --> 00:05:36,490
 Lass mich in Ruhe, ich will nicht.
 
-103
+101
 00:05:36,530 --> 00:05:39,236
 Hör auf zu weinen,
 das hilft doch auch nichts.
 
-104
+102
 00:06:03,990 --> 00:06:06,770
 Haben sie denn nicht gemerkt,
 dass sie schon gewachsen ist?
 
-105
+103
 00:06:06,810 --> 00:06:07,290
 Halt!
 
-106
+104
 00:06:07,290 --> 00:06:08,090
 Was ist denn?
 
-107
+105
 00:06:08,130 --> 00:06:10,770
 Nein, nein, nein,
 ich gehe keinen Schritt weiter.
 
-108
+106
 00:06:10,810 --> 00:06:12,339
 Komm, wir gehen weiter.
 
-109
+107
 00:06:12,850 --> 00:06:14,615
 Wir können doch nichts machen.
 
-110
+108
 00:06:19,430 --> 00:06:21,570
 Ich kann sie einfach nicht verstehen.
 
-111
+109
 00:06:21,610 --> 00:06:24,257
 Schnucki ist doch schon
 viel größer geworden.
 
-112
+110
 00:06:32,760 --> 00:06:34,360
 Heidi, nun beruhig dich doch endlich.
 
-113
+111
 00:06:34,400 --> 00:06:35,880
 Ich kann da doch auch nichts machen.
 
-114
+112
 00:06:35,920 --> 00:06:37,730
 Wenn ich reich wäre,
 würde ich Schnucki für uns
 
-115
+113
 00:06:37,730 --> 00:06:39,540
 beide kaufen,
 aber ich habe nun mal kein Geld.
 
-116
+114
 00:06:39,560 --> 00:06:40,640
 Was soll ich denn tun?
 
-117
+115
 00:06:40,680 --> 00:06:43,180
 Nun hör mit dieser Dauerweinerei auf.
 
-118
+116
 00:06:43,220 --> 00:06:44,920
 Das hilft uns auch kein bisschen weiter.
 
-119
+117
 00:06:44,960 --> 00:06:48,200
 Aber mir hilft es. Wenn ich weine,
 kann ich besser nachdenken.
 
-120
+118
 00:06:48,240 --> 00:06:50,593
 Vielleicht fällt mir ja noch was ein.
 
-121
+119
 00:06:52,320 --> 00:06:55,967
 Ich wüsste wirklich nicht,
 was einem da noch einfallen könnte.
 
-122
+120
 00:07:01,810 --> 00:07:04,030
 Komm, Heidi, lass uns weitergehen.
 
-123
+121
 00:07:04,070 --> 00:07:05,570
 Im Moment können wir nichts tun.
 
-124
+122
 00:07:05,610 --> 00:07:07,170
 Ich werde nicht weitergehen.
 
-125
+123
 00:07:07,210 --> 00:07:10,386
 Ich bleibe hier sitzen,
 bis mir was eingefallen ist.
 
-126
+124
 00:07:24,300 --> 00:07:27,200
 Ja, Schnucki, ja, Schnucki.
 
-127
+125
 00:07:37,100 --> 00:07:41,660
 Hierher, Schnucki! Schneller, hier lang!
 
-128
+126
 00:07:41,700 --> 00:07:46,100
 Hierher, Schnucki, zu mir!
 Mir ist etwas eingefallen! Hurra!
 
-129
+127
 00:07:47,100 --> 00:07:50,860
 Mach mir das mal nach!
 Ich springe höher als du. Aufgepasst, hau ruck!
 
-130
+128
 00:07:50,900 --> 00:07:55,360
 Immer rund im Kreis herum und um und um...
 
-131
+129
 00:07:55,400 --> 00:08:00,200
 Und eins und zwei und eins und zwei...
 
-132
+130
 00:08:02,300 --> 00:08:03,500
 Achtung!
 
-133
+131
 00:08:04,300 --> 00:08:07,006
 Und du kommst ganz schnell
 in meine Arme rein!
 
-134
+132
 00:08:07,300 --> 00:08:08,500
 Achtung!
 
-135
+133
 00:08:09,300 --> 00:08:11,400
 Aua! Aua!
 
-136
+134
 00:08:11,600 --> 00:08:15,260
 Mich holst du doch nicht ein!
 Gib dir keine Mühe! Ich bin schneller!
 
-137
+135
 00:08:15,300 --> 00:08:18,200
 Jetzt musst du wieder mir nachlaufen!
 
-138
+136
 00:08:19,000 --> 00:08:21,460
 Die werden da unten Augen machen!
 Die werden staunen!
 
-139
+137
 00:08:21,500 --> 00:08:22,960
 Was meinst du, Peter?
 
-140
+138
 00:08:23,000 --> 00:08:25,200
 Denen werden wir's zeigen!
 
-141
+139
 00:08:27,200 --> 00:08:29,600
 Sag doch was.
 
-142
+140
 00:08:31,000 --> 00:08:33,600
 Und du, streng dich an!
 
-143
+141
 00:08:54,320 --> 00:08:56,202
 Und wenn es nicht gut geht?
 
-144
+142
 00:09:18,520 --> 00:09:20,461
 Du hast noch kein Stück gegessen.
 
-145
+143
 00:09:21,720 --> 00:09:22,940
 Sag doch wenigstens was.
 
-146
+144
 00:09:22,980 --> 00:09:24,840
 Ich weiß nicht, was ich sagen soll.
 
-147
+145
 00:09:24,880 --> 00:09:26,704
 Und ich hab auch keinen Hunger.
 
-148
+146
 00:09:55,000 --> 00:09:55,880
 Peter, schau doch mal!
 
-149
+147
 00:09:55,920 --> 00:09:56,660
 Da!
 
-150
+148
 00:09:56,700 --> 00:09:57,760
 Und da drüben!
 
-151
+149
 00:09:57,800 --> 00:09:58,859
 Alles voll!
 
-152
+150
 00:10:45,800 --> 00:10:48,000
 Peter?
 
-153
+151
 00:10:48,800 --> 00:10:50,800
 Ja, was ist?
 
-154
+152
 00:10:52,210 --> 00:10:54,270
 Was ist, wenn er es uns verbietet?
 Vielleicht will er sie ja gar nicht haben.
 
-155
+153
 00:10:54,310 --> 00:10:55,690
 Wo wollen wir sie denn dann hinbringen?
 
-156
+154
 00:10:55,730 --> 00:10:56,910
 Ich habe irgendwie Angst.
 
-157
+155
 00:10:56,950 --> 00:10:57,610
 Ja?
 
-158
+156
 00:10:57,650 --> 00:10:58,670
 Meinst du, das tut er?
 
-159
+157
 00:10:58,710 --> 00:10:59,945
 Das glaube ich nicht.
 
-160
+158
 00:11:00,010 --> 00:11:01,410
 Josef, sei heute mal leise.
 
-161
+159
 00:11:01,450 --> 00:11:04,830
 Es wird kein einziges Mal gebellt,
 und du darfst nicht meckern.
 
-162
+160
 00:11:04,870 --> 00:11:07,270
 Du wirst das wohl doch
 nicht heimlich machen.
 
-163
+161
 00:11:07,310 --> 00:11:08,170
 Doch, warum nicht?
 
-164
+162
 00:11:08,210 --> 00:11:09,570
 Fällt dir vielleicht was Besseres ein?
 
-165
+163
 00:11:09,610 --> 00:11:11,170
 Wir müssen doch Zeit gewinnen, oder?
 
-166
+164
 00:11:11,210 --> 00:11:12,310
 Ja, aber...
 
-167
+165
 00:11:12,310 --> 00:11:13,810
 Mach nicht so ein Gesicht.
 
-168
+166
 00:11:13,850 --> 00:11:15,430
 Ich will sie ja überhaupt nicht stehlen.
 
-169
+167
 00:11:15,450 --> 00:11:16,730
 Ich leihe sie mir doch nur aus.
 
-170
+168
 00:11:16,770 --> 00:11:17,829
 Komm, Schnucki.
 
-171
+169
 00:11:19,990 --> 00:11:21,210
 Das kann nicht gut gehen.
 
-172
+170
 00:11:21,250 --> 00:11:22,426
 Hey, warte auf mich!
 
-173
+171
 00:11:22,510 --> 00:11:24,250
 Das kannst du nicht heimlich machen.
 
-174
+172
 00:11:24,290 --> 00:11:25,830
 Wir brauchen die Hilfe vom Almöhi.
 
-175
+173
 00:11:25,870 --> 00:11:29,694
 Und was sollen wir machen,
 wenn er es verbietet, du Schlauberger?
 
-176
+174
 00:11:29,750 --> 00:11:32,270
 Wenn es rauskommt,
 geben sie mir an allem die Schuld.
 
-177
+175
 00:11:32,310 --> 00:11:33,730
 Na und, dann geben sie
 dir eben die Schuld.
 
-178
+176
 00:11:33,770 --> 00:11:36,870
 Das ist immer noch besser,
 als Schnucki zu verkaufen.
 
-179
+177
 00:11:36,910 --> 00:11:40,290
 Du könntest wenigstens mal eine Sekunde
 daran denken, was aus mir wird.
 
-180
+178
 00:11:40,330 --> 00:11:41,830
 Du warst doch einverstanden damit.
 
-181
+179
 00:11:41,870 --> 00:11:46,105
 Ich verstehe überhaupt nicht,
 warum du dich auf einmal so anstellst.
 
-182
+180
 00:11:48,050 --> 00:11:49,490
 Oh, die hat einen Dickkopf.
 
-183
+181
 00:11:49,530 --> 00:11:53,824
 Mich ärgert nur, dass mir nie schnell
 genug einfällt, was ich sagen soll.
 
-184
+182
 00:12:20,500 --> 00:12:21,700
 Psst! Der Großvater darf dich nicht hören.
 
-185
+183
 00:12:21,740 --> 00:12:22,740
 Heidi?
 
-186
+184
 00:12:23,840 --> 00:12:24,840
 Ja?
 
-187
+185
 00:12:25,820 --> 00:12:27,540
 Hast du Streit mit Peter?
 
-188
+186
 00:12:27,580 --> 00:12:29,700
 Nein, ja, ja, nein.
 
-189
+187
 00:12:30,380 --> 00:12:32,540
 Habt ihr beiden nun Streit oder nicht?
 
-190
+188
 00:12:32,580 --> 00:12:34,180
 Wie soll ich das verstehen?
 
-191
+189
 00:12:34,220 --> 00:12:35,740
 Na los, erzähl mal.
 
-192
+190
 00:12:45,040 --> 00:12:46,480
 Was ist denn mit dir los, Josef?
 
-193
+191
 00:12:46,520 --> 00:12:48,167
 Hat er irgendwas angestellt?
 
-194
+192
 00:12:48,220 --> 00:12:50,820
 Es ist alles in Ordnung, er ist nur müde.
 
-195
+193
 00:12:50,860 --> 00:12:53,566
 Na, Heidi, verheimlichst du mir etwas?
 
-196
+194
 00:12:53,680 --> 00:12:55,460
 Das wird schon nichts Schlimmes sein.
 
-197
+195
 00:12:55,500 --> 00:12:56,400
 Wo willst du hin?
 
-198
+196
 00:12:56,440 --> 00:12:57,440
 Was ist denn?
 
-199
+197
 00:12:59,380 --> 00:13:01,940
 Schwänli und Bärli haben heute
 besonders viel gefressen.
 
-200
+198
 00:13:01,940 --> 00:13:04,440
 Das freut mich, da werden sie
 heute Abend viel Milch geben.
 
-201
+199
 00:13:04,480 --> 00:13:07,539
 Ich gebe ihnen noch etwas Salz,
 das tut ihnen gut.
 
-202
+200
 00:13:08,040 --> 00:13:09,864
 Schwänli, Bärli, kommt hierher!
 
-203
+201
 00:13:24,240 --> 00:13:25,240
 Schnucki?
 
-204
+202
 00:13:30,840 --> 00:13:34,420
 Du willst mir doch wohl nicht erzählen,
 du hast Schnucki unterwegs verloren.
 
-205
+203
 00:13:34,460 --> 00:13:35,600
 Erwartest du, dass ich das glaube?
 
-206
+204
 00:13:35,640 --> 00:13:36,640
 Gib Antwort!
 
-207
+205
 00:13:38,420 --> 00:13:39,539
 Hast du deine Sprache verloren,
 
-208
+206
 00:13:39,539 --> 00:13:42,774
 oder hast du dich vor deinen
 eigenen Lügen erschrocken?
 
-209
+207
 00:13:43,380 --> 00:13:45,460
 Setz dich in Bewegung und
 bring Schnucki wieder her,
 
-210
+208
 00:13:45,460 --> 00:13:47,640
 oder muss ich dir erst noch
 Beine machen, mein Sohn?
 
-211
+209
 00:13:47,680 --> 00:13:48,680
 Nein!
 
-212
+210
 00:13:48,780 --> 00:13:50,660
 Also gut, dann raus mit der Sprache.
 
-213
+211
 00:13:50,660 --> 00:13:52,040
 Wo hast du die Ziege gelassen?
 
-214
+212
 00:13:52,040 --> 00:13:53,334
 Hast du sie versteckt?
 
-215
+213
 00:13:56,050 --> 00:13:57,403
 Sie ist beim Almöhi!
 
-216
+214
 00:13:59,350 --> 00:14:00,950
 Die Heidi hat sie oben behalten.
 
-217
+215
 00:14:00,990 --> 00:14:02,910
 Sie will sie erst noch mehr füttern.
 
-218
+216
 00:14:02,950 --> 00:14:04,010
 Es ist meine Ziege!
 
-219
+217
 00:14:04,050 --> 00:14:05,390
 Das weiß ja auch jeder.
 
-220
+218
 00:14:05,430 --> 00:14:06,750
 Du anscheinend nicht.
 
-221
+219
 00:14:07,630 --> 00:14:10,454
 Sonst hättest du sie ja
 wohl wieder mitgebracht.
 
-222
+220
 00:14:31,100 --> 00:14:32,260
 Heidi?
 
-223
+221
 00:14:32,300 --> 00:14:33,360
 Ja?
 
-224
+222
 00:14:33,400 --> 00:14:37,459
 Heidi, du weißt hoffentlich,
 dass wir Schnucki nicht behalten können.
 
-225
+223
 00:14:37,780 --> 00:14:38,780
 Stillhalten!
 
-226
+224
 00:14:42,610 --> 00:14:43,610
 Bleib hier!
 
-227
+225
 00:14:51,480 --> 00:14:54,774
 Wollen wir doch mal sehen,
 ob wir das nicht auch können.
 
-228
+226
 00:14:55,860 --> 00:14:56,860
 So.
 
-229
+227
 00:15:03,090 --> 00:15:04,050
 Hörst du, Schnucki?
 
-230
+228
 00:15:04,070 --> 00:15:05,070
 Es geht!
 
-231
+229
 00:15:14,070 --> 00:15:16,894
 Wenn du fertig bist, komm bitte rein, ja?
 
-232
+230
 00:15:27,120 --> 00:15:29,591
 Schau mal, Schnucki, du kannst stolz sein.
 
-233
+231
 00:15:38,000 --> 00:15:39,000
 Sehr gut.
 
-234
+232
 00:15:39,180 --> 00:15:44,120
 Großvater, Großvater, versuchst du auch
 mal einen Schluck von dieser Milch?
 
-235
+233
 00:15:45,080 --> 00:15:46,940
 Ja, zeig mal her.
 
-236
+234
 00:15:51,190 --> 00:15:52,661
 Einen großen Schluck, ja?
 
-237
+235
 00:16:04,280 --> 00:16:05,200
 Sehr, sehr gut.
 
-238
+236
 00:16:05,240 --> 00:16:07,780
 Die Milch schmeckt ausgezeichnet,
 wirklich.
 
-239
+237
 00:16:08,400 --> 00:16:11,120
 So gut wie jede andere Ziegenmilch?
 
-240
+238
 00:16:13,840 --> 00:16:16,480
 Wir haben es geschafft, wir haben es geschafft!
 Schnucki gibt Milch, richtige,
 
-241
+239
 00:16:16,480 --> 00:16:18,892
 wunderbare Ziegenmilch, die gut schmeckt!
 
-242
+240
 00:16:42,100 --> 00:16:44,000
 Guten Morgen, Peter.
 
-243
+241
 00:16:44,500 --> 00:16:47,200
 Beeil dich, ich muss dir was erzählen.
 
-244
+242
 00:16:47,900 --> 00:16:51,000
 Ich habe eine Überraschung für dich.
 
-245
+243
 00:16:55,830 --> 00:16:57,889
 Kommt jemand mit dem Peter mit?
 
-246
+244
 00:16:58,510 --> 00:16:59,630
 Überlass das Reden mir.
 
-247
+245
 00:16:59,670 --> 00:17:01,330
 Ich weiß, wie man mit dem umgehen muss.
 
-248
+246
 00:17:01,370 --> 00:17:02,190
 Nur Mut.
 
-249
+247
 00:17:02,230 --> 00:17:04,550
 Hältst du noch für richtig,
 was du getan hast?
 
-250
+248
 00:17:04,590 --> 00:17:05,590
 Ach so.
 
-251
+249
 00:17:06,050 --> 00:17:08,930
 Ich verschwinde doch
 lieber für einen Moment.
 
-252
+250
 00:17:28,210 --> 00:17:30,110
 Also gut, komm raus, Almöhi!
 
-253
+251
 00:17:30,310 --> 00:17:32,850
 Ich will wissen,
 was du mit meiner Ziege gemacht hast.
 
-254
+252
 00:17:32,890 --> 00:17:36,290
 Ich weiß, dass du da bist,
 oder soll ich die Tür einschlagen?
 
-255
+253
 00:17:36,330 --> 00:17:39,010
 Du Dieb, warum sagst du denn gar nichts?
 
-256
+254
 00:17:39,510 --> 00:17:42,170
 In der Hütte redet es sich leichter,
 komm rein.
 
-257
+255
 00:17:42,210 --> 00:17:45,930
 Du lässt doch sonst niemanden in deine Hütte,
 was soll das auf einmal?
 
-258
+256
 00:17:45,970 --> 00:17:48,510
 Das soll gar nichts,
 ich will mit dir reden, das ist alles.
 
-259
+257
 00:17:48,550 --> 00:17:49,550
 Wieso?
 
-260
+258
 00:17:57,820 --> 00:18:00,880
 Schnucki ist bei mir,
 und da ist sie auch sehr gut aufgehoben.
 
-261
+259
 00:18:00,920 --> 00:18:02,300
 So, gut aufgehoben.
 
-262
+260
 00:18:02,340 --> 00:18:05,516
 Und du gibst auch noch zu,
 dass du sie gestohlen hast!
 
-263
+261
 00:18:06,710 --> 00:18:07,390
 Was willst du?
 
-264
+262
 00:18:07,390 --> 00:18:08,170
 Was soll das?
 
-265
+263
 00:18:08,210 --> 00:18:09,210
 Ja, trink.
 
-266
+264
 00:18:09,350 --> 00:18:11,470
 Wer weiß, was das für ein Zeug ist.
 
-267
+265
 00:18:11,510 --> 00:18:13,804
 Das ist reine Ziegenmilch, versuch sie.
 
-268
+266
 00:18:16,880 --> 00:18:17,240
 Ziegenmilch?
 
-269
+267
 00:18:17,260 --> 00:18:19,613
 Ich weiß doch, wie Ziegenmilch schmeckt.
 
-270
+268
 00:18:23,060 --> 00:18:24,280
 Wie findest du die Milch?
 
-271
+269
 00:18:24,320 --> 00:18:26,380
 Schmeckt sie dir schlechter
 als andere Ziegenmilch?
 
-272
+270
 00:18:26,420 --> 00:18:28,340
 Nein, ganz und gar nicht.
 
-273
+271
 00:18:28,380 --> 00:18:30,180
 Du kannst stolz auf deine Ziege sein.
 
-274
+272
 00:18:30,220 --> 00:18:31,800
 Ich habe damit nichts zu tun.
 
-275
+273
 00:18:31,840 --> 00:18:34,520
 Wenn hier jemand Grund hat,
 stolz zu sein, dann hast du ihn.
 
-276
+274
 00:18:34,560 --> 00:18:37,214
 Die Milch ist von deiner eigenen Ziege,
 von der Ziege,
 
-277
+275
 00:18:37,214 --> 00:18:40,214
 die du an den Metzger verkaufen willst.
 
-278
+276
 00:18:40,480 --> 00:18:42,520
 Und das wollten dir die Kinder beweisen.
 
-279
+277
 00:18:42,520 --> 00:18:45,696
 Nur deshalb haben sie Schnucki
 hier bei mir versteckt.
 
-280
+278
 00:18:46,220 --> 00:18:48,144
 Aber Dummköpfe können
 natürlich nicht erkennen,
 
-281
+279
 00:18:48,144 --> 00:18:50,040
 was sie an einer solchen Ziege haben.
 
-282
+280
 00:18:50,080 --> 00:18:51,540
 Wag es nicht, mich so zu nennen!
 
-283
+281
 00:18:51,580 --> 00:18:54,040
 Du hältst dich wohl für
 ganz besonders schlau.
 
-284
+282
 00:18:54,060 --> 00:18:56,800
 Wenn einer hier ein Dummkopf ist,
 dann bist du es.
 
-285
+283
 00:18:56,840 --> 00:18:58,160
 Was bildest du dir ein?
 
-286
+284
 00:18:58,200 --> 00:18:59,929
 Du erwartest doch wohl nicht,
 dass ich dir glaube,
 
-287
+285
 00:18:59,929 --> 00:19:01,620
 dass diese Milch von Schnucki ist.
 
-288
+286
 00:19:01,660 --> 00:19:03,623
 Ich habe mir nur eingebildet,
 man könnte mit
 
-289
+287
 00:19:03,623 --> 00:19:06,060
 dir reden wie mit einem
 vernünftigen Menschen.
 
-290
+288
 00:19:06,100 --> 00:19:06,980
 Was?
 
-291
+289
 00:19:07,020 --> 00:19:09,844
 Steck deine Nase nicht in
 meine Angelegenheiten.
 
-292
+290
 00:19:10,460 --> 00:19:12,200
 Ich bin an allem schuld.
 
-293
+291
 00:19:13,170 --> 00:19:14,330
 Großvater kann nichts dazu.
 
-294
+292
 00:19:14,370 --> 00:19:16,488
 Er hat es noch nicht einmal gewollt.
 
-295
+293
 00:19:17,390 --> 00:19:19,793
 Ich habe Schnucki vor Ihnen versteckt,
 weil ich nicht wollte,
 
-296
+294
 00:19:19,793 --> 00:19:21,350
 dass Sie sie an den Metzger verkaufen.
 
-297
+295
 00:19:21,390 --> 00:19:22,230
 Das ist alles.
 
-298
+296
 00:19:22,270 --> 00:19:23,330
 Was sagt sie da?
 
-299
+297
 00:19:28,660 --> 00:19:30,778
 Den ganzen Sommer lang
 haben wir für sie frische
 
-300
+298
 00:19:30,778 --> 00:19:32,740
 Kräuter gesucht,
 damit sie gute Milch gibt.
 
-301
+299
 00:19:32,780 --> 00:19:35,740
 Und sie gibt gute Milch,
 und sie ist auch gewachsen.
 
-302
+300
 00:19:35,780 --> 00:19:38,120
 Aber Schnucki ist meine Ziege,
 sie gehört mir.
 
-303
+301
 00:19:38,160 --> 00:19:40,060
 Wer hat dir gesagt,
 dass du das tun sollst?
 
-304
+302
 00:19:40,100 --> 00:19:41,500
 Das hat uns niemand gesagt.
 
-305
+303
 00:19:41,540 --> 00:19:43,503
 Das haben Peter und ich
 von ganz alleine getan,
 
-306
+304
 00:19:43,503 --> 00:19:45,940
 weil wir beide Schnucki nämlich sehr,
 sehr gern haben.
 
-307
+305
 00:19:45,980 --> 00:19:47,780
 Sie ist die schönste Ziege der Welt.
 
-308
+306
 00:19:47,820 --> 00:19:49,640
 Und außerdem ist sie meine Freundin.
 
-309
+307
 00:19:49,680 --> 00:19:50,960
 Hä, Freundin?
 
-310
+308
 00:19:51,800 --> 00:19:55,340
 Ja, sie ist meine Freundin,
 und ich würde sehr gerne zeigen, wie sie Milch gibt.
 
-311
+309
 00:19:55,380 --> 00:19:57,060
 So gute Milch gibt keine.
 
-312
+310
 00:19:57,100 --> 00:20:00,629
 Wie soll ich es Ihnen denn zeigen,
 wenn Sie nicht mitkommen?
 
-313
+311
 00:20:07,900 --> 00:20:11,140
 Nein, das kann und will ich nicht glauben.
 
-314
+312
 00:20:11,180 --> 00:20:12,280
 Du siehst es doch!
 
-315
+313
 00:20:12,320 --> 00:20:14,849
 Schon, aber ich glaube nicht,
 was ich sehe.
 
-316
+314
 00:20:18,170 --> 00:20:20,590
 Hier, bitte, versuchen Sie die Milch.
 
-317
+315
 00:20:20,810 --> 00:20:22,670
 Nicht viel, aber sehr gut.
 
-318
+316
 00:20:22,930 --> 00:20:24,450
 Warum trinken Sie denn nicht?
 
-319
+317
 00:20:24,490 --> 00:20:26,190
 Ist was mit der Milch?
 
-320
+318
 00:20:26,230 --> 00:20:27,230
 Nein.
 
-321
+319
 00:20:38,730 --> 00:20:39,450
 Gut.
 
-322
+320
 00:20:39,490 --> 00:20:40,670
 Was habe ich gesagt?
 
-323
+321
 00:20:40,710 --> 00:20:42,050
 Nicht viel, aber sehr gut.
 
-324
+322
 00:20:42,090 --> 00:20:43,090
 Ja.
 
-325
+323
 00:20:44,190 --> 00:20:46,830
 Peter, warum hast du mir davon
 unten im Dorf nichts erzählt?
 
-326
+324
 00:20:46,870 --> 00:20:49,610
 Ich habe dich doch oft genug gefragt,
 was mit der Ziege los ist.
 
-327
+325
 00:20:49,650 --> 00:20:50,410
 Es ging nicht.
 
-328
+326
 00:20:50,450 --> 00:20:53,630
 Jedes Mal, wenn ich erzählen wollte,
 haben Sie mich angeschrien.
 
-329
+327
 00:20:53,670 --> 00:20:54,770
 Ich wollte doch.
 
-330
+328
 00:20:54,810 --> 00:20:56,750
 Aber Sie haben mich ja
 nie ausreden lassen.
 
-331
+329
 00:20:56,790 --> 00:20:59,010
 Bitte, bitte,
 bitte verkaufen Sie Schnucki nicht.
 
-332
+330
 00:20:59,050 --> 00:21:01,050
 Sie ist doch so lieb und so klein.
 
-333
+331
 00:21:02,040 --> 00:21:05,107
 Bitte, bitte nicht! Wir geben uns
 viel Mühe mit ihr, und dann wächst
 
-334
+332
 00:21:05,107 --> 00:21:09,696
 sie und wird riesengroß und gibt
 mehr Milch als alle anderen Ziegen.
 
-335
+333
 00:21:10,930 --> 00:21:13,510
 Ich weiß nicht,
 was soll man dagegen schon sagen?
 
-336
+334
 00:21:13,550 --> 00:21:15,670
 Du scheinst diese Ziege
 wirklich gern zu haben.
 
-337
+335
 00:21:15,710 --> 00:21:17,651
 Warum sagen Sie nicht einfach Ja?
 
-338
+336
 00:21:18,370 --> 00:21:20,150
 Ja, also gut.
 
-339
+337
 00:21:20,190 --> 00:21:22,330
 Ihr sollt ruhig mal zeigen, was ihr könnt.
 
-340
+338
 00:21:22,370 --> 00:21:25,870
 Ich geb euch ein Jahr,
 um aus Schnucki eine richtige Ziege zu machen.
 
-341
+339
 00:21:25,910 --> 00:21:27,170
 Ja, hurra!
 
-342
+340
 00:21:27,450 --> 00:21:28,450
 Danke!
 
-343
+341
 00:21:29,750 --> 00:21:31,710
 Na, ich gratuliere.
 
-344
+342
 00:21:32,150 --> 00:21:34,070
 Peter, Schnucki, das müssen wir feiern.
 
-345
+343
 00:21:34,070 --> 00:21:34,730
 Komm, schnell!
 
-346
+344
 00:21:34,770 --> 00:21:35,946
 Ja, ich komme schon!
 
-347
+345
 00:21:37,440 --> 00:21:38,920
 Komm, Josef!
 
-348
+346
 00:21:59,190 --> 00:22:01,543
 Der war zum Schluss so weich wie Butter.
 
-349
+347
 00:22:04,150 --> 00:22:07,036
 Dass Heidi und Peter vor Glück
 und Übermut nicht mehr wussten,
 
-350
+348
 00:22:07,036 --> 00:22:09,170
 was sie anstellen sollten,
 ist verständlich.
 
-351
+349
 00:22:09,210 --> 00:22:12,530
 Sie sprangen und rannten
 und tobten den ganzen Tag.
 
-352
+350
 00:22:12,590 --> 00:22:17,510
 Und selbst Josef, der doch so gern schläft,
 konnte nicht still sitzen bleiben.
 
-353
+351
 00:22:18,930 --> 00:22:22,150
 Sie hatten ein ganzes Jahr Zeit,
 Schnucki zu hegen und zu pflegen.
 
-354
+352
 00:22:22,190 --> 00:22:26,450
 Und ohne dass sie es aussprechen mussten,
 nahmen sich beide fest vor, alle Kräuter
 
-355
+353
 00:22:26,450 --> 00:22:29,990
 zu suchen, die nötig waren,
 um aus Schnucki eine gute Milchziege zu machen.
 
-356
+354
 00:22:30,030 --> 00:22:31,750
 Und wenn sie noch höher steigen,
 
-357
+355
 00:22:31,750 --> 00:22:34,691
 noch weiter laufen mussten,
 sie wollten alles tun.
 
-358
+356
 00:22:45,750 --> 00:22:47,310
 Der Sommer ging schnell zu Ende.
 
-359
+357
 00:22:47,350 --> 00:22:48,730
 Der erste Schnee fiel.
 
-360
+358
 00:22:48,770 --> 00:22:52,910
 Und für Heidi begann wieder die lange
 Wartezeit auf Sonne und festen Schnee.
 
-361
+359
 00:22:52,950 --> 00:22:55,556
 Jeden Morgen freute sie sich darauf,
 dass Peter sie mit
 
-362
+360
 00:22:55,556 --> 00:22:58,792
 dem Schlitten abholte und sie
 hinunter ins Tal brachte.
 
-363
+361
 00:23:04,600 --> 00:23:08,600
 Heidi fuhr gern hinunter, denn unten im
 Dorf konnte sie alte Bekannte treffen.
 
-364
+362
 00:23:08,640 --> 00:23:11,235
 Dort gab es für sie viele Überraschungen,
 
-365
+363
 00:23:11,235 --> 00:23:14,058
 manchmal gute, manchmal weniger gute.
 
-366
+364
 00:23:14,220 --> 00:23:17,320
 Im Dorf war es für Heidi nie langweilig.
 
-367
+365
 00:23:17,440 --> 00:23:21,060
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-368
+366
 00:23:21,100 --> 00:23:28,760
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+367
+00:23:28,800 --> 00:23:36,700
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+368
+00:23:36,900 --> 00:23:43,460
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 369
-00:23:28,800 --> 00:23:36,700
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-370
-00:23:36,900 --> 00:23:43,460
-<i>Heidi, Heidi, komm doch heim</i>
-
-371
 00:23:43,500 --> 00:23:47,900
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

@@ -1,2163 +1,2155 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Jodeln]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>komm doch heim</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find dein Glück</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>komm doch wieder zurück</i>
-
-18
 00:01:33,130 --> 00:01:37,601
 Dieses ungezogene Wesen lässt mich
 einfach in der Landschaft stehen.
 
-19
+17
 00:01:39,600 --> 00:01:43,220
 Ein Brief für Klara,
 einer für dich und einer für dich.
 
-20
+18
 00:01:43,260 --> 00:01:44,820
 Mein Brief ist von der Großmama.
 
-21
+19
 00:01:44,860 --> 00:01:46,460
 Stell dir vor, meiner auch.
 
-22
+20
 00:01:46,500 --> 00:01:48,440
 Das sieht ihr ähnlich,
 dass sie jedem einzeln schreibt.
 
-23
+21
 00:01:48,460 --> 00:01:49,740
 Ich möchte wissen, was drinsteht.
 
-24
+22
 00:01:49,740 --> 00:01:50,540
 Mach auf.
 
-25
+23
 00:01:50,580 --> 00:01:51,580
 Ja.
 
-26
+24
 00:01:53,160 --> 00:01:54,700
 Ich mal wieder nicht.
 
-27
+25
 00:01:54,920 --> 00:01:57,508
 Stell dir vor, Heidi, sie will herkommen.
 
-28
+26
 00:01:58,900 --> 00:02:00,460
 Lest wenigstens laut.
 
-29
+27
 00:02:00,580 --> 00:02:03,780
 Klaras Großmutter schreibt,
 dass sie herkommen will, um uns zu besuchen.
 
-30
+28
 00:02:03,780 --> 00:02:06,074
 Du weißt doch, die Nette aus Frankfurt.
 
-31
+29
 00:02:06,120 --> 00:02:09,000
 Ist das die,
 von der du das dicke Märchenbuch hast?
 
-32
+30
 00:02:09,040 --> 00:02:10,080
 Genau die.
 
-33
+31
 00:02:10,340 --> 00:02:13,200
 Großvater, hast du gehört,
 Klaras Großmutter kommt?
 
-34
+32
 00:02:13,240 --> 00:02:15,500
 Nicht nur gehört, sogar selbst gelesen.
 
-35
+33
 00:02:15,500 --> 00:02:17,265
 In meinem Brief steht es auch.
 
-36
+34
 00:02:17,360 --> 00:02:18,480
 Glaubst du, es stimmt?
 
-37
+35
 00:02:18,520 --> 00:02:20,640
 Wenn Großmutter etwas schreibt,
 dann stimmt es immer.
 
-38
+36
 00:02:20,640 --> 00:02:22,040
 Herrlich, wunderbar.
 
-39
+37
 00:02:28,400 --> 00:02:30,460
 Adelheid, hör auf!
 
-40
+38
 00:02:30,500 --> 00:02:33,700
 Ich sagte, aufhören!
 Auf der Stelle Schluss!
 
-41
+39
 00:02:36,760 --> 00:02:38,820
 Was machst du da mit Fräulein Klara?
 
-42
+40
 00:02:38,860 --> 00:02:40,460
 Soll ihr schwindlig werden?
 
-43
+41
 00:02:40,500 --> 00:02:43,160
 Mir wird nicht schwindlig,
 wir freuen uns nur ein bisschen, das ist alles.
 
-44
+42
 00:02:43,200 --> 00:02:44,500
 Wie nennen Sie Ihr Verhalten?
 
-45
+43
 00:02:44,540 --> 00:02:47,020
 Ich nenne es Affentheater
 und nicht freuen.
 
-46
+44
 00:02:47,060 --> 00:02:50,280
 Eine Dame, Fräulein Klara,
 hat sich immer zurückhaltend zu benehmen.
 
-47
+45
 00:02:50,280 --> 00:02:53,162
 Selbst übermäßige Freude zeigt man nicht.
 
-48
+46
 00:02:53,700 --> 00:02:57,740
 Liebes Fräulein Rottenmeier, wissen Sie,
 dass Sie anfangen, mir leidzutun?
 
-49
+47
 00:02:57,780 --> 00:02:59,600
 Darauf kann ich liebend gern verzichten.
 
-50
+48
 00:02:59,620 --> 00:03:01,470
 Ich weiß, was Sie damit meinen,
 aber Fräulein
 
-51
+49
 00:03:01,470 --> 00:03:04,470
 Klara ist nun einmal
 anders als die anderen.
 
-52
+50
 00:03:05,640 --> 00:03:07,880
 Aber warum sollten Sie das verstehen?
 
-53
+51
 00:03:07,920 --> 00:03:10,140
 Sie ist immerhin eine Sesemann.
 
-54
+52
 00:03:10,340 --> 00:03:13,480
 Und eine Sesemann ist nun
 mal keine Bergbäuerin.
 
-55
+53
 00:03:13,560 --> 00:03:17,080
 Dabei sieht sie genauso
 aus wie normale Menschen.
 
-56
+54
 00:03:17,260 --> 00:03:18,260
 Mann!
 
-57
+55
 00:03:18,380 --> 00:03:19,702
 Irgendwann wirst auch du begreifen,
 
-58
+56
 00:03:19,702 --> 00:03:22,879
 dass man sich nicht ungestraft
 über mich lustig macht.
 
-59
+57
 00:03:26,770 --> 00:03:28,190
 Ist die mal wieder wütend.
 
-60
+58
 00:03:28,190 --> 00:03:30,090
 Habe ich denn vorhin was Falsches gesagt?
 
-61
+59
 00:03:30,130 --> 00:03:31,530
 Nein, das hast du nicht.
 
-62
+60
 00:03:31,570 --> 00:03:32,790
 Sie wird es wohl schon wissen.
 
-63
+61
 00:03:32,830 --> 00:03:37,242
 Und da sie sich mit meiner Großmutter
 nicht versteht, ist sie jetzt wütend.
 
-64
+62
 00:03:38,030 --> 00:03:41,630
 Großmutter kann Fräulein Rottenmeier
 nicht ausstehen, gell, Heidi?
 
-65
+63
 00:03:41,670 --> 00:03:45,611
 Sie hat immer gesagt,
 dass Fräulein Rottenmeier viel zu streng ist.
 
-66
+64
 00:03:53,460 --> 00:03:56,040
 Da steckt doch bestimmt etwas dahinter.
 
-67
+65
 00:03:56,160 --> 00:03:56,620
 Bestimmt.
 
-68
+66
 00:03:56,660 --> 00:04:00,320
 Ich habe ihm geschrieben, dass er herkommen soll,
 um nach dem Rechten zu sehen.
 
-69
+67
 00:04:00,360 --> 00:04:03,580
 Und jetzt kommt seine Mutter,
 ob der Almöhi dahintersteckt?
 
-70
+68
 00:04:03,620 --> 00:04:04,820
 Auf Wiedersehen.
 
-71
+69
 00:04:07,580 --> 00:04:09,740
 Schiebst du mich jetzt
 bitte zur Hütte, Heidi?
 
-72
+70
 00:04:09,780 --> 00:04:09,980
 Ja.
 
-73
+71
 00:04:10,020 --> 00:04:11,020
 Danke.
 
-74
+72
 00:04:11,600 --> 00:04:13,480
 Ich kann's nicht abwarten, Klara.
 
-75
+73
 00:04:13,520 --> 00:04:16,960
 Ich kann's einfach nicht abwarten,
 deine Großmutter wiederzusehen.
 
-76
+74
 00:04:17,000 --> 00:04:19,360
 Ich hab sie so gern gehabt in Frankfurt.
 
-77
+75
 00:04:19,600 --> 00:04:22,125
 Weißt du noch, wie sie mir ihr
 Lieblingszimmer gezeigt hat,
 
-78
+76
 00:04:22,125 --> 00:04:24,478
 damit ich mich irgendwo verstecken kann?
 
-79
+77
 00:04:24,540 --> 00:04:28,952
 Und weißt du noch, wie sie mit uns den
 Ausflug durch die Stadt gemacht hat?
 
-80
+78
 00:04:29,960 --> 00:04:32,973
 Ja, aber weißt du noch,
 wie sie sich als Bär verkleidet hat
 
-81
+79
 00:04:32,973 --> 00:04:36,562
 und uns das Versprechen abgenommen hat,
 immer lustig zu sein?
 
-82
+80
 00:04:37,360 --> 00:04:39,520
 Manchmal hat sie mit mir getanzt,
 und dann haben wir
 
-83
+81
 00:04:39,520 --> 00:04:42,520
 dabei Lieder gesungen,
 die sie mir beigebracht hat.
 
-84
+82
 00:04:42,600 --> 00:04:46,140
 Ja, erinnerst du dich noch,
 wie sie am Abend Blumen ins Glas gezaubert hat?
 
-85
+83
 00:04:46,180 --> 00:04:47,660
 Natürlich weiß ich das noch.
 
-86
+84
 00:04:47,700 --> 00:04:48,960
 Ich erinnere mich an alles.
 
-87
+85
 00:04:49,000 --> 00:04:51,200
 An die Handpuppen,
 die sie uns gekauft hat, zum Beispiel.
 
-88
+86
 00:04:51,240 --> 00:04:52,640
 Und an die Gläsermelodie.
 
-89
+87
 00:04:52,680 --> 00:04:55,840
 Ja, und an die vielen hundert
 Schmetterlinge in meinem Zimmer.
 
-90
+88
 00:04:55,880 --> 00:04:59,460
 Wenn sie da gewesen wäre,
 hätten wir auch das Kätzchen behalten dürfen.
 
-91
+89
 00:04:59,500 --> 00:05:00,460
 Ganz bestimmt.
 
-92
+90
 00:05:00,500 --> 00:05:02,420
 Sie war immer so lieb zu mir.
 
-93
+91
 00:05:02,460 --> 00:05:03,700
 Ja, das war sie.
 
-94
+92
 00:05:03,740 --> 00:05:05,505
 Sie hat mich sehr gern gehabt.
 
-95
+93
 00:05:05,900 --> 00:05:07,740
 Im Gegensatz zu Fräulein Rottenmeier.
 
-96
+94
 00:05:07,780 --> 00:05:10,140
 Ich war manchmal wirklich
 scheußlich, Heidi.
 
-97
+95
 00:05:10,180 --> 00:05:11,540
 Ich wollte immer weglaufen.
 
-98
+96
 00:05:11,540 --> 00:05:13,320
 Die ganze Zeit wollte ich nach Hause.
 
-99
+97
 00:05:13,360 --> 00:05:14,720
 Ich wollte immer hierher.
 
-100
+98
 00:05:14,760 --> 00:05:16,640
 War das manchmal alles schlimm.
 
-101
+99
 00:05:35,250 --> 00:05:36,630
 Sag mal, weinst du, Heidi?
 
-102
+100
 00:05:36,670 --> 00:05:37,790
 Was ist denn?
 
-103
+101
 00:05:38,250 --> 00:05:39,250
 Ach, nichts.
 
-104
+102
 00:05:40,250 --> 00:05:41,170
 Ist schon vorbei.
 
-105
+103
 00:05:41,210 --> 00:05:42,830
 Ich hab nur an etwas denken müssen.
 
-106
+104
 00:05:42,870 --> 00:05:45,030
 Weißt du,
 an die Zeit ohne deine Großmutter.
 
-107
+105
 00:05:45,070 --> 00:05:47,750
 Als sie nicht da war,
 war es nicht sehr schön.
 
-108
+106
 00:05:47,790 --> 00:05:48,870
 Ja, ich weiß.
 
-109
+107
 00:05:52,920 --> 00:05:54,200
 Bist du noch böse?
 
-110
+108
 00:05:54,940 --> 00:05:57,100
 Wie kommst du denn darauf?
 
-111
+109
 00:05:57,140 --> 00:05:57,500
 Überhaupt nicht!
 
-112
+110
 00:05:57,520 --> 00:05:58,520
 Heidi!
 
-113
+111
 00:06:23,000 --> 00:06:25,210
 Kannst du sie entdecken?
 
-114
+112
 00:06:25,250 --> 00:06:27,370
 Sie muss jeden Moment kommen.
 
-115
+113
 00:06:30,260 --> 00:06:31,848
 Da kommt jemand, schau mal!
 
-116
+114
 00:06:32,000 --> 00:06:34,600
 Das wird sie sein, oder?
 
-117
+115
 00:06:34,700 --> 00:06:36,900
 Großmutter!
 
-118
+116
 00:06:39,890 --> 00:06:41,350
 Ich höre die Kinder rufen.
 
-119
+117
 00:06:41,390 --> 00:06:42,530
 Wir sind bald oben.
 
-120
+118
 00:06:42,570 --> 00:06:43,570
 Hü, hopp!
 
-121
+119
 00:06:44,970 --> 00:06:45,430
 Helft mir!
 
-122
+120
 00:06:45,430 --> 00:06:46,070
 Bleib stehen!
 
-123
+121
 00:06:46,110 --> 00:06:47,110
 Anhalten!
 
-124
+122
 00:06:47,250 --> 00:06:47,830
 Vorsicht!
 
-125
+123
 00:06:47,870 --> 00:06:49,070
 Ziehen Sie die Zügel an!
 
-126
+124
 00:06:49,110 --> 00:06:50,345
 Halten Sie es zurück!
 
-127
+125
 00:06:51,230 --> 00:06:53,190
 Großmutter, Hilfe! Halten Sie sich fest!
 
-128
+126
 00:06:53,230 --> 00:06:54,230
 Großmutter!
 
-129
+127
 00:06:56,310 --> 00:06:58,545
 Das wäre jetzt beinahe schiefgegangen.
 
-130
+128
 00:06:58,750 --> 00:07:00,870
 Heidi, grüß Gott, mein Kind.
 
-131
+129
 00:07:00,950 --> 00:07:03,124
 Immerhin scheine ich
 noch zu leben und nicht
 
-132
+130
 00:07:03,124 --> 00:07:05,210
 im Himmel zu sein, da du vor mir stehst.
 
-133
+131
 00:07:05,250 --> 00:07:06,810
 Wenigstens etwas Erfreuliches.
 
-134
+132
 00:07:06,810 --> 00:07:08,170
 Grüß Gott, Großmutter.
 
-135
+133
 00:07:08,210 --> 00:07:12,504
 Bitte seien Sie so lieb und helfen Sie
 mir von diesem Elefanten herunter.
 
-136
+134
 00:07:12,590 --> 00:07:13,630
 Ja, natürlich.
 
-137
+135
 00:07:16,510 --> 00:07:17,030
 Danke.
 
-138
+136
 00:07:17,030 --> 00:07:19,677
 Wie lange haben wir uns nicht gesehen?
 
-139
+137
 00:07:19,810 --> 00:07:21,045
 Unheimlich lange.
 
-140
+138
 00:07:21,690 --> 00:07:23,490
 Du bist gewachsen, mein Kind.
 
-141
+139
 00:07:23,530 --> 00:07:24,670
 Und kräftig geworden.
 
-142
+140
 00:07:24,710 --> 00:07:26,090
 Du siehst gut aus, Heidi.
 
-143
+141
 00:07:26,130 --> 00:07:27,483
 Ich freue mich so sehr.
 
-144
+142
 00:07:27,530 --> 00:07:28,950
 Ich bin auch noch da.
 
-145
+143
 00:07:29,130 --> 00:07:29,850
 Klara.
 
-146
+144
 00:07:29,890 --> 00:07:31,930
 Warum kommt ihr denn nicht endlich her?
 
-147
+145
 00:07:31,970 --> 00:07:34,070
 Klara sitzt nicht in ihrem Rollstuhl.
 
-148
+146
 00:07:34,070 --> 00:07:34,870
 Wie schön.
 
-149
+147
 00:07:34,910 --> 00:07:37,381
 Nun kommt endlich, lasst uns nicht warten.
 
-150
+148
 00:07:37,430 --> 00:07:39,450
 Das ist wirklich unverschämt von uns.
 
-151
+149
 00:07:39,490 --> 00:07:40,690
 Herzlich willkommen.
 
-152
+150
 00:07:42,100 --> 00:07:44,480
 Es ist so schön, dass du gekommen bist.
 
-153
+151
 00:07:44,520 --> 00:07:47,380
 Ich freue mich auch darüber,
 Klara, mein Kind.
 
-154
+152
 00:07:47,500 --> 00:07:49,420
 Mein kleiner Spatz.
 
-155
+153
 00:07:51,400 --> 00:07:53,340
 Wie gut du aussiehst.
 
-156
+154
 00:07:58,640 --> 00:08:01,480
 Sag mal, bist du wirklich
 meine Enkeltochter Klara?
 
-157
+155
 00:08:01,520 --> 00:08:01,920
 Ja.
 
-158
+156
 00:08:01,960 --> 00:08:03,300
 Ich kann es kaum glauben.
 
-159
+157
 00:08:03,340 --> 00:08:05,400
 Du siehst aus wie ein
 gesundes Bergmädchen.
 
-160
+158
 00:08:05,440 --> 00:08:09,040
 Du hast hier oben bestimmt ein paar
 wunderschöne Ferientage erlebt.
 
-161
+159
 00:08:09,080 --> 00:08:10,220
 Man sieht es dir an.
 
-162
+160
 00:08:10,260 --> 00:08:12,960
 Na, hoffentlich erhole ich
 mich auch so gut wie du.
 
-163
+161
 00:08:13,000 --> 00:08:13,980
 Ja, bestimmt.
 
-164
+162
 00:08:14,020 --> 00:08:15,160
 Nicht zu glauben.
 
-165
+163
 00:08:15,200 --> 00:08:16,940
 Braun gebrannt und strahlend.
 
-166
+164
 00:08:16,940 --> 00:08:18,587
 Ein ganz anderes Mädchen.
 
-167
+165
 00:08:18,660 --> 00:08:19,800
 Kugelrund und gesund.
 
-168
+166
 00:08:19,840 --> 00:08:21,660
 Nein, dicker geworden bin ich nicht.
 
-169
+167
 00:08:21,700 --> 00:08:24,620
 Aber wir sind den ganzen Tag draußen,
 und es schmeckt alles so gut.
 
-170
+168
 00:08:24,660 --> 00:08:28,220
 Du weißt ja gar nicht,
 wie lieb hier alle zu mir sind, Großmama.
 
-171
+169
 00:08:28,260 --> 00:08:30,060
 Ich kann es mir vorstellen.
 
-172
+170
 00:08:30,120 --> 00:08:31,340
 Sehr gut sogar.
 
-173
+171
 00:08:34,610 --> 00:08:37,492
 Lass uns den Almöhi begrüßen gehen, ja?
 
-174
+172
 00:08:39,570 --> 00:08:43,390
 Ich scheine wohl doch
 etwas zugenommen zu haben.
 
-175
+173
 00:08:43,650 --> 00:08:44,890
 Etwas zugenommen?
 
-176
+174
 00:08:44,930 --> 00:08:47,050
 Das muss mindestens ein Zentner sein.
 
-177
+175
 00:08:47,090 --> 00:08:49,890
 Du bist so schwer wie ein
 Kartoffelsack, mein Kind.
 
-178
+176
 00:08:49,930 --> 00:08:51,410
 Ach, du übertreibst.
 
-179
+177
 00:08:51,450 --> 00:08:52,790
 So viel kann es doch nicht sein.
 
-180
+178
 00:08:52,830 --> 00:08:55,110
 Der Peter kann mich
 jedenfalls noch gut tragen.
 
-181
+179
 00:08:55,150 --> 00:08:56,890
 Peter, der Ziegenhirte?
 
-182
+180
 00:08:56,990 --> 00:09:00,570
 Peter hieß doch der Junge,
 von dem Heidi in Frankfurt immer erzählt hat.
 
-183
+181
 00:09:00,610 --> 00:09:02,850
 Hoffentlich lerne ich
 ihn auch bald kennen.
 
-184
+182
 00:09:02,890 --> 00:09:05,650
 Ich bin so neugierig auf
 deine Freunde, Klara.
 
-185
+183
 00:09:05,790 --> 00:09:07,470
 Du wirst sie schon alle sehen.
 
-186
+184
 00:09:07,510 --> 00:09:08,050
 Ja?
 
-187
+185
 00:09:08,090 --> 00:09:10,970
 Auch die Ziegen und den
 Hund und die Murmeltiere?
 
-188
+186
 00:09:11,010 --> 00:09:11,510
 Mhm.
 
-189
+187
 00:09:11,550 --> 00:09:14,138
 Und wenn wir Glück haben,
 sogar einen Adler.
 
-190
+188
 00:09:14,550 --> 00:09:17,110
 Kinder, das klingt ja alles
 sehr vielversprechend.
 
-191
+189
 00:09:17,110 --> 00:09:18,250
 Gut, dass ich da bin.
 
-192
+190
 00:09:18,290 --> 00:09:19,750
 Kommen Sie heute Abend wieder.
 
-193
+191
 00:09:19,790 --> 00:09:21,470
 Ja, nur keine Aufregung.
 
-194
+192
 00:09:21,470 --> 00:09:23,646
 Aber pünktlich, wenn ich bitten darf.
 
-195
+193
 00:09:24,430 --> 00:09:27,254
 Und da drüben in der Hütte, da wohnen wir.
 
-196
+194
 00:09:27,550 --> 00:09:32,170
 Aber nein, Frau Sesemann,
 Sie können unmöglich direkt auf dem Gras sitzen.
 
-197
+195
 00:09:32,890 --> 00:09:35,818
 Heißt das etwa, dass Sie die ganze Zeit,
 die Sie schon hier sind,
 
-198
+196
 00:09:35,818 --> 00:09:38,360
 kein einziges Mal direkt auf
 dem Gras gesessen haben?
 
-199
+197
 00:09:38,400 --> 00:09:39,760
 Natürlich nicht.
 
-200
+198
 00:09:39,800 --> 00:09:42,251
 Erstens ist es ungesund, und zweitens für
 
-201
+199
 00:09:42,251 --> 00:09:45,060
 eine Dame äußerst unschicklich,
 gnädige Frau.
 
-202
+200
 00:09:45,100 --> 00:09:47,860
 Sie ändern sich wohl nie,
 Fräulein Rottenmeier.
 
-203
+201
 00:09:47,900 --> 00:09:49,660
 Ein bisschen hat sie sich schon geändert.
 
-204
+202
 00:09:49,700 --> 00:09:53,460
 Einmal hat sie sogar Hosen angezogen
 und ist auf die Berge geklettert.
 
-205
+203
 00:09:53,500 --> 00:09:55,760
 Und den Regenbogen neulich
 fand sie schön. Stimmt's?
 
-206
+204
 00:09:55,800 --> 00:09:57,660
 Nicht möglich.
 
-207
+205
 00:09:57,700 --> 00:10:01,406
 Fräulein Klara! Hören Sie auf,
 sich über mich lustig zu machen.
 
-208
+206
 00:10:01,500 --> 00:10:05,500
 Na ja, Humor hat sie immer noch nicht.
 
-209
+207
 00:10:06,570 --> 00:10:07,570
 Guten Tag, Fräulein Rottenmeier.
 
-210
+208
 00:10:07,610 --> 00:10:08,610
 Tag.
 
-211
+209
 00:10:14,430 --> 00:10:15,690
 Willkommen, Frau Sesemann.
 
-212
+210
 00:10:15,690 --> 00:10:18,370
 Ich freue mich, dass Sie Ihr
 Versprechen wahr gemacht haben.
 
-213
+211
 00:10:18,410 --> 00:10:21,710
 Heidi hat mir viel von Ihnen erzählt,
 als sie zurückkam.
 
-214
+212
 00:10:22,430 --> 00:10:25,710
 Ich kann nur hoffen,
 dass nicht allzu viel Schlechtes dabei war.
 
-215
+213
 00:10:25,750 --> 00:10:28,070
 Von Ihnen hat sie jedenfalls
 auch sehr viel gesprochen.
 
-216
+214
 00:10:28,110 --> 00:10:29,816
 Und jetzt, wo ich Sie sehe...
 
-217
+215
 00:10:31,810 --> 00:10:33,730
 Weißt du, woran ich denke, Klara?
 
-218
+216
 00:10:33,770 --> 00:10:36,182
 Heidi hat Sie mit einem Bild verwechselt.
 
-219
+217
 00:10:36,390 --> 00:10:38,750
 Entschuldigen Sie bitte,
 ich weiß nicht, was Sie meinen.
 
-220
+218
 00:10:38,790 --> 00:10:43,319
 Bei den Sachen, die Heidi aus Frankfurt
 mitgebracht hat, war kein Bild dabei.
 
-221
+219
 00:10:43,390 --> 00:10:45,850
 Um Himmels willen,
 so war es doch nicht gemeint.
 
-222
+220
 00:10:45,850 --> 00:10:48,730
 Wir haben zu Hause in Frankfurt
 einen alten Ölschinken...
 
-223
+221
 00:10:48,770 --> 00:10:53,190
 Entschuldigen Sie, ein altes Ölgemälde hängen,
 das die Kinder sehr gern mochten.
 
-224
+222
 00:10:53,230 --> 00:10:56,790
 Das Bild stellt den heiligen Josef dar,
 und der sieht Ihnen ähnlich.
 
-225
+223
 00:10:56,830 --> 00:10:58,948
 So war das gemeint, ach so.
 
-226
+224
 00:10:59,150 --> 00:11:02,299
 Entschuldigen Sie bitte,
 dass ich so merkwürdig reagiert habe, aber ich dachte,
 
-227
+225
 00:11:02,299 --> 00:11:05,510
 Sie meinten, Heidi hätte etwas mitgenommen,
 das ihr nicht gehört.
 
-228
+226
 00:11:05,550 --> 00:11:06,550
 Heidi?
 
-229
+227
 00:11:06,680 --> 00:11:10,740
 Um Gottes willen, wie kommen Sie denn auf die Idee,
 dass ich so etwas denken könnte?
 
-230
+228
 00:11:10,780 --> 00:11:14,192
 Anscheinend lerne ich wohl nie,
 mich richtig auszudrücken.
 
-231
+229
 00:11:15,700 --> 00:11:18,380
 Sag mal, Großvater,
 wollt ihr hier ewig stehen?
 
-232
+230
 00:11:18,420 --> 00:11:20,520
 Warum gehen wir nicht
 mal und setzen uns hin?
 
-233
+231
 00:11:20,560 --> 00:11:21,760
 Du hast recht.
 
-234
+232
 00:11:21,800 --> 00:11:24,270
 Wir stehen hier und reden,
 und dabei müssen
 
-235
+233
 00:11:24,270 --> 00:11:26,860
 Sie müde von der anstrengenden Reise sein.
 
-236
+234
 00:11:26,900 --> 00:11:28,740
 Soll ich dir gleich eine
 frische Milch holen?
 
-237
+235
 00:11:28,780 --> 00:11:31,133
 Ja, bitte, Heidi, das wäre lieb.
 
-238
+236
 00:11:31,960 --> 00:11:33,960
 Jetzt werde ich endlich
 die Ziegenmilch probieren,
 
-239
+237
 00:11:33,960 --> 00:11:35,580
 von der du mir immer geschrieben hast.
 
-240
+238
 00:11:35,620 --> 00:11:37,385
 Ich bin ja schon so neugierig.
 
-241
+239
 00:11:38,500 --> 00:11:39,820
 Gut, gehen wir.
 
-242
+240
 00:11:44,440 --> 00:11:46,260
 Warum gehst du nicht, Großmutter?
 
-243
+241
 00:11:46,300 --> 00:11:47,620
 Was hast du denn?
 
-244
+242
 00:11:47,960 --> 00:11:52,000
 Ach, Heidi, ich hab nur für
 einen Moment etwas gedacht.
 
-245
+243
 00:11:52,040 --> 00:11:53,864
 Komm, ich zeig dir alles.
 
-246
+244
 00:12:13,900 --> 00:12:17,460
 Schmeckt die Ziegenmilch
 auch so gut wie mir?
 
-247
+245
 00:12:17,500 --> 00:12:19,100
 Ich finde sie köstlich.
 
-248
+246
 00:12:19,200 --> 00:12:20,360
 Ich finde alles wunderbar.
 
-249
+247
 00:12:20,400 --> 00:12:21,660
 Ich kann es noch gar nicht glauben.
 
-250
+248
 00:12:21,700 --> 00:12:24,170
 Da sitze ich nun hier in
 dieser wunderbaren Landschaft,
 
-251
+249
 00:12:24,170 --> 00:12:27,160
 trinke Milch und war vor ein paar
 Tagen noch in der Großstadt.
 
-252
+250
 00:12:27,200 --> 00:12:28,460
 Ich glaube, ich träume.
 
-253
+251
 00:12:28,500 --> 00:12:30,660
 Es kann doch gar nicht Wirklichkeit sein.
 
-254
+252
 00:12:30,700 --> 00:12:32,860
 Ich kann verstehen, wie Sie empfinden.
 
-255
+253
 00:12:32,900 --> 00:12:34,500
 Aber entschuldigen Sie mich bitte,
 ich muss jetzt...
 
-256
+254
 00:12:34,500 --> 00:12:36,100
 Schade.
 
-257
+255
 00:12:39,640 --> 00:12:40,500
 Darf ich Sie etwas fragen?
 
-258
+256
 00:12:40,540 --> 00:12:40,780
 Ja.
 
-259
+257
 00:12:40,820 --> 00:12:42,701
 Haben Sie zufälligerweise
 den Brief gelesen,
 
-260
+258
 00:12:42,701 --> 00:12:45,720
 den ich vor einigen Tagen an
 Ihren Sohn geschrieben habe?
 
-261
+259
 00:12:45,760 --> 00:12:49,300
 Nein, ich habe nur davon gehört,
 dass Sie ihm einen Brief geschickt haben.
 
-262
+260
 00:12:49,340 --> 00:12:51,880
 Frau Sesemann,
 ich muss mit Ihnen sprechen.
 
-263
+261
 00:12:52,540 --> 00:12:55,785
 Wenn Ihre Enkeltochter noch länger
 hierbleibt, wird nicht nur ihr
 
-264
+262
 00:12:55,785 --> 00:12:59,540
 Studium nicht mehr aufzuholen,
 sondern auch ihr Benehmen ruiniert sein.
 
-265
+263
 00:12:59,580 --> 00:13:01,537
 Da Fräulein Klara etwas gesünder aussieht,
 
-266
+264
 00:13:01,537 --> 00:13:04,260
 scheint der Zweck ihres Besuches
 hier ja erfüllt zu sein.
 
-267
+265
 00:13:04,300 --> 00:13:06,020
 Ich bin für sofortige Abreise.
 
-268
+266
 00:13:06,060 --> 00:13:06,980
 Nein!
 
-269
+267
 00:13:07,020 --> 00:13:09,255
 Ich will doch nicht wieder nach Hause.
 
-270
+268
 00:13:09,340 --> 00:13:11,560
 Nein, Großmama, sei ehrlich,
 du bist doch nicht
 
-271
+269
 00:13:11,560 --> 00:13:14,266
 etwa hergekommen,
 um mich von hier wegzuholen?
 
-272
+270
 00:13:16,140 --> 00:13:18,290
 Liebes Fräulein Rottenmeier,
 ich befürchte,
 
-273
+271
 00:13:18,290 --> 00:13:20,960
 das müssen Sie mir alles
 etwas genauer erklären.
 
-274
+272
 00:13:21,000 --> 00:13:22,200
 Ja, das kann ich.
 
-275
+273
 00:13:22,240 --> 00:13:24,400
 Fräulein Klara weigert sich,
 mir zu gehorchen.
 
-276
+274
 00:13:24,420 --> 00:13:27,057
 Sie macht keinen Mittagsschlaf,
 nimmt ihre Medizin nicht
 
-277
+275
 00:13:27,057 --> 00:13:30,175
 und vernachlässigt die
 vorgeschriebenen Hausaufgaben.
 
-278
+276
 00:13:31,160 --> 00:13:32,300
 Ist das so?
 
-279
+277
 00:13:33,580 --> 00:13:35,840
 Was für ein ungezogenes Kind.
 
-280
+278
 00:13:36,520 --> 00:13:39,827
 Ich muss schon sagen,
 wenn ich mir unsere Klara so ansehe,
 
-281
+279
 00:13:39,827 --> 00:13:43,620
 dann scheint sie überhaupt keine
 Medizin nötig zu haben, oder?
 
-282
+280
 00:13:44,900 --> 00:13:47,800
 Und wozu Bücher?
 
-283
+281
 00:13:47,840 --> 00:13:50,420
 Sie soll die Augen aufhalten
 und sich umschauen.
 
-284
+282
 00:13:50,460 --> 00:13:51,040
 Wie bitte?
 
-285
+283
 00:13:51,080 --> 00:13:53,315
 Ich befürchte, ich verstehe Sie nicht.
 
-286
+284
 00:13:55,350 --> 00:13:58,023
 Auch Klara hat einmal Ferien verdient,
 und ich freue
 
-287
+285
 00:13:58,023 --> 00:14:01,670
 mich von ganzem Herzen,
 dass es so schöne Ferien sind.
 
-288
+286
 00:14:01,710 --> 00:14:03,330
 Erzähle, was habt ihr alles unternommen?
 
-289
+287
 00:14:03,370 --> 00:14:04,770
 Womit habt ihr eure Zeit verbracht?
 
-290
+288
 00:14:04,810 --> 00:14:08,287
 Wir waren mit der Ziegenherde auf der Weide,
 da, wo sie jeden Tag hingehen,
 
-291
+289
 00:14:08,287 --> 00:14:11,581
 und dann waren wir noch weiter
 oben auf der Blumenwiese.
 
-292
+290
 00:14:11,710 --> 00:14:15,170
 Ja, sag mal, das alles habt
 ihr mit dem Rollstuhl gemacht?
 
-293
+291
 00:14:15,210 --> 00:14:17,090
 Nein, der Peter hat sie
 auf dem Rücken getragen.
 
-294
+292
 00:14:17,090 --> 00:14:19,690
 Er hat extra für mich
 eine Trage gebastelt.
 
-295
+293
 00:14:20,190 --> 00:14:22,550
 Dich schweres Kind, den ganzen Weg?
 
-296
+294
 00:14:22,610 --> 00:14:24,530
 Ja, wie groß ist denn der Junge?
 
-297
+295
 00:14:24,550 --> 00:14:25,770
 Das muss ja ein Riese sein.
 
-298
+296
 00:14:25,810 --> 00:14:28,751
 Ich konnte dich vorhin noch
 nicht einmal aufheben.
 
-299
+297
 00:14:29,010 --> 00:14:32,124
 In leuchtenden Farben beschrieben
 Klara und Heidi der Großmutter,
 
-300
+298
 00:14:32,124 --> 00:14:35,810
 was sie in den vergangenen Ferientagen
 hier oben alles zusammen erlebten.
 
-301
+299
 00:14:35,850 --> 00:14:39,130
 Klara schwärmte besonders von dem Regenbogen,
 den sie gesehen hatten.
 
-302
+300
 00:14:39,170 --> 00:14:41,697
 Und Heidi berichtete,
 wie Klara ihr und dem Peter
 
-303
+301
 00:14:41,697 --> 00:14:44,344
 ein Märchen unter dem
 Zeltdach erzählt hatte.
 
-304
+302
 00:14:44,490 --> 00:14:47,430
 Frau Sesemann verstand die
 Begeisterung der Kinder nur zu gut.
 
-305
+303
 00:14:47,470 --> 00:14:51,150
 Sie freute sich, ihre Enkeltochter so
 glücklich und unbeschwert zu sehen.
 
-306
+304
 00:14:51,190 --> 00:14:55,030
 Es muss ein herrliches Erlebnis für die
 Kinder gewesen sein, Fräulein Rottenmeier.
 
-307
+305
 00:14:55,070 --> 00:14:58,410
 Ich verstehe nur nicht,
 dass der Almöhi sie hat alleine gehen lassen.
 
-308
+306
 00:14:58,450 --> 00:15:00,908
 Das ist ganz genau meine Meinung,
 Frau Sesemann,
 
-309
+307
 00:15:00,908 --> 00:15:03,379
 aber er war ja taub gegen meine Argumente.
 
-310
+308
 00:15:04,570 --> 00:15:07,050
 Sehen Sie, deswegen habe
 ich den Brief geschrieben.
 
-311
+309
 00:15:07,090 --> 00:15:08,970
 Er hat einen unglaublichen Dickkopf.
 
-312
+310
 00:15:09,010 --> 00:15:12,360
 Ich habe manchmal auf ihn eingeredet
 wie auf ein kleines Kind.
 
-313
+311
 00:15:12,400 --> 00:15:14,812
 Ich werde ihn nach seinen Gründen fragen.
 
-314
+312
 00:15:15,880 --> 00:15:17,056
 Darum bin ich hier.
 
-315
+313
 00:15:17,420 --> 00:15:18,640
 Und nun zu dir.
 
-316
+314
 00:15:18,680 --> 00:15:21,200
 Ganz ohne Hausaufgaben
 geht es natürlich nicht.
 
-317
+315
 00:15:21,240 --> 00:15:24,500
 Aber du hast doch eben gesagt,
 ich habe Ferien verdient.
 
-318
+316
 00:15:24,520 --> 00:15:25,860
 Ja, das habe ich gesagt.
 
-319
+317
 00:15:25,900 --> 00:15:27,700
 Und du hast auch deine Ferien gehabt.
 
-320
+318
 00:15:27,740 --> 00:15:30,064
 Aber ich finde, Klara,
 es ist nicht zu viel verlangt,
 
-321
+319
 00:15:30,064 --> 00:15:32,320
 wenn du jeden Tag eine
 Stunde Hausaufgaben machst.
 
-322
+320
 00:15:32,360 --> 00:15:33,580
 Der Tag ist so lang.
 
-323
+321
 00:15:34,680 --> 00:15:38,240
 Gut, wenn es sein muss,
 aber nett finde ich das nicht von dir.
 
-324
+322
 00:15:38,280 --> 00:15:40,300
 Lernst du mit mir, dann geht's schneller?
 
-325
+323
 00:15:40,340 --> 00:15:41,660
 Muss ja wohl sein.
 
-326
+324
 00:15:41,700 --> 00:15:45,300
 Bitte, Großmutter,
 aber nicht mehr als eine Stunde jeden Tag.
 
-327
+325
 00:15:45,380 --> 00:15:47,160
 Eine Stunde ist lang genug.
 
-328
+326
 00:15:47,420 --> 00:15:50,080
 Ja, eine Stunde reicht.
 
-329
+327
 00:16:01,360 --> 00:16:02,760
 Davon weiß ich ja gar nichts.
 
-330
+328
 00:16:02,800 --> 00:16:05,040
 Das hat mein Sohn mir gar nicht gesagt.
 
-331
+329
 00:16:05,080 --> 00:16:06,520
 Ich verstehe ihn sehr gut.
 
-332
+330
 00:16:06,560 --> 00:16:10,500
 Ich nehme an, er wollte Ihnen
 vielleicht eine Enttäuschung ersparen.
 
-333
+331
 00:16:10,540 --> 00:16:13,128
 Es gibt eine Chance,
 dass Klara laufen kann?
 
-334
+332
 00:16:13,520 --> 00:16:15,226
 Ich verstehe das gar nicht.
 
-335
+333
 00:16:18,520 --> 00:16:22,108
 Ich weiß, dass es nur eine Hoffnung ist,
 aber wenigstens das.
 
-336
+334
 00:16:22,480 --> 00:16:25,670
 Ich habe schon all die Jahre gar
 nicht mehr gewagt, daran zu denken,
 
-337
+335
 00:16:25,670 --> 00:16:29,060
 geschweige denn, es überhaupt
 irgendwann irgendwo auszusprechen.
 
-338
+336
 00:16:29,100 --> 00:16:30,640
 Wie kommt das plötzlich?
 
-339
+337
 00:16:30,680 --> 00:16:34,340
 Wieso glaubt der Geheimrat auf einmal,
 dass sie eines Tages wieder laufen kann?
 
-340
+338
 00:16:34,380 --> 00:16:36,900
 Entschuldigen Sie meine Aufregung,
 aber es kommt so überraschend.
 
-341
+339
 00:16:36,940 --> 00:16:40,580
 Wir haben schon so viele Ärzte
 aufgesucht und Enttäuschungen erlebt.
 
-342
+340
 00:16:40,620 --> 00:16:43,690
 Ich weiß nicht,
 ob Sie sich vorstellen können, wie das ist.
 
-343
+341
 00:16:43,730 --> 00:16:45,710
 Klara wird vielleicht
 wieder laufen können.
 
-344
+342
 00:16:45,750 --> 00:16:48,106
 Sie wird vielleicht ein
 ganz normales Leben führen,
 
-345
+343
 00:16:48,106 --> 00:16:50,890
 so wie alle anderen Mädchen
 in ihrem Alter auch.
 
-346
+344
 00:16:50,930 --> 00:16:54,990
 Glauben Sie mir, Frau Sesemann,
 für mich ist es schon lange keine Hoffnung mehr.
 
-347
+345
 00:16:55,030 --> 00:16:57,089
 Für mich ist es längst Gewissheit.
 
-348
+346
 00:16:57,370 --> 00:16:58,370
 Ja?
 
-349
+347
 00:16:59,270 --> 00:17:02,377
 Ich habe Klara in den letzten
 Wochen eingehend beobachtet,
 
-350
+348
 00:17:02,377 --> 00:17:05,270
 wie sie sich bewegt,
 was sie macht, wie sie reagiert.
 
-351
+349
 00:17:05,270 --> 00:17:07,870
 Sie wird eines Tages wieder laufen können.
 
-352
+350
 00:17:08,070 --> 00:17:10,590
 Nein, Sie können nicht sicher sein.
 
-353
+351
 00:17:12,210 --> 00:17:14,587
 Ich bin aber sicher,
 und deshalb möchte ich Sie bitten,
 
-354
+352
 00:17:14,587 --> 00:17:17,410
 sie länger hier zu lassen,
 als Sie ursprünglich geplant haben.
 
-355
+353
 00:17:17,450 --> 00:17:19,430
 Man muss es dem Zufall überlassen.
 
-356
+354
 00:17:19,470 --> 00:17:21,058
 Es kann sehr schnell gehen.
 
-357
+355
 00:17:22,110 --> 00:17:23,941
 Es kann aber auch eine Ewigkeit dauern,
 
-358
+356
 00:17:23,941 --> 00:17:27,352
 denn bedauerlicherweise traut
 sie es sich selbst nicht zu.
 
-359
+357
 00:17:27,640 --> 00:17:30,827
 Noch hat sie leider nicht begriffen,
 wie wundervoll es ist,
 
-360
+358
 00:17:30,827 --> 00:17:33,460
 mit anderen Kindern
 herumzutollen und zu toben.
 
-361
+359
 00:17:33,500 --> 00:17:37,140
 Sie hat zwar mal den Wunsch verspürt,
 aber nicht intensiv genug.
 
-362
+360
 00:17:37,180 --> 00:17:38,580
 Und dazu müssen wir sie bringen.
 
-363
+361
 00:17:38,620 --> 00:17:43,502
 Sie darf an nichts anderes mehr denken als
 an den Wunsch, endlich laufen zu können.
 
-364
+362
 00:17:43,980 --> 00:17:45,260
 Ich verstehe.
 
-365
+363
 00:17:45,260 --> 00:17:47,545
 Deshalb haben Sie sie
 also ohne Hilfe mit den
 
-366
+364
 00:17:47,545 --> 00:17:50,192
 Kindern allein hinauf
 auf die Weide gelassen?
 
-367
+365
 00:17:51,830 --> 00:17:53,887
 Sie werden von mir jede
 Unterstützung bekommen,
 
-368
+366
 00:17:53,887 --> 00:17:55,650
 die Sie brauchen, um Klara zu helfen.
 
-369
+367
 00:17:55,690 --> 00:17:57,986
 Und ich bin sicher,
 wenn es einer fertigbringt,
 
-370
+368
 00:17:57,986 --> 00:18:00,750
 ihr Selbstvertrauen zu geben,
 dann Sie, Almöhi.
 
-371
+369
 00:18:01,070 --> 00:18:03,250
 Ich bin ganz durcheinander vor Aufregung.
 
-372
+370
 00:18:03,290 --> 00:18:05,466
 Ich kann es noch gar nicht begreifen.
 
-373
+371
 00:18:06,030 --> 00:18:09,736
 Behalten Sie Klara hier,
 solange Sie es für richtig halten, ja?
 
-374
+372
 00:18:09,800 --> 00:18:13,000
 Wir sind fertig, Großmutter.
 
-375
+373
 00:18:13,300 --> 00:18:17,220
 Wir haben heute nur mit einer
 halben Stunde angefangen.
 
-376
+374
 00:18:17,660 --> 00:18:19,140
 Ach, da bist du.
 
-377
+375
 00:18:19,180 --> 00:18:20,360
 Spielst du jetzt mit uns?
 
-378
+376
 00:18:20,400 --> 00:18:21,400
 Wir sind fertig.
 
-379
+377
 00:18:21,860 --> 00:18:22,860
 Leider nein.
 
-380
+378
 00:18:23,340 --> 00:18:24,320
 Es geht nicht.
 
-381
+379
 00:18:24,360 --> 00:18:26,580
 Ich muss dringend mit Fräulein
 Rottenmeier sprechen.
 
-382
+380
 00:18:26,620 --> 00:18:28,180
 So, und wir haben gelernt.
 
-383
+381
 00:18:28,220 --> 00:18:29,685
 Das haben wir doch nur gemacht,
 
-384
+382
 00:18:29,685 --> 00:18:32,760
 weil du uns versprochen hast,
 hinterher mit uns zu spielen.
 
-385
+383
 00:18:32,800 --> 00:18:35,180
 Früher hast du deine Versprechen gehalten.
 
-386
+384
 00:18:35,220 --> 00:18:36,420
 Zieh kein Gesicht.
 
-387
+385
 00:18:36,920 --> 00:18:38,500
 Im Moment geht es nun mal nicht.
 
-388
+386
 00:18:38,540 --> 00:18:40,820
 Es bleiben uns noch so
 viele Tage zum Spielen.
 
-389
+387
 00:18:40,860 --> 00:18:41,460
 Das stimmt nicht.
 
-390
+388
 00:18:41,500 --> 00:18:44,382
 Du reist doch bestimmt bald wieder ab,
 wie immer.
 
-391
+389
 00:18:44,660 --> 00:18:45,660
 Diesmal nicht.
 
-392
+390
 00:18:46,200 --> 00:18:48,660
 Diesmal reise ich freiwillig
 überhaupt nicht mehr ab.
 
-393
+391
 00:18:48,700 --> 00:18:50,053
 Diesmal bleibe ich.
 
-394
+392
 00:18:50,200 --> 00:18:51,280
 Lügst du jetzt?
 
-395
+393
 00:18:51,320 --> 00:18:52,849
 Du übertreibst mal wieder.
 
-396
+394
 00:18:53,120 --> 00:18:55,280
 Vielleicht übertreibe ich ein bisschen.
 
-397
+395
 00:18:55,320 --> 00:18:57,555
 Vielleicht lüge ich auch ein bisschen.
 
-398
+396
 00:18:59,800 --> 00:19:02,260
 Verstehst du, was mit ihr los ist?
 
-399
+397
 00:19:02,300 --> 00:19:04,340
 Irgendetwas müssen die
 beiden beredet haben.
 
-400
+398
 00:19:04,380 --> 00:19:06,180
 Ja, was kann das nur sein?
 
-401
+399
 00:19:06,340 --> 00:19:08,540
 Ich könnte platzen vor Neugierde.
 
-402
+400
 00:19:08,960 --> 00:19:09,960
 Lieber nicht.
 
-403
+401
 00:19:13,620 --> 00:19:15,280
 Es tut mir leid, ich muss Sie stören.
 
-404
+402
 00:19:15,320 --> 00:19:16,780
 Ich muss etwas mit Ihnen besprechen.
 
-405
+403
 00:19:16,820 --> 00:19:17,820
 Was denn?
 
-406
+404
 00:19:20,050 --> 00:19:21,431
 Ich möchte Sie herzlich bitten,
 
-407
+405
 00:19:21,431 --> 00:19:25,254
 mit dem nächstmöglichen Zug wieder
 nach Frankfurt zurückzufahren.
 
-408
+406
 00:19:26,350 --> 00:19:29,950
 Nach meiner Meinung sind die Dienstboten
 schon zu lange allein in dem Haus.
 
-409
+407
 00:19:29,990 --> 00:19:32,870
 Und Sie wissen ja, ohne Aufsicht
 gibt es dann immer Schwierigkeiten.
 
-410
+408
 00:19:32,870 --> 00:19:35,230
 Dafür habe ich vollstes Verständnis.
 
-411
+409
 00:19:35,270 --> 00:19:36,410
 Dann ist es ja gut.
 
-412
+410
 00:19:36,450 --> 00:19:39,490
 Sorgen Sie dafür, dass in Frankfurt
 alles seinen gewohnten Gang geht.
 
-413
+411
 00:19:39,530 --> 00:19:40,230
 Nur zu gern.
 
-414
+412
 00:19:40,270 --> 00:19:42,130
 Sie wissen gar nicht,
 wie ich das hier alles hasse.
 
-415
+413
 00:19:42,130 --> 00:19:44,970
 Dieser Gestank nach Ziegen und
 Käse macht mich wahnsinnig.
 
-416
+414
 00:19:45,010 --> 00:19:46,970
 Ich packe sofort Klaras Sachen.
 
-417
+415
 00:19:47,010 --> 00:19:49,610
 Oh nein, ich sprach nur von Ihnen.
 
-418
+416
 00:19:49,710 --> 00:19:50,769
 Wie bitte?
 
-419
+417
 00:19:50,860 --> 00:19:53,701
 Ich weiß nicht,
 habe ich eventuell, ich meine,
 
-420
+418
 00:19:53,701 --> 00:19:56,620
 sagten Sie eben: "Ich
 sprach nur von Ihnen"?
 
-421
+419
 00:19:56,660 --> 00:19:58,380
 Genau das sagte ich eben.
 
-422
+420
 00:19:58,420 --> 00:20:01,710
 Ich kann verstehen, dass Sie überrascht sind,
 aber ich brauche Sie in Frankfurt,
 
-423
+421
 00:20:01,710 --> 00:20:05,100
 und ich möchte, dass meine Enkelin
 noch eine Weile hierbleibt.
 
-424
+422
 00:20:05,140 --> 00:20:09,180
 Sie werden sie doch nicht mutterseelenallein
 hier in dieser Wildnis lassen.
 
-425
+423
 00:20:09,220 --> 00:20:13,140
 Doch, und ich habe Klara noch nie so
 gut aufgehoben gewusst wie im Moment.
 
-426
+424
 00:20:13,180 --> 00:20:16,415
 Hier bekommt sie alles,
 was sie braucht, verstehen Sie?
 
-427
+425
 00:20:16,750 --> 00:20:19,070
 Liebe, Verständnis,
 Freundschaft und Geborgenheit.
 
-428
+426
 00:20:19,110 --> 00:20:23,345
 Ist Ihnen eigentlich noch nicht aufgefallen,
 wie glücklich sie hier ist?
 
-429
+427
 00:20:24,850 --> 00:20:26,870
 Sie wollen sie mir wegnehmen.
 
-430
+428
 00:20:26,950 --> 00:20:30,050
 Sie tun gerade so,
 als ob sie das alles von mir nicht bekommt.
 
-431
+429
 00:20:30,090 --> 00:20:33,443
 Dieses Kind ist mein Ein und Alles,
 mein Lebensinhalt.
 
-432
+430
 00:20:33,610 --> 00:20:35,750
 Aber, aber, beruhigen Sie sich doch.
 
-433
+431
 00:20:39,030 --> 00:20:41,370
 Verzeihen Sie bitte,
 ich sollte mich nicht gehen lassen.
 
-434
+432
 00:20:41,410 --> 00:20:43,704
 Ich weiß, es wird nie wieder vorkommen.
 
-435
+433
 00:20:53,460 --> 00:20:56,800
 Pass auf dich auf, Klara,
 und komme kräftig und gesund nach Hause.
 
-436
+434
 00:20:56,840 --> 00:21:00,664
 Bitte seien Sie nett zu ihr, Almöhi,
 sie ist so zart und hilflos.
 
-437
+435
 00:21:01,360 --> 00:21:03,360
 Bitte, Kinder, übertreibt nicht.
 
-438
+436
 00:21:03,940 --> 00:21:06,580
 Mensch, Heidi, Fräulein Rottenmeier weint.
 
-439
+437
 00:21:06,720 --> 00:21:07,780
 Ja, ich weine.
 
-440
+438
 00:21:07,780 --> 00:21:11,320
 Auch eine Erzieherin hat menschliche Gefühle,
 aber das interessiert euch ja nicht.
 
-441
+439
 00:21:11,360 --> 00:21:14,060
 Ja, das hat man ja auch nie gesehen.
 
-442
+440
 00:21:14,360 --> 00:21:17,560
 Bei einer guten Erziehung hätte
 sie sich diese Antwort gespart.
 
-443
+441
 00:21:17,600 --> 00:21:19,894
 Ich werde nachher mit dir drüber reden.
 
-444
+442
 00:21:20,400 --> 00:21:21,720
 Der Peter kommt!
 
-445
+443
 00:21:21,860 --> 00:21:24,240
 Dann werde ich ihn ja jetzt
 endlich kennenlernen.
 
-446
+444
 00:21:24,280 --> 00:21:26,420
 Dieser Peter muss ein ganz
 entzückender Junge sein.
 
-447
+445
 00:21:26,460 --> 00:21:28,284
 Er hat so viel für Klara getan.
 
-448
+446
 00:21:28,540 --> 00:21:29,600
 Na, ihr beiden!
 
-449
+447
 00:21:30,340 --> 00:21:32,928
 Peter, stell dir vor,
 die Großmutter ist da.
 
-450
+448
 00:21:34,220 --> 00:21:35,660
 Guten Tag, Peter.
 
-451
+449
 00:21:35,840 --> 00:21:38,280
 Du weißt gar nicht,
 wie ich mich freue, dich zu sehen.
 
-452
+450
 00:21:38,320 --> 00:21:39,880
 Ich bin die Großmutter.
 
-453
+451
 00:21:40,660 --> 00:21:41,660
 Morgen.
 
-454
+452
 00:21:42,540 --> 00:21:46,300
 Ich hätte dich überall erkannt,
 genauso hat die Heidi dich beschrieben.
 
-455
+453
 00:21:46,340 --> 00:21:47,987
 Du bist eben einmalig.
 
-456
+454
 00:21:49,760 --> 00:21:52,055
 Klara hat geschrieben,
 dass du so gut schnitzen kannst,
 
-457
+455
 00:21:52,055 --> 00:21:53,920
 deshalb habe ich dir was mitgebracht.
 
-458
+456
 00:21:53,960 --> 00:21:55,700
 Ein Taschenmesser.
 
-459
+457
 00:21:55,980 --> 00:22:00,568
 Ich möchte mich damit bei dir bedanken,
 dass du so nett zu meiner Klara warst.
 
-460
+458
 00:22:01,240 --> 00:22:02,887
 Ich war wirklich immer nett.
 
-461
+459
 00:22:03,000 --> 00:22:04,020
 Einfach herrlich.
 
-462
+460
 00:22:04,060 --> 00:22:05,900
 So was habe ich mir immer schon gewünscht.
 
-463
+461
 00:22:05,940 --> 00:22:07,800
 Wer hat das ausgesucht?
 
-464
+462
 00:22:07,800 --> 00:22:08,380
 Ich!
 
-465
+463
 00:22:08,420 --> 00:22:09,480
 Gut gemacht.
 
-466
+464
 00:22:09,560 --> 00:22:11,540
 Damit musst du ihr jetzt was schnitzen.
 
-467
+465
 00:22:11,580 --> 00:22:13,280
 Mh, mache ich gern.
 
-468
+466
 00:22:13,320 --> 00:22:14,320
 Weißt du doch.
 
-469
+467
 00:22:17,400 --> 00:22:21,360
 Auf Wiedersehen in Frankfurt,
 Fräulein Rottenmeier!
 
-470
+468
 00:22:21,400 --> 00:22:24,600
 Auf Wiedersehen, Großmutter, bis morgen!
 
-471
+469
 00:22:32,050 --> 00:22:34,330
 Hast du gewusst,
 dass Fräulein Rottenmeier weinen kann?
 
-472
+470
 00:22:34,370 --> 00:22:36,070
 Das hätte ich ihr nie zugetraut.
 
-473
+471
 00:22:36,110 --> 00:22:37,345
 Sieht ja komisch aus.
 
-474
+472
 00:22:48,980 --> 00:22:52,920
 Der nächste Tag brachte für Klara und
 Heidi viele, viele neue Erlebnisse.
 
-475
+473
 00:22:52,960 --> 00:22:56,026
 Sie standen noch früher auf als sonst,
 und zu ihrer eigenen
 
-476
+474
 00:22:56,026 --> 00:22:59,400
 Überraschung bedauerten sie,
 dass Fräulein Rottenmeier abfuhr.
 
-477
+475
 00:22:59,440 --> 00:23:03,020
 Gleich nach dem Frühstück kam
 Großmutter den Berg hochgeritten.
 
-478
+476
 00:23:03,060 --> 00:23:06,648
 Diesmal ging ihr zu Klaras
 Freude das Pferd nicht durch.
 
-479
+477
 00:23:06,870 --> 00:23:09,490
 Am Vormittag machten sie
 alle zusammen einen Ausflug.
 
-480
+478
 00:23:09,530 --> 00:23:13,430
 Sogar Josef ging Frau Sesemann
 zuliebe freiwillig mit.
 
-481
+479
 00:23:13,470 --> 00:23:15,790
 Anscheinend wollte er einen
 guten Eindruck machen.
 
-482
+480
 00:23:15,830 --> 00:23:18,390
 Es war ein wunderschöner, friedlicher Tag.
 
-483
+481
 00:23:18,430 --> 00:23:20,450
 Bis auf ein Erlebnis.
 
-484
+482
 00:23:20,670 --> 00:23:22,890
 Na ja, das war weniger friedlich.
 
-485
+483
 00:23:22,930 --> 00:23:26,930
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-486
+484
 00:23:27,100 --> 00:23:34,760
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+485
+00:23:34,800 --> 00:23:42,700
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+486
+00:23:42,900 --> 00:23:49,460
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 487
-00:23:34,800 --> 00:23:42,700
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-488
-00:23:42,900 --> 00:23:49,460
-<i>Heidi, Heidi, komm doch heim</i>
-
-489
 00:23:49,500 --> 00:23:53,900
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

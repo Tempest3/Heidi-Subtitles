@@ -1,1437 +1,1429 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Jodeln]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>komm doch heim</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find dein Glück</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>komm doch wieder zurück</i>
-
-18
 00:01:19,900 --> 00:01:23,460
 Drei Monate lebte Heidi nun schon
 beim Almöhi in der Berghütte,
 
-19
+17
 00:01:23,500 --> 00:01:28,340
 und in diesen drei Monaten war aus dem blassen,
 kleinen Mädchen, das sie einmal war,
 
-20
+18
 00:01:28,380 --> 00:01:30,615
 die abenteuerlustige Heidi geworden.
 
-21
+19
 00:01:35,160 --> 00:01:38,500
 Sie hatte sich inzwischen an das
 Leben hier auf der Alm gewöhnt.
 
-22
+20
 00:01:38,540 --> 00:01:41,779
 Sie konnte sogar,
 und darauf war sie sehr stolz,
 
-23
+21
 00:01:41,779 --> 00:01:44,880
 auf den Fingern pfeifen und Ziegen melken.
 
-24
+22
 00:01:57,700 --> 00:02:01,500
 So, Peter, fang deine Tasche auf.
 
-25
+23
 00:02:01,700 --> 00:02:04,100
 Frühstück, Piepmatz, komm, komm.
 
-26
+24
 00:02:05,680 --> 00:02:07,340
 Du hast große Fortschritte gemacht.
 
-27
+25
 00:02:07,380 --> 00:02:08,900
 Du kannst sogar landen.
 
-28
+26
 00:02:12,850 --> 00:02:14,690
 Jetzt brauchen wir nur noch Milch.
 
-29
+27
 00:02:14,730 --> 00:02:15,150
 Milch?
 
-30
+28
 00:02:15,190 --> 00:02:18,602
 Hör mal schnell mit dem Fressen auf,
 ich will dich melken.
 
-31
+29
 00:02:19,960 --> 00:02:22,640
 Schau dir mal das Gesicht an,
 das der Peter macht, Schnucki.
 
-32
+30
 00:02:22,640 --> 00:02:25,287
 Er glaubt immer noch nicht,
 dass ich es kann.
 
-33
+31
 00:02:25,600 --> 00:02:28,659
 Ich hätte nie gedacht,
 dass du es so schnell lernst.
 
-34
+32
 00:02:32,900 --> 00:02:35,360
 Kommst du, um mir zu helfen?
 
-35
+33
 00:02:35,400 --> 00:02:37,310
 Oder möchtest du auch
 etwas Milch haben, Piep?
 
-36
+34
 00:02:37,350 --> 00:02:38,790
 Willst du was abhaben?
 
-37
+35
 00:02:39,500 --> 00:02:41,300
 Ich kann mich nicht halten!
 
-38
+36
 00:02:44,000 --> 00:02:49,400
 Peter, hilf mir doch! Halt mich fest!
 
-39
+37
 00:02:50,520 --> 00:02:53,108
 Jetzt hat der Wind
 beinahe wieder aufgehört.
 
-40
+38
 00:02:55,100 --> 00:02:56,200
 Also das...
 
-41
+39
 00:02:56,240 --> 00:03:00,100
 Ich werde weggeweht, und du sitzt einfach ruhig da,
 tust nichts und isst Käse.
 
-42
+40
 00:03:00,140 --> 00:03:02,319
 Ich hab den Käse nicht gegessen,
 ich hab ihn festgehalten,
 
-43
+41
 00:03:02,319 --> 00:03:04,100
 damit er nicht auch noch weggeweht wird.
 
-44
+42
 00:03:04,140 --> 00:03:06,620
 Dann schau dir wenigstens die
 dicken Wolken an da hinten.
 
-45
+43
 00:03:06,660 --> 00:03:08,140
 Wir bekommen Regen.
 
-46
+44
 00:03:10,390 --> 00:03:12,970
 Ach, die sind viel zu schnell,
 die Wolken regnen woanders.
 
-47
+45
 00:03:13,010 --> 00:03:15,350
 Und der Wind, was ist mit dem?
 
-48
+46
 00:03:15,590 --> 00:03:19,590
 Der ist auch nicht gefährlich,
 der wird immer so stark im Herbst.
 
-49
+47
 00:03:25,140 --> 00:03:27,960
 Also, daran musst du dich schon gewöhnen,
 der Sommer ist vorbei.
 
-50
+48
 00:03:28,000 --> 00:03:30,520
 Wenn du meinst,
 dass ich mich daran gewöhnen muss,
 
-51
+49
 00:03:30,560 --> 00:03:33,180
 Dann muss ich eben versuchen,
 mich daran zu gewöhnen.
 
-52
+50
 00:03:33,220 --> 00:03:34,220
 Wind!
 
-53
+51
 00:03:40,100 --> 00:03:43,160
 Ich möchte hoch in die Luft,
 wie ein Adler.
 
-54
+52
 00:03:43,200 --> 00:03:45,376
 Pass auf, sonst hebst du wirklich ab.
 
-55
+53
 00:03:48,100 --> 00:03:51,060
 Das macht Spaß.
 Man muss einfach nur laufen.
 
-56
+54
 00:03:51,100 --> 00:03:53,160
 Du musst dich nur gegen den Wind legen.
 
-57
+55
 00:03:53,200 --> 00:03:55,060
 Dann wirst du immer schneller.
 
-58
+56
 00:03:55,100 --> 00:03:58,453
 Warum versuchst du es nicht auch?
 Es macht wirklich Spaß.
 
-59
+57
 00:04:05,500 --> 00:04:11,400
 Da kommt eine Wolke! Was mache ich
 mit der Wolke, Peter? Eine Wolke!
 
-60
+58
 00:04:12,600 --> 00:04:14,600
 Oh, sie ist verschwunden.
 
-61
+59
 00:04:20,700 --> 00:04:23,400
 Halt! Vorsicht!
 
-62
+60
 00:04:29,490 --> 00:04:31,760
 Also so klein,
 dass man dauernd auf dich aufpassen muss,
 
-63
+61
 00:04:31,800 --> 00:04:33,640
 bist du doch nun auch nicht mehr.
 
-64
+62
 00:04:33,680 --> 00:04:34,680
 Ich weiß nicht.
 
-65
+63
 00:04:41,750 --> 00:04:44,103
 Stehen wir aber nah am Abgrund!
 
-66
+64
 00:04:45,910 --> 00:04:48,490
 Aber die Aussicht ist sehr schön.
 
-67
+65
 00:04:50,370 --> 00:04:51,950
 Lass uns was essen.
 
-68
+66
 00:04:58,610 --> 00:05:02,250
 Der hat aber lang gebraucht,
 bis er unten angekommen ist.
 
-69
+67
 00:05:05,100 --> 00:05:08,300
 Auf Wiedersehen, Peter!
 
-70
+68
 00:05:09,700 --> 00:05:12,060
 Der Peter hat gesagt,
 dass der Sommer vorbei ist.
 
-71
+69
 00:05:12,100 --> 00:05:13,860
 Warum rennst du denn immer?
 Geh doch mal langsam.
 
-72
+70
 00:05:13,900 --> 00:05:15,100
 Das geht nicht.
 
-73
+71
 00:05:15,200 --> 00:05:17,200
 Der Tag ist viel zu kurz.
 
-74
+72
 00:05:17,240 --> 00:05:19,860
 Wenn ich langsam gehe,
 dann erlebe ich ja nur die Hälfte.
 
-75
+73
 00:05:19,900 --> 00:05:20,900
 So?
 
-76
+74
 00:05:21,000 --> 00:05:22,100
 Aber natürlich.
 
-77
+75
 00:05:22,300 --> 00:05:23,040
 Weißt du was?
 
-78
+76
 00:05:23,080 --> 00:05:24,240
 Weißt du was, Großvater?
 
-79
+77
 00:05:24,260 --> 00:05:26,554
 Ich bin heute beinahe weggeweht worden.
 
-80
+78
 00:05:27,000 --> 00:05:30,240
 Wir haben ganz ruhig auf der
 Wiese gesessen und wollten essen.
 
-81
+79
 00:05:30,280 --> 00:05:31,980
 Da kam ein ganz starker Wind.
 
-82
+80
 00:05:32,020 --> 00:05:34,020
 Und der hat mich umgeworfen.
 
-83
+81
 00:05:34,060 --> 00:05:37,295
 Hoffentlich nicht ausgerechnet
 in der Nähe des Abhangs.
 
-84
+82
 00:05:43,960 --> 00:05:46,725
 Warum lässt du mich nicht
 mal die Ziege melken?
 
-85
+83
 00:05:46,820 --> 00:05:48,500
 Glaubst du denn, du kannst das?
 
-86
+84
 00:05:48,540 --> 00:05:49,340
 Natürlich.
 
-87
+85
 00:05:49,380 --> 00:05:50,940
 Du wirst es schon sehen.
 
-88
+86
 00:05:52,180 --> 00:05:53,180
 So.
 
-89
+87
 00:05:59,440 --> 00:06:01,140
 Es geht ja besser, als ich dachte.
 
-90
+88
 00:06:01,180 --> 00:06:03,945
 Peter hat auch nicht geglaubt,
 dass ich's kann.
 
-91
+89
 00:06:06,710 --> 00:06:09,590
 Heidi, geh ab morgen bitte nicht
 mehr mit dem Peter auf die Weide.
 
-92
+90
 00:06:09,630 --> 00:06:10,410
 Warum?
 
-93
+91
 00:06:10,450 --> 00:06:15,490
 Schau mal, die Herbststürme werden jetzt
 von Tag zu Tag stärker und gefährlicher.
 
-94
+92
 00:06:15,530 --> 00:06:18,836
 Heute hast du das alles für
 ein lustiges Spiel gehalten,
 
-95
+93
 00:06:18,836 --> 00:06:21,870
 aber morgen kann das schon
 bitterer Ernst sein.
 
-96
+94
 00:06:22,230 --> 00:06:25,090
 Du bist klein und die
 Herbststürme sind sehr stark.
 
-97
+95
 00:06:25,130 --> 00:06:27,630
 Aber ich kann mich dann
 doch irgendwo festhalten.
 
-98
+96
 00:06:27,670 --> 00:06:29,410
 Mir passiert ganz bestimmt nichts.
 
-99
+97
 00:06:29,430 --> 00:06:30,590
 Lass mich bitte gehen.
 
-100
+98
 00:06:30,630 --> 00:06:32,870
 Ich bin heute geflogen wie ein Adler.
 
-101
+99
 00:06:32,910 --> 00:06:35,910
 Ich habe mich gegen den Wind gelehnt,
 und der hat mich getrieben.
 
-102
+100
 00:06:35,950 --> 00:06:38,270
 Und dann wurde ich schneller
 und immer schneller.
 
-103
+101
 00:06:38,310 --> 00:06:41,330
 Und dann kam eine Wolke und in
 der habe ich mich versteckt.
 
-104
+102
 00:06:41,370 --> 00:06:43,350
 Du hättest abstürzen können.
 
-105
+103
 00:06:43,390 --> 00:06:46,630
 Ich war so schnell,
 dass ich leicht drüber gesprungen wäre.
 
-106
+104
 00:06:46,670 --> 00:06:48,964
 Aber der Peter hat mich ja aufgehalten.
 
-107
+105
 00:06:49,430 --> 00:06:51,170
 So Schwänli, das reicht.
 
-108
+106
 00:06:51,210 --> 00:06:52,445
 Ich bin schon fertig.
 
-109
+107
 00:06:52,510 --> 00:06:55,550
 Heidi, es ist zu gefährlich.
 
-110
+108
 00:06:55,550 --> 00:06:56,550
 Ab morgen bleibst du hier.
 
-111
+109
 00:06:56,590 --> 00:06:58,770
 Aber das, aber nein, aber...
 
-112
+110
 00:07:14,000 --> 00:07:15,780
 Guten Morgen, Piepmatz.
 Wo warst du gestern Nachmittag?
 
-113
+111
 00:07:15,820 --> 00:07:16,820
 Guten Morgen!
 
-114
+112
 00:07:19,280 --> 00:07:20,280
 Guten Morgen!
 
-115
+113
 00:07:23,000 --> 00:07:25,800
 Da kommt die Ziegenherde.
 
-116
+114
 00:07:37,170 --> 00:07:39,990
 Großvater, hast du schon gemerkt,
 dass ich heute doch mitgehen kann?
 
-117
+115
 00:07:40,030 --> 00:07:43,324
 Es sind keine dicken Wolken
 am Himmel und es weht nicht.
 
-118
+116
 00:07:50,420 --> 00:07:52,640
 Heidi, ich habe meine
 Meinung nicht geändert.
 
-119
+117
 00:07:52,680 --> 00:07:55,268
 Es weht noch nicht, weil es noch früh ist.
 
-120
+118
 00:08:00,210 --> 00:08:02,210
 Da weht bestimmt nichts.
 
-121
+119
 00:08:07,600 --> 00:08:09,700
 Da seid ihr ja.
 
-122
+120
 00:08:13,250 --> 00:08:15,090
 Guten Morgen, Schnucki.
 
-123
+121
 00:08:15,250 --> 00:08:17,170
 Hast du gut geschlafen, Bunte?
 
-124
+122
 00:08:17,350 --> 00:08:18,590
 Bist du schon fertig?
 
-125
+123
 00:08:18,630 --> 00:08:19,350
 Können wir gehen?
 
-126
+124
 00:08:19,390 --> 00:08:21,090
 Ich darf nicht mehr mitgehen.
 
-127
+125
 00:08:21,130 --> 00:08:22,350
 Tut mir leid, Schnucki.
 
-128
+126
 00:08:22,350 --> 00:08:24,585
 Der Großvater hat es gestern verboten.
 
-129
+127
 00:08:24,750 --> 00:08:25,350
 Leider.
 
-130
+128
 00:08:25,390 --> 00:08:26,710
 Warum denn das?
 
-131
+129
 00:08:27,090 --> 00:08:30,970
 Er sagt, die Stürme im Herbst
 sind zu gefährlich für mich.
 
-132
+130
 00:08:32,470 --> 00:08:34,250
 Auf Wiedersehen, Schnucki.
 
-133
+131
 00:08:34,250 --> 00:08:35,250
 Mach's gut.
 
-134
+132
 00:08:35,310 --> 00:08:36,790
 Geh, geh zum Peter.
 
-135
+133
 00:08:36,830 --> 00:08:38,470
 Auf! Sie will nicht.
 
-136
+134
 00:08:38,750 --> 00:08:41,515
 So ist es brav,
 Schnuckilein, lauf schnell!
 
-137
+135
 00:08:43,730 --> 00:08:45,950
 Ich weiß, ich will ja auch mit.
 
-138
+136
 00:08:46,390 --> 00:08:48,050
 Aber ich darf doch nicht.
 
-139
+137
 00:08:51,190 --> 00:08:53,590
 Lass mich doch bitte mit
 hinaufsteigen, Großvater.
 
-140
+138
 00:08:53,590 --> 00:08:55,710
 Sie wollen ja alle nicht ohne mich gehen.
 
-141
+139
 00:08:55,750 --> 00:08:57,570
 Sie sind doch an mich gewöhnt.
 
-142
+140
 00:08:57,570 --> 00:08:59,041
 Ich war doch immer dabei.
 
-143
+141
 00:08:59,700 --> 00:09:03,800
 Das wird heute ganz bestimmt nicht...
 
-144
+142
 00:09:04,150 --> 00:09:06,385
 Ein für alle Mal, du bleibst da!
 
-145
+143
 00:09:09,490 --> 00:09:11,510
 Komm mit rein, Heidi,
 wir zünden ein Feuer an,
 
-146
+144
 00:09:11,510 --> 00:09:13,310
 und dann machen wir zusammen einen Käse.
 
-147
+145
 00:09:13,310 --> 00:09:15,310
 Wir machen den Käse selbst?
 
-148
+146
 00:09:15,550 --> 00:09:18,950
 Das macht bestimmt Spaß,
 das habe ich noch nie gesehen.
 
-149
+147
 00:09:18,990 --> 00:09:23,390
 Tut mir leid, Peter, aber du musst doch einsehen,
 dass ich heute nicht mit kann.
 
-150
+148
 00:09:23,430 --> 00:09:24,550
 Auf Wiedersehen.
 
-151
+149
 00:09:24,570 --> 00:09:26,805
 Auf dem Rückweg sehen wir uns.
 
-152
+150
 00:09:26,900 --> 00:09:28,429
 Kommt ihr her, ihr beiden!
 
-153
+151
 00:09:28,800 --> 00:09:31,000
 Beeilt euch mal ein bisschen. Kommt!
 
-154
+152
 00:09:35,200 --> 00:09:39,500
 Und dich hab ich auch gemeint, komm her!
 
-155
+153
 00:10:03,570 --> 00:10:07,110
 Ich kann schon wütend werden,
 aber der Peter ist dann immer noch viel lauter.
 
-156
+154
 00:10:07,150 --> 00:10:09,450
 Er ist ein Hitzkopf,
 das war er schon immer.
 
-157
+155
 00:10:09,490 --> 00:10:11,050
 Und was für einer!
 
-158
+156
 00:10:14,100 --> 00:10:17,600
 Endlich! Und ihr auch! Hierher!
 
-159
+157
 00:10:19,800 --> 00:10:21,500
 Nicht auseinander!
 
-160
+158
 00:10:26,200 --> 00:10:30,400
 Hier entlang, Schnucki, bleib doch hier!
 
-161
+159
 00:10:31,800 --> 00:10:33,000
 Jetzt geh!
 
-162
+160
 00:10:38,360 --> 00:10:41,125
 Alles nur,
 weil die Heidi heute nicht mitkommt.
 
-163
+161
 00:10:43,950 --> 00:10:48,362
 Durftest du als kleiner Junge
 auch nicht auf die Weide?
 
-164
+162
 00:10:52,500 --> 00:10:55,088
 Auf einmal hat es angefangen zu wehen.
 
-165
+163
 00:10:57,810 --> 00:11:00,630
 Der Wind ist so stark,
 dass er die Tür aufgestoßen hat.
 
-166
+164
 00:11:00,670 --> 00:11:03,082
 Du hattest recht, auf einmal stürmt es.
 
-167
+165
 00:11:03,850 --> 00:11:05,610
 Verstehst du jetzt, was ich meinte?
 
-168
+166
 00:11:05,650 --> 00:11:09,450
 Ja, aber ich wäre trotzdem
 gern mit auf die Alm gegangen.
 
-169
+167
 00:11:14,130 --> 00:11:15,510
 Hör mal, wie das rauscht.
 
-170
+168
 00:11:15,550 --> 00:11:17,030
 Das sind unsere Tannen.
 
-171
+169
 00:11:17,830 --> 00:11:20,370
 Bald wird der Peter auch
 nicht mehr rauf können.
 
-172
+170
 00:11:20,410 --> 00:11:23,630
 Meinst du denn, es ist für ihn und
 für die Ziegen heute gefährlich?
 
-173
+171
 00:11:23,670 --> 00:11:25,082
 Ich geh mal nachsehen.
 
-174
+172
 00:11:31,480 --> 00:11:33,220
 Heidi stand oft unter den hohen Tannen
 
-175
+173
 00:11:33,220 --> 00:11:35,220
 und lauschte dem Rauschen der Zweige.
 
-176
+174
 00:11:35,260 --> 00:11:37,347
 Immer wieder glaubte sie,
 Worte zu verstehen,
 
-177
+175
 00:11:37,347 --> 00:11:39,980
 und meinte,
 die Tanne wolle mit ihr sprechen.
 
-178
+176
 00:11:40,020 --> 00:11:43,800
 Bisher waren es immer freundliche Worte,
 die Heidi hörte,
 
-179
+177
 00:11:43,800 --> 00:11:46,976
 doch heute sprach die
 Tanne ganz anders zu ihr.
 
-180
+178
 00:11:52,660 --> 00:11:55,140
 Heidi, reinkommen! Der Wind ist zu kalt.
 
-181
+179
 00:11:56,460 --> 00:11:58,820
 Der Großvater will, dass wir reinkommen.
 
-182
+180
 00:11:58,860 --> 00:12:04,040
 Sag mal, führst du Selbstgespräche oder
 sprichst du jetzt schon mit den Bäumen?
 
-183
+181
 00:12:04,080 --> 00:12:05,100
 Keins von beiden.
 
-184
+182
 00:12:05,140 --> 00:12:07,787
 Piep muss da irgendwo
 im Baum versteckt sein.
 
-185
+183
 00:12:08,220 --> 00:12:09,900
 Du und dein Vogel.
 
-186
+184
 00:12:10,040 --> 00:12:11,980
 Der kommt bestimmt nicht.
 
-187
+185
 00:12:12,020 --> 00:12:14,800
 Der wird sich irgendwo vor
 dem Wind versteckt haben.
 
-188
+186
 00:12:14,840 --> 00:12:16,640
 Er kommt immer, wenn ich ihn rufe.
 
-189
+187
 00:12:16,680 --> 00:12:17,800
 Heute nicht, Heidi.
 
-190
+188
 00:12:18,260 --> 00:12:20,880
 Der Wind ist viel zu stark
 und zu gefährlich für ihn.
 
-191
+189
 00:12:20,920 --> 00:12:23,860
 Er kann mit seinen kleinen Flügeln
 gar nicht dagegen ankommen.
 
-192
+190
 00:12:23,900 --> 00:12:24,580
 Meinst du?
 
-193
+191
 00:12:24,620 --> 00:12:27,444
 Dann hat es ja auch keinen Sinn,
 dass ich warte.
 
-194
+192
 00:12:28,460 --> 00:12:29,660
 So viel.
 
-195
+193
 00:12:30,180 --> 00:12:32,580
 Musst du sie nicht warm
 machen und umrühren?
 
-196
+194
 00:12:32,620 --> 00:12:34,540
 Oh, keine Aufregung, mein Kind.
 
-197
+195
 00:12:34,580 --> 00:12:35,880
 Ich bin ja schon da.
 
-198
+196
 00:12:35,920 --> 00:12:38,040
 Hast du mir keinen Rührlöffel mitgebracht?
 
-199
+197
 00:12:38,080 --> 00:12:38,700
 Nein.
 
-200
+198
 00:12:38,740 --> 00:12:40,858
 Wieso brauchst du denn einen Löffel?
 
-201
+199
 00:12:41,640 --> 00:12:44,287
 Hast du nicht gesagt,
 wir machen es zusammen?
 
-202
+200
 00:12:52,820 --> 00:12:53,820
 Ich will doch.
 
-203
+201
 00:12:55,320 --> 00:12:57,379
 Einfach nur zusehen ist langweilig.
 
-204
+202
 00:12:57,880 --> 00:12:59,540
 Siehst du, jetzt kann ich dir helfen.
 
-205
+203
 00:12:59,580 --> 00:13:01,340
 Auf dem Schemel stehe ich sehr gut.
 
-206
+204
 00:13:01,380 --> 00:13:03,262
 Nur der Löffel fehlt.
 
-207
+205
 00:13:04,460 --> 00:13:06,360
 Warum gibst du mir denn keinen Löffel?
 
-208
+206
 00:13:06,380 --> 00:13:09,420
 Woher soll ich denn wissen,
 welchen ich nehmen kann?
 
-209
+207
 00:13:09,460 --> 00:13:11,240
 Du wirst es nicht richtig machen.
 
-210
+208
 00:13:11,280 --> 00:13:11,880
 Warum?
 
-211
+209
 00:13:11,920 --> 00:13:14,860
 Jedes kleine Kind kann doch
 in der Milch rumrühren.
 
-212
+210
 00:13:14,900 --> 00:13:18,640
 Ich beweise es dir.
 Gib mir deinen Stock, bitte.
 
-213
+211
 00:13:18,680 --> 00:13:20,120
 Die Milch wird sehr heiß.
 
-214
+212
 00:13:20,160 --> 00:13:21,160
 Ich weiß.
 
-215
+213
 00:13:21,340 --> 00:13:22,540
 Ich bin vorsichtig.
 
-216
+214
 00:13:22,620 --> 00:13:24,032
 Na ja, versuch es.
 
-217
+215
 00:13:24,960 --> 00:13:25,420
 Autsch!
 
-218
+216
 00:13:25,460 --> 00:13:26,120
 Was ist das?
 
-219
+217
 00:13:26,140 --> 00:13:26,900
 Hast du dich verbrannt?
 
-220
+218
 00:13:26,940 --> 00:13:28,881
 Nein, nein, es hat nur gespritzt.
 
-221
+219
 00:13:38,960 --> 00:13:40,431
 Also kann ich es doch.
 
-222
+220
 00:13:42,200 --> 00:13:43,440
 Gleichmäßig rühren.
 
-223
+221
 00:13:43,660 --> 00:13:44,860
 Ich weiß.
 
-224
+222
 00:13:48,530 --> 00:13:51,653
 Wenn du mir versprichst,
 immer weiterzurühren und nicht aufzuhören,
 
-225
+223
 00:13:51,653 --> 00:13:54,190
 kann ich mich inzwischen
 um das Heu kümmern.
 
-226
+224
 00:13:54,230 --> 00:13:56,339
 Es muss noch sehr viel getan werden heute,
 
-227
+225
 00:13:56,339 --> 00:13:59,170
 und du scheinst meine Hilfe
 gar nicht nötig zu haben.
 
-228
+226
 00:13:59,210 --> 00:14:01,034
 Ich brauch dich wirklich nicht.
 
-229
+227
 00:15:04,310 --> 00:15:05,830
 Bist du es, Großvater?
 
-230
+228
 00:15:07,500 --> 00:15:09,450
 War wohl nichts.
 
-231
+229
 00:15:09,490 --> 00:15:11,019
 Aber nichts da.
 
-232
+230
 00:15:18,870 --> 00:15:20,150
 Wer ist denn da?
 
-233
+231
 00:15:22,900 --> 00:15:23,900
 Dann nicht!
 
-234
+232
 00:15:32,500 --> 00:15:34,820
 Es ist aber irgendwie merkwürdig.
 
-235
+233
 00:15:58,710 --> 00:15:59,710
 Schnucki!
 
-236
+234
 00:16:02,160 --> 00:16:04,160
 Schnucki? Wo kommst du denn her?
 
-237
+235
 00:16:04,950 --> 00:16:07,190
 Ja, ja, nun schimpf doch
 nicht gleich mit mir.
 
-238
+236
 00:16:07,230 --> 00:16:09,112
 Ich freue mich, dass du da bist.
 
-239
+237
 00:16:10,670 --> 00:16:12,230
 Aber wo sind die anderen?
 
-240
+238
 00:16:14,930 --> 00:16:15,930
 Peter?
 
-241
+239
 00:16:31,300 --> 00:16:32,300
 Peter?
 
-242
+240
 00:16:32,850 --> 00:16:35,791
 Sag mal, Schnucki,
 bist du der Herde weggelaufen?
 
-243
+241
 00:16:36,350 --> 00:16:41,530
 Du kannst doch nicht den ganzen Weg von
 der Alm bis hierher allein gelaufen sein.
 
-244
+242
 00:16:41,570 --> 00:16:43,864
 Wenn du dir ein Bein gebrochen hättest!
 
-245
+243
 00:16:44,490 --> 00:16:48,670
 Ach, Schnucki, Schnucki,
 was bist du doch für ein liebes Tierchen.
 
-246
+244
 00:16:59,900 --> 00:17:11,100
 Schnucki! Schnucki! Schnucki!
 
-247
+245
 00:17:11,380 --> 00:17:12,380
 Sie ist nicht da!
 
-248
+246
 00:17:14,290 --> 00:17:15,878
 Hab ich's mir doch gedacht!
 
-249
+247
 00:17:17,580 --> 00:17:18,020
 Natürlich.
 
-250
+248
 00:17:18,020 --> 00:17:21,667
 Sie hat den ganzen Weg alleine
 runtergefunden, bis zu uns hin.
 
-251
+249
 00:17:21,840 --> 00:17:23,340
 Wenn schon, warte!
 
-252
+250
 00:17:23,420 --> 00:17:27,080
 Nein, lass sie in Ruhe, sie ist noch viel zu klein,
 sie weiß es nicht besser!
 
-253
+251
 00:17:27,120 --> 00:17:28,860
 Ich hab dir schon
 hunderttausend Mal gesagt,
 
-254
+252
 00:17:28,900 --> 00:17:31,630
 du sollst dich nicht immer in
 meine Angelegenheiten einmischen.
 
-255
+253
 00:17:31,670 --> 00:17:33,110
 Was hab ich dir denn getan?
 
-256
+254
 00:17:33,150 --> 00:17:34,010
 Nichts sagen!
 
-257
+255
 00:17:34,050 --> 00:17:35,270
 Ich mach, was ich will!
 
-258
+256
 00:17:35,310 --> 00:17:37,590
 Du bist so gemein!
 
-259
+257
 00:17:37,630 --> 00:17:41,865
 Möglich, aber der Almöhi hat gesagt,
 ich soll es tun, wenn sie wegläuft.
 
-260
+258
 00:18:20,500 --> 00:18:24,700
 Oh nein!
 
-261
+259
 00:18:37,010 --> 00:18:38,370
 Das tut mir leid.
 
-262
+260
 00:18:38,490 --> 00:18:41,850
 Das habe ich nicht gewollt,
 Großvater, wirklich nicht.
 
-263
+261
 00:18:41,930 --> 00:18:42,930
 Was nun?
 
-264
+262
 00:18:43,390 --> 00:18:45,330
 Da kann man nichts mehr machen.
 
-265
+263
 00:18:45,370 --> 00:18:47,410
 Wir fangen morgen von vorne an.
 
-266
+264
 00:18:53,970 --> 00:18:58,794
 Ich hätte es nicht erlauben sollen,
 es war viel zu schwer für ein kleines Mädchen.
 
-267
+265
 00:19:03,250 --> 00:19:05,170
 So schlimm ist es nun auch wieder nicht.
 
-268
+266
 00:19:05,210 --> 00:19:06,690
 Sei nicht so traurig.
 
-269
+267
 00:19:07,350 --> 00:19:10,350
 Wir melken morgen die Ziegen
 und fangen nochmal an.
 
-270
+268
 00:19:13,880 --> 00:19:14,880
 Heidi?
 
-271
+269
 00:19:38,640 --> 00:19:42,160
 An diesem Tag war Heidi zum ersten Mal sehr,
 sehr unglücklich.
 
-272
+270
 00:19:42,200 --> 00:19:43,853
 Sie hatte die Milch anbrennen lassen,
 
-273
+271
 00:19:43,853 --> 00:19:46,400
 und Peter hatte ihre Lieblingsziege
 Schnucki geschlagen,
 
-274
+272
 00:19:46,400 --> 00:19:49,760
 obwohl sie sich dazwischengeworfen hatte,
 um zu helfen.
 
-275
+273
 00:19:50,160 --> 00:19:52,800
 Heidi fühlte sich hilflos und unnütz.
 
-276
+274
 00:19:52,840 --> 00:19:55,222
 Sie stand lange unter
 ihrer Tanne und hoffte,
 
-277
+275
 00:19:55,222 --> 00:19:57,620
 ein einziges tröstliches Wort zu hören.
 
-278
+276
 00:19:57,660 --> 00:20:02,160
 Aber die Zweige rauschten,
 folgten dem Wind und sprachen nicht zu ihr.
 
-279
+277
 00:20:02,960 --> 00:20:06,880
 Wenn Heidi nur gewusst hätte,
 wie sie dem Großvater sagen könnte, dass nicht sie,
 
-280
+278
 00:20:06,920 --> 00:20:10,380
 sondern Schnucki Schuld an der angebrannten
 Milch hatte, ohne dass er gleich
 
-281
+279
 00:20:10,380 --> 00:20:13,321
 genauso böse auf Schnucki würde,
 wie es Peter war.
 
-282
+280
 00:20:17,200 --> 00:20:18,965
 Ich weiß jetzt, was ich mache!
 
-283
+281
 00:20:21,300 --> 00:20:24,048
 Ich habe die Milch nicht anbrennen lassen,
 weil ich zu klein bin,
 
-284
+282
 00:20:24,048 --> 00:20:26,460
 sondern weil ich auf eine
 Ziege aufgepasst habe.
 
-285
+283
 00:20:26,500 --> 00:20:28,340
 Leider weiß ich den Namen nicht mehr.
 
-286
+284
 00:20:28,380 --> 00:20:29,480
 So ist es also.
 
-287
+285
 00:20:29,520 --> 00:20:32,780
 Sie war in Gefahr und ich dachte,
 Ziegen sind wichtiger als Käse.
 
-288
+286
 00:20:32,800 --> 00:20:34,388
 Du hast nicht ganz unrecht.
 
-289
+287
 00:20:34,960 --> 00:20:39,300
 Immerhin kann man Ziegen ohne Käse haben,
 aber keinen Käse ohne Ziegen.
 
-290
+288
 00:20:39,340 --> 00:20:41,220
 Die Rechnung geht beinahe auf.
 
-291
+289
 00:20:52,200 --> 00:20:56,300
 Peter, geh nicht vorbei, komm her!
 
-292
+290
 00:20:58,480 --> 00:21:00,360
 War es schön auf der Weide heute?
 
-293
+291
 00:21:00,400 --> 00:21:03,460
 Nein, du sollst nicht
 immer in den Rock beißen!
 
-294
+292
 00:21:07,090 --> 00:21:08,170
 Das gilt auch für dich, Schnucki.
 
-295
+293
 00:21:08,210 --> 00:21:09,510
 Geh zum Peter!
 
-296
+294
 00:21:09,630 --> 00:21:11,983
 Du gehörst dahin, zu deiner Herde!
 
-297
+295
 00:21:12,510 --> 00:21:13,870
 Nun lauf schon!
 
-298
+296
 00:21:17,590 --> 00:21:18,960
 Ich verstehe gar nichts mehr.
 
-299
+297
 00:21:19,000 --> 00:21:21,000
 Auf Wiedersehen, bis morgen.
 
-300
+298
 00:21:21,400 --> 00:21:24,635
 Komm aber ja hier vorbei und
 hol dir ein Frühstück ab.
 
-301
+299
 00:21:27,160 --> 00:21:31,020
 Als Heidi am nächsten Morgen aufstand,
 brannte in der Stube schon das Feuer,
 
-302
+300
 00:21:31,020 --> 00:21:33,900
 und über dem Feuer hing bereits
 ein Kessel mit frischer Milch.
 
-303
+301
 00:21:33,940 --> 00:21:38,160
 Heidi durfte so viel helfen, wie sie wollte,
 aber diesmal blieb doch der Großvater
 
-304
+302
 00:21:38,160 --> 00:21:41,800
 in ihrer Nähe, um aufzupassen,
 dass sie nicht wieder die Milch anbrennen ließ,
 
-305
+303
 00:21:41,800 --> 00:21:45,360
 um einer gewissen Ziege zu helfen,
 deren Namen sie nicht sagen konnte.
 
-306
+304
 00:21:45,400 --> 00:21:49,200
 Sag mal, machen wir auch
 heute wieder Käse, Großvater?
 
-307
+305
 00:21:49,880 --> 00:21:52,974
 Viele Tage hintereinander
 verarbeiteten die beiden die
 
-308
+306
 00:21:52,974 --> 00:21:56,400
 frische Milch ihrer Ziegen zu großen,
 runden Käserädern.
 
-309
+307
 00:21:56,440 --> 00:21:59,094
 Und Heidi nahm ihre Rolle als Käsegehilfe,
 
-310
+308
 00:21:59,094 --> 00:22:01,380
 wie sie sich nannte, sehr ernst.
 
-311
+309
 00:22:01,760 --> 00:22:05,097
 Sie putzte und wischte und rührte,
 und immer wieder berichtete
 
-312
+310
 00:22:05,097 --> 00:22:08,600
 sie ihrem Baum, wie viele Käse
 sie schon hergestellt hätten.
 
-313
+311
 00:22:08,640 --> 00:22:12,920
 Sie vergaß sogar vor Begeisterung Peter,
 die Ziegen und die Weide.
 
-314
+312
 00:22:20,980 --> 00:22:25,460
 Die Tage wurden immer kürzer,
 die Blätter verfärbten sich, es war Herbst.
 
-315
+313
 00:22:25,500 --> 00:22:28,800
 Für Heidi hieß das Abschied
 nehmen von einem lieben Freund.
 
-316
+314
 00:22:28,840 --> 00:22:32,720
 Piep schloss sich einem Vogelschwarm an,
 um in den Süden zu fliegen.
 
-317
+315
 00:22:32,760 --> 00:22:34,800
 Und Heidi war untröstlich.
 
-318
+316
 00:22:36,000 --> 00:22:38,960
 Peter versuchte sie mit einem
 neuen Vogel abzulenken.
 
-319
+317
 00:22:39,000 --> 00:22:43,140
 Aber Heidi wäre nicht Heidi,
 wenn sie sich so schnell hätte beruhigen lassen.
 
-320
+318
 00:22:43,180 --> 00:22:44,953
 Immer wieder wollte sie wissen,
 
-321
+319
 00:22:44,953 --> 00:22:48,300
 wann und ob und wie sie ihren
 Piep wiedersehen könnte.
 
-322
+320
 00:22:48,790 --> 00:22:51,642
 Doch die Hoffnung,
 dass der nächste Frühling die Singvögel
 
-323
+321
 00:22:51,642 --> 00:22:54,583
 zurückbringt,
 war für sie nur ein schwacher Trost.
 
-324
+322
 00:22:54,770 --> 00:22:58,730
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-325
+323
 00:22:58,900 --> 00:23:06,560
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+324
+00:23:06,600 --> 00:23:14,500
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+325
+00:23:14,700 --> 00:23:21,260
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 326
-00:23:06,600 --> 00:23:14,500
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-327
-00:23:14,700 --> 00:23:21,260
-<i>Heidi, Heidi, komm doch heim</i>
-
-328
 00:23:21,300 --> 00:23:25,700
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

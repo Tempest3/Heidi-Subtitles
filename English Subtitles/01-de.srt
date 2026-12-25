@@ -1,1524 +1,1516 @@
 1
 00:00:03,400 --> 00:00:09,600
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:12,400 --> 00:00:17,600
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:20,400 --> 00:00:24,400
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:24,400 --> 00:00:28,400
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:28,400 --> 00:00:32,400
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:32,400 --> 00:00:36,400
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:36,400 --> 00:00:40,400
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:40,400 --> 00:00:44,400
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:44,400 --> 00:00:48,400
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:48,400 --> 00:00:52,400
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:52,400 --> 00:01:01,400
-<i>Holadio</i>
+00:00:52,400 --> 00:00:56,600
+[Jodeln]
 
 12
-00:01:01,400 --> 00:01:02,400
-<i>Holadio</i>
+00:01:06,400 --> 00:01:10,400
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:02,400 --> 00:01:06,400
-<i>Holadio</i>
+00:01:10,400 --> 00:01:12,400
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:06,400 --> 00:01:10,400
-<i>Heidi, Heidi,</i>
+00:01:12,400 --> 00:01:14,400
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:10,400 --> 00:01:12,400
-<i>komm doch heim</i>
+00:01:14,400 --> 00:01:19,600
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:12,400 --> 00:01:14,400
-<i>find dein Glück</i>
-
-17
-00:01:14,400 --> 00:01:19,600
-<i>komm doch wieder zurück</i>
-
-18
 00:02:22,300 --> 00:02:24,100
 Na, du bleibst schön stehen.
 
-19
+17
 00:02:24,700 --> 00:02:26,060
 So, guten Morgen, Heidi.
 
-20
+18
 00:02:26,100 --> 00:02:29,500
 Na, was machst du denn schon so
 früh auf den Beinen, mein Kind?
 
-21
+19
 00:02:29,540 --> 00:02:31,240
 Ich warte auf meine Tante.
 
-22
+20
 00:02:31,280 --> 00:02:32,740
 Auf deine Tante Dete?
 
-23
+21
 00:02:32,920 --> 00:02:33,920
 Mhm.
 
-24
+22
 00:02:34,880 --> 00:02:36,920
 Guten Morgen, Thomas, wie geht es dir?
 
-25
+23
 00:02:36,960 --> 00:02:39,780
 Mir geht es sehr gut,
 aber was ist mit euch los?
 
-26
+24
 00:02:39,820 --> 00:02:40,820
 Nichts Besonderes.
 
-27
+25
 00:02:40,840 --> 00:02:42,320
 Ich will mit Heidi nach Dörfli.
 
-28
+26
 00:02:42,360 --> 00:02:44,120
 Ich könnte euch bis Maienfeld mitnehmen.
 
-29
+27
 00:02:44,160 --> 00:02:46,180
 Oh, danke, Thomas, das ist lieb von dir.
 
-30
+28
 00:02:46,220 --> 00:02:47,420
 Na dann los, ihr beiden.
 
-31
+29
 00:02:47,460 --> 00:02:48,060
 Sofort.
 
-32
+30
 00:02:48,100 --> 00:02:51,924
 Hier, Heidi, binde deinen Schal um,
 damit du ihn nicht verlierst.
 
-33
+31
 00:02:53,270 --> 00:02:54,170
 Mir ist heiß.
 
-34
+32
 00:02:54,210 --> 00:02:55,790
 Lieber ein bisschen schwitzen als tragen.
 
-35
+33
 00:02:55,830 --> 00:02:56,830
 Halt dich fest.
 
-36
+34
 00:02:58,740 --> 00:03:01,093
 Also auf, Lottchen, wir müssen weiter.
 
-37
+35
 00:03:14,640 --> 00:03:19,080
 So, so, so. Da wollt ihr beiden Hübschen
 also in aller Herrgottsfrühe nach Dörfli.
 
-38
+36
 00:03:19,120 --> 00:03:22,240
 Ist denn da heute Kirchweih
 oder irgendeine Kindstaufe?
 
-39
+37
 00:03:22,280 --> 00:03:24,380
 Nein, ich bringe Heidi hoch zum Almöhi.
 
-40
+38
 00:03:24,420 --> 00:03:25,380
 Was soll sie denn da?
 
-41
+39
 00:03:25,420 --> 00:03:26,360
 Sie soll da bleiben.
 
-42
+40
 00:03:26,400 --> 00:03:28,500
 Ich habe eine Stellung
 in Frankfurt gefunden.
 
-43
+41
 00:03:28,540 --> 00:03:31,080
 Dabei kann ich sie
 leider nicht gebrauchen.
 
-44
+42
 00:03:31,120 --> 00:03:32,120
 Geschafft.
 
-45
+43
 00:03:41,170 --> 00:03:42,710
 Da fährt sie hin, die kleine Heidi,
 
-46
+44
 00:03:42,710 --> 00:03:45,370
 und weiß so gar nicht,
 was auf sie zukommen wird.
 
-47
+45
 00:03:45,410 --> 00:03:48,630
 Nach dem Tod ihrer Eltern lebte
 sie bei ihrer Tante Dete.
 
-48
+46
 00:03:48,670 --> 00:03:52,376
 Und Heidi dachte immer,
 Tante Dete wäre ihre einzige Verwandte.
 
-49
+47
 00:03:52,610 --> 00:03:56,290
 Doch auf einmal redeten alle von
 einem mürrischen alten Almöhi.
 
-50
+48
 00:03:56,330 --> 00:03:59,670
 Und dieser Almöhi soll ihr Großvater sein.
 
-51
+49
 00:03:59,830 --> 00:04:02,495
 Und jedes Mal, wenn Heidi fragte,
 wie er denn aussähe,
 
-52
+50
 00:04:02,495 --> 00:04:04,671
 konnte ihr keiner eine Antwort geben.
 
-53
+51
 00:04:04,830 --> 00:04:08,124
 Seit Jahren hatte niemand
 diesen Großvater mehr gesehen.
 
-54
+52
 00:04:44,500 --> 00:04:46,340
 Heidi, wo bleibst du denn?
 
-55
+53
 00:04:46,380 --> 00:04:47,480
 Nun komm schon!
 
-56
+54
 00:04:49,590 --> 00:04:51,119
 Wir haben es eilig, Heidi!
 
-57
+55
 00:05:13,080 --> 00:05:14,740
 Tut mir leid, hier muss ich euch absetzen.
 
-58
+56
 00:05:14,780 --> 00:05:17,074
 Danke, Thomas, das hat schon geholfen.
 
-59
+57
 00:05:19,360 --> 00:05:22,080
 Heidi, was machst du
 denn jetzt schon wieder?
 
-60
+58
 00:05:22,720 --> 00:05:24,680
 Probier doch auch mal, es ist schön kalt.
 
-61
+59
 00:05:24,720 --> 00:05:26,779
 Auf Wiedersehen, pass auf dich auf.
 
-62
+60
 00:05:32,440 --> 00:05:33,380
 Armes Ding.
 
-63
+61
 00:05:33,420 --> 00:05:36,880
 Wie soll das nur werden bei
 dem grässlichen alten Kerl?
 
-64
+62
 00:05:37,780 --> 00:05:38,780
 Hier!
 
-65
+63
 00:06:00,530 --> 00:06:03,530
 Kannst du denn nicht ein
 bisschen schneller laufen?
 
-66
+64
 00:06:05,640 --> 00:06:07,980
 Heidi, wo bleibst du denn schon wieder?
 
-67
+65
 00:06:08,320 --> 00:06:09,560
 Trödel doch nicht so!
 
-68
+66
 00:06:12,280 --> 00:06:14,398
 Der Berg ist zu steil, mir ist warm.
 
-69
+67
 00:06:17,620 --> 00:06:20,060
 Heidi, wenn wir uns nicht beeilen,
 kommen wir nie mehr oben an.
 
-70
+68
 00:06:20,100 --> 00:06:21,100
 Nun komm schon!
 
-71
+69
 00:06:23,400 --> 00:06:24,400
 Aua!
 
-72
+70
 00:06:44,560 --> 00:06:45,540
 Was ist los?
 
-73
+71
 00:06:45,580 --> 00:06:46,260
 Bist du müde?
 
-74
+72
 00:06:46,300 --> 00:06:47,900
 Wie weit ist es denn noch?
 
-75
+73
 00:06:47,920 --> 00:06:48,820
 Mir ist so warm.
 
-76
+74
 00:06:48,860 --> 00:06:50,060
 Ich kann nicht mehr.
 
-77
+75
 00:06:50,120 --> 00:06:51,440
 Da vorne liegt es doch.
 
-78
+76
 00:06:51,480 --> 00:06:53,060
 Schau mal, Heidi, das ist Dörfli.
 
-79
+77
 00:06:53,100 --> 00:06:54,688
 Da bist du geboren.
 
-80
+78
 00:06:57,520 --> 00:06:59,520
 Da bin ich geboren worden?
 
-81
+79
 00:07:06,260 --> 00:07:07,880
 Das ist die Glocke der Dorfkirche.
 
-82
+80
 00:07:07,920 --> 00:07:09,567
 Komm, Heidi, lass uns gehen.
 
-83
+81
 00:07:19,060 --> 00:07:21,220
 Na so was, ist das nicht Dete? Grüß Gott!
 
-84
+82
 00:07:21,260 --> 00:07:21,960
 Guten Morgen.
 
-85
+83
 00:07:22,000 --> 00:07:23,480
 Komm doch einen Moment rein.
 
-86
+84
 00:07:23,520 --> 00:07:25,680
 Ein andermal, wir haben es eilig.
 
-87
+85
 00:07:28,080 --> 00:07:29,180
 Dete, na so etwas!
 
-88
+86
 00:07:29,220 --> 00:07:30,340
 Guten Morgen!
 
-89
+87
 00:07:30,540 --> 00:07:32,220
 Dich habe ich ja lange nicht mehr gesehen.
 
-90
+88
 00:07:32,260 --> 00:07:34,280
 Die Leute sagen, du arbeitest jetzt.
 
-91
+89
 00:07:34,320 --> 00:07:35,700
 Ich gehe sogar nach Frankfurt.
 
-92
+90
 00:07:35,740 --> 00:07:36,320
 Was?
 
-93
+91
 00:07:36,360 --> 00:07:39,260
 Und jetzt behaupte nur noch,
 die süße Kleine da ist dein Kind.
 
-94
+92
 00:07:39,300 --> 00:07:41,560
 Ich habe doch noch kein Kind,
 das ist Heidi.
 
-95
+93
 00:07:41,600 --> 00:07:42,160
 Heidi?
 
-96
+94
 00:07:42,200 --> 00:07:43,340
 Was für eine Heidi?
 
-97
+95
 00:07:43,460 --> 00:07:46,180
 Die Tochter von Adelheid,
 meiner älteren Schwester.
 
-98
+96
 00:07:46,200 --> 00:07:47,400
 Du weißt doch.
 
-99
+97
 00:07:47,480 --> 00:07:48,740
 Ja, ist denn das nicht...
 
-100
+98
 00:07:48,740 --> 00:07:50,260
 Natürlich, Dete.
 
-101
+99
 00:07:50,260 --> 00:07:53,142
 Sieh an, die Kleine da ist
 das Kind von Adelheid.
 
-102
+100
 00:07:53,560 --> 00:07:56,120
 Wenn das so ist,
 dann musst du die kleine Heidi sein.
 
-103
+101
 00:07:56,160 --> 00:07:57,920
 Ich habe schon viel von dir gehört.
 
-104
+102
 00:07:57,960 --> 00:08:00,300
 Was wollt ihr beide denn
 bei uns hier im Dorf?
 
-105
+103
 00:08:00,340 --> 00:08:01,960
 Wir sind auf dem Weg zum Almöhi.
 
-106
+104
 00:08:02,000 --> 00:08:03,360
 Ich bringe Heidi zu ihm.
 
-107
+105
 00:08:03,400 --> 00:08:04,780
 Was, zu dem Alten?
 
-108
+106
 00:08:04,820 --> 00:08:06,508
 Aber du willst doch die
 Kleine nicht etwa bei
 
-109
+107
 00:08:06,508 --> 00:08:08,280
 dem alten Griesgram da oben allein lassen?
 
-110
+108
 00:08:08,320 --> 00:08:09,780
 Es bleibt mir gar nichts anderes übrig.
 
-111
+109
 00:08:09,820 --> 00:08:11,720
 Ich habe eine Arbeit in
 Frankfurt gefunden und
 
-112
+110
 00:08:11,720 --> 00:08:13,680
 jetzt muss sich der
 Großvater um sie kümmern.
 
-113
+111
 00:08:13,720 --> 00:08:14,320
 Was?
 
-114
+112
 00:08:14,360 --> 00:08:16,007
 Du gibst ihm das Kind?
 
-115
+113
 00:08:16,960 --> 00:08:17,960
 Ach!
 
-116
+114
 00:08:18,640 --> 00:08:20,240
 Die Kleine tut mir jetzt schon leid.
 
-117
+115
 00:08:20,260 --> 00:08:22,720
 Das kann doch wohl nicht
 dein Ernst sein, Dete.
 
-118
+116
 00:08:22,760 --> 00:08:23,760
 Oh doch.
 
-119
+117
 00:08:24,260 --> 00:08:26,225
 Seit Jahren hat sich der
 alte Griesgram schon
 
-120
+118
 00:08:26,225 --> 00:08:28,440
 nicht mehr hier bei uns
 im Dorf blicken lassen.
 
-121
+119
 00:08:28,480 --> 00:08:30,960
 Er kommt ja noch nicht einmal
 am Sonntag in die Kirche.
 
-122
+120
 00:08:31,000 --> 00:08:33,472
 Wenn ich nur wüsste,
 was der Alte auf dem Gewissen hat,
 
-123
+121
 00:08:33,472 --> 00:08:35,580
 dass er da oben allein auf der Alm haust.
 
-124
+122
 00:08:35,620 --> 00:08:36,640
 Weißt du was?
 
-125
+123
 00:08:36,740 --> 00:08:37,420
 Dete!
 
-126
+124
 00:08:37,460 --> 00:08:38,980
 Dete, bleib doch hier!
 
-127
+125
 00:08:39,060 --> 00:08:40,060
 Auf Wiedersehen!
 
-128
+126
 00:08:40,180 --> 00:08:42,768
 Aber er redet doch mit
 keinem Menschen mehr.
 
-129
+127
 00:08:42,840 --> 00:08:45,605
 Und er hat so schrecklich
 buschige Augenbrauen.
 
-130
+128
 00:08:50,040 --> 00:08:51,580
 Du musst total verrückt sein.
 
-131
+129
 00:08:51,620 --> 00:08:53,460
 Es ist mir egal, was du von mir denkst.
 
-132
+130
 00:08:53,460 --> 00:08:55,300
 Er ist ihr Großvater
 und er ist jetzt dran.
 
-133
+131
 00:08:55,340 --> 00:08:58,300
 Aber es weiß doch kein Mensch,
 was er überhaupt macht.
 
-134
+132
 00:08:58,340 --> 00:09:00,702
 Er lässt sich höchstens
 einmal im Jahr sehen und
 
-135
+133
 00:09:00,702 --> 00:09:03,702
 selbst dann spricht er mit
 keinem von uns ein Wort.
 
-136
+134
 00:09:03,860 --> 00:09:05,780
 Irgendetwas stimmt da oben nicht.
 
-137
+135
 00:09:05,820 --> 00:09:08,689
 Kein Mensch hält es sein ganzes
 Leben mutterseelenallein
 
-138
+136
 00:09:08,689 --> 00:09:11,100
 irgendwo in den Bergen auf einer Alm aus.
 
-139
+137
 00:10:01,620 --> 00:10:05,060
 Was ist denn das für ein entsetzliches Kind?
 Vollkommen unerzogen!
 
-140
+138
 00:10:05,100 --> 00:10:06,840
 Er hat dich einfach umgerannt.
 
-141
+139
 00:10:06,880 --> 00:10:08,586
 Hast du dir weh getan, Heidi?
 
-142
+140
 00:10:08,640 --> 00:10:09,860
 Komm, zeig mal her.
 
-143
+141
 00:10:10,760 --> 00:10:11,500
 Schnupfen.
 
-144
+142
 00:10:11,540 --> 00:10:14,460
 Dete, Dete, Heidi, wartet!
 
-145
+143
 00:10:16,980 --> 00:10:21,921
 Ich kann dich ja verstehen, Dete, aber trotzdem,
 ich finde es nicht richtig von dir.
 
-146
+144
 00:10:24,110 --> 00:10:27,286
 Versuch dich doch nur mal in
 Heidis Lage zu versetzen.
 
-147
+145
 00:10:46,600 --> 00:10:49,100
 Ach, du!
 
-148
+146
 00:10:53,400 --> 00:10:54,860
 Da bist du ja wieder.
 
-149
+147
 00:10:54,900 --> 00:10:57,730
 Na, fällt dir das Springen auf den Berg
 jetzt etwas leichter nach dem kalten Bad?
 
-150
+148
 00:10:57,770 --> 00:11:00,130
 Hey, du Mistvieh!
 
-151
+149
 00:11:00,170 --> 00:11:01,970
 Wo bleibst du denn?
 
-152
+150
 00:11:05,100 --> 00:11:06,800
 Heißt sie Mistvieh?
 
-153
+151
 00:11:10,700 --> 00:11:11,700
 Warte!
 
-154
+152
 00:11:12,500 --> 00:11:14,160
 Warum läufst du denn so schnell?
 
-155
+153
 00:11:14,200 --> 00:11:14,960
 Warte da auf mich!
 
-156
+154
 00:11:15,000 --> 00:11:17,060
 Ich tue deiner Ziege doch gar nichts!
 
-157
+155
 00:11:17,100 --> 00:11:18,010
 Darum!
 
-158
+156
 00:11:18,050 --> 00:11:20,285
 Und außerdem ist es nicht meine Ziege.
 
-159
+157
 00:11:25,800 --> 00:11:28,400
 Au, au!
 
-160
+158
 00:11:30,500 --> 00:11:31,600
 Auweia.
 
-161
+159
 00:11:34,400 --> 00:11:36,300
 Hast du dir wehgetan?
 
-162
+160
 00:11:36,530 --> 00:11:37,530
 Nein.
 
-163
+161
 00:11:39,200 --> 00:11:41,000
 Jetzt bist du reingefallen.
 
-164
+162
 00:11:42,800 --> 00:11:45,153
 Du läufst jetzt schon wieder so schnell.
 
-165
+163
 00:11:46,800 --> 00:11:50,060
 Und außerdem hast du mir ja noch
 gar nicht gesagt, wie du heißt.
 
-166
+164
 00:11:50,100 --> 00:11:51,760
 Das geht dich nichts an.
 
-167
+165
 00:11:51,800 --> 00:11:53,060
 Gehören alle Ziegen dir?
 
-168
+166
 00:11:53,100 --> 00:11:54,260
 Warum wartest du nicht?
 
-169
+167
 00:11:54,300 --> 00:11:55,888
 Was hast du nur?
 
-170
+168
 00:11:57,080 --> 00:11:58,960
 Dete, überleg dir das noch mal mit Heidi.
 
-171
+169
 00:11:59,000 --> 00:12:00,960
 Der alte Öhi kann mit
 Kindern nichts anfangen.
 
-172
+170
 00:12:01,000 --> 00:12:02,800
 Er kann mit niemandem etwas anfangen.
 
-173
+171
 00:12:02,840 --> 00:12:04,080
 Er wird sich schon daran gewöhnen.
 
-174
+172
 00:12:04,100 --> 00:12:05,220
 Er muss sich nur etwas mehr Mü...
 
-175
+173
 00:12:05,220 --> 00:12:06,280
 Heidi!
 
-176
+174
 00:12:06,780 --> 00:12:07,500
 Heidi!
 
-177
+175
 00:12:07,540 --> 00:12:08,600
 Da drüben läuft sie.
 
-178
+176
 00:12:08,640 --> 00:12:09,940
 Sie läuft hinter Peter her.
 
-179
+177
 00:12:09,980 --> 00:12:11,080
 Da ist sie gut aufgehoben.
 
-180
+178
 00:12:11,120 --> 00:12:12,280
 Peter wird schon aufpassen.
 
-181
+179
 00:12:12,320 --> 00:12:14,240
 Heidi ist gewöhnt,
 auf sich selbst aufzupassen.
 
-182
+180
 00:12:14,280 --> 00:12:16,574
 Sie wird schon irgendwie zurechtkommen.
 
-183
+181
 00:12:17,310 --> 00:12:18,470
 Hoffentlich hast du recht.
 
-184
+182
 00:12:18,510 --> 00:12:19,870
 Heidi ist noch ziemlich klein.
 
-185
+183
 00:12:19,910 --> 00:12:22,630
 Sie ist erst fünf Jahre alt und
 sie hat sich an dich gewöhnt.
 
-186
+184
 00:12:22,670 --> 00:12:24,650
 Man kann Kinder nicht
 einfach so verpflanzen.
 
-187
+185
 00:12:24,690 --> 00:12:27,278
 Das kann man nicht einmal
 mit Bäumen machen.
 
-188
+186
 00:12:40,470 --> 00:12:42,823
 Immer muss ich hinter allen herlaufen.
 
-189
+187
 00:12:42,910 --> 00:12:45,734
 Langsam habe ich aber auch
 keine Lust mehr dazu.
 
-190
+188
 00:12:52,920 --> 00:12:54,861
 Das alte Ding kommt jetzt runter.
 
-191
+189
 00:12:56,060 --> 00:12:57,060
 Hurra!
 
-192
+190
 00:13:06,740 --> 00:13:07,740
 Das auch.
 
-193
+191
 00:13:13,500 --> 00:13:14,600
 Ups!
 
-194
+192
 00:13:19,060 --> 00:13:20,060
 Nanu?
 
-195
+193
 00:13:20,460 --> 00:13:21,600
 Warum denn nicht?
 
-196
+194
 00:13:21,680 --> 00:13:24,974
 Doch, doch, gar nicht.
 Im Unterrock geht es viel besser.
 
-197
+195
 00:13:33,810 --> 00:13:34,810
 Halt, warte!
 
-198
+196
 00:13:38,580 --> 00:13:39,639
 Halt! Warte! Halt!
 
-199
+197
 00:13:45,200 --> 00:13:46,980
 Du hast mir immer noch nicht gesagt,
 wie du heißt.
 
-200
+198
 00:13:47,020 --> 00:13:48,580
 Na, was sagst du jetzt?
 
-201
+199
 00:13:55,410 --> 00:13:56,410
 Hmmmm...
 
-202
+200
 00:14:03,200 --> 00:14:05,200
 Versuch es noch mal nachzumachen.
 
-203
+201
 00:14:05,240 --> 00:14:06,534
 Das geht ganz einfach!
 
-204
+202
 00:14:09,000 --> 00:14:11,200
 Das macht Spaß!
 
-205
+203
 00:14:11,400 --> 00:14:12,060
 Noch mal!
 
-206
+204
 00:14:12,100 --> 00:14:13,900
 Das macht Spaß!
 
-207
+205
 00:14:14,400 --> 00:14:15,400
 Juhu!
 
-208
+206
 00:14:23,000 --> 00:14:24,000
 Komm!
 
-209
+207
 00:14:33,000 --> 00:14:36,820
 Nur weil ich meine Kleider ausgezogen habe,
 kann ich genauso schnell laufen wie du.
 
-210
+208
 00:14:36,860 --> 00:14:39,389
 Warum ist mir das nicht
 früher eingefallen?
 
-211
+209
 00:14:44,800 --> 00:14:45,960
 Ich bin schneller!
 
-212
+210
 00:14:46,000 --> 00:14:47,300
 Das glaube ich nicht!
 
-213
+211
 00:14:51,800 --> 00:14:54,260
 Ich wette, dass ich dich
 ein Stück überholen kann.
 
-214
+212
 00:14:54,300 --> 00:14:56,460
 Ich muss mich nur ein
 kleines bisschen anstrengen.
 
-215
+213
 00:14:56,500 --> 00:14:58,560
 Jetzt pass mal auf,
 dann wirst du was erleben.
 
-216
+214
 00:14:58,600 --> 00:14:59,160
 Achtung!
 
-217
+215
 00:14:59,200 --> 00:15:01,636
 Und wenn es dich zufällig interessiert,
 wie das Mädchen heißt,
 
-218
+216
 00:15:01,636 --> 00:15:03,880
 das so schnell laufen kann
 – mein Name ist Heidi.
 
-219
+217
 00:15:03,920 --> 00:15:05,080
 Bis heute war ich immer der Schnellste.
 
-220
+218
 00:15:05,120 --> 00:15:07,420
 Ab heute kennst du jemanden,
 der schneller ist als du.
 
-221
+219
 00:15:07,460 --> 00:15:08,600
 Wohin rennst du überhaupt?
 
-222
+220
 00:15:08,640 --> 00:15:10,464
 Zum Almöhi, da wohne ich.
 
-223
+221
 00:15:10,620 --> 00:15:11,320
 Was?
 
-224
+222
 00:15:11,360 --> 00:15:13,160
 Du wohnst bei dem alten Griesgram?
 
-225
+223
 00:15:13,200 --> 00:15:14,520
 Ja, ab heute.
 
-226
+224
 00:15:14,660 --> 00:15:15,720
 Das glaube ich dir nicht.
 
-227
+225
 00:15:15,760 --> 00:15:17,701
 Bei dem hält es kein Mensch aus.
 
-228
+226
 00:15:19,800 --> 00:15:21,080
 Du machst vielleicht ein Gesicht.
 
-229
+227
 00:15:21,120 --> 00:15:23,780
 Ja, sag mal,
 hast du denn überhaupt keine Angst?
 
-230
+228
 00:15:23,820 --> 00:15:24,240
 Warum?
 
-231
+229
 00:15:24,280 --> 00:15:25,200
 Sollte ich?
 
-232
+230
 00:15:25,240 --> 00:15:27,000
 Ja, weißt du denn nicht?
 
-233
+231
 00:15:27,700 --> 00:15:30,180
 Ach, vergiss es.
 
-234
+232
 00:15:30,900 --> 00:15:33,940
 Wohin gehst du mit den vielen Ziegen,
 wenn sie dir gar nicht gehören?
 
-235
+233
 00:15:33,980 --> 00:15:36,300
 Ich bring sie den Berg
 hoch und pass auf sie auf.
 
-236
+234
 00:15:36,340 --> 00:15:37,928
 Was wollen sie da oben?
 
-237
+235
 00:15:38,100 --> 00:15:39,960
 Nichts Besonderes, sie wollen nur fressen.
 
-238
+236
 00:15:40,000 --> 00:15:41,000
 Mehr nicht?
 
-239
+237
 00:15:46,840 --> 00:15:49,100
 Das ist meine Ziege,
 sie gehorcht mir wie ein Hund.
 
-240
+238
 00:15:49,140 --> 00:15:51,800
 Dann wohnst du auch in dem
 kleinen Haus da hinten?
 
-241
+239
 00:15:51,840 --> 00:15:52,840
 Erraten.
 
-242
+240
 00:15:54,680 --> 00:15:56,240
 Ich glaube, wir sollten uns beeilen.
 
-243
+241
 00:15:56,280 --> 00:15:58,162
 Die Sonne geht bald unter.
 
-244
+242
 00:15:58,220 --> 00:15:58,960
 Los, komm!
 
-245
+243
 00:15:59,000 --> 00:16:00,000
 Ja, gut!
 
-246
+244
 00:16:01,360 --> 00:16:03,960
 So lernte Heidi den
 Ziegenhirten Peter kennen.
 
-247
+245
 00:16:04,000 --> 00:16:06,980
 Die beiden wurden sehr
 bald schon dicke Freunde.
 
-248
+246
 00:16:07,520 --> 00:16:11,167
 Peter kannte sich aus in den
 Bergen und das gefiel Heidi.
 
-249
+247
 00:16:11,660 --> 00:16:13,366
 Ich muss jetzt hier abbiegen.
 
-250
+248
 00:16:13,420 --> 00:16:15,140
 Überleg dir gut, was ich gesagt habe.
 
-251
+249
 00:16:15,180 --> 00:16:16,540
 Heidi ist nichts für die Berge.
 
-252
+250
 00:16:16,560 --> 00:16:17,640
 Nimm sie lieber mit dir.
 
-253
+251
 00:16:17,680 --> 00:16:18,160
 Leb wohl.
 
-254
+252
 00:16:18,200 --> 00:16:19,280
 Leb wohl, Barbel.
 
-255
+253
 00:16:21,360 --> 00:16:22,360
 Tante Dete!
 
-256
+254
 00:16:23,990 --> 00:16:25,461
 Fang mich auf, ich komme!
 
-257
+255
 00:16:26,510 --> 00:16:28,210
 Heidi, wie siehst du denn aus?
 
-258
+256
 00:16:28,250 --> 00:16:29,930
 Was hast du mit deinen
 Kleidern angestellt?
 
-259
+257
 00:16:29,970 --> 00:16:31,911
 Einfach ausgezogen, sonst nichts.
 
-260
+258
 00:16:31,970 --> 00:16:33,830
 Du hast sie einfach weggeworfen?
 
-261
+259
 00:16:33,870 --> 00:16:35,250
 Was ist dir denn eingefallen?
 
-262
+260
 00:16:35,290 --> 00:16:38,450
 Mir war so furchtbar heiß und
 da habe ich sie ausgezogen.
 
-263
+261
 00:16:38,490 --> 00:16:39,890
 Du hast Ideen!
 
-264
+262
 00:16:40,270 --> 00:16:42,050
 Heidi, Heidi, Peter!
 
-265
+263
 00:16:42,510 --> 00:16:44,810
 Sei so lieb und hol die
 Kleider wieder, ja?
 
-266
+264
 00:16:44,850 --> 00:16:47,144
 Tut mir leid, aber ich habe keine Zeit.
 
-267
+265
 00:16:47,350 --> 00:16:49,468
 Vielleicht hast du jetzt etwas Zeit.
 
-268
+266
 00:16:50,740 --> 00:16:52,360
 Ja, ich glaube ja.
 
-269
+267
 00:16:52,400 --> 00:16:54,980
 Na also, ein bisschen Zeit hat man immer.
 
-270
+268
 00:16:55,020 --> 00:16:56,902
 Ja, ich werde mich auch beeilen.
 
-271
+269
 00:17:00,000 --> 00:17:01,200
 Ich komme mit.
 
-272
+270
 00:17:01,300 --> 00:17:02,300
 Du bleibst da!
 
-273
+271
 00:17:07,700 --> 00:17:09,000
 Ich hab alles!
 
-274
+272
 00:17:12,440 --> 00:17:14,146
 Danke. Schnell wie der Wind.
 
-275
+273
 00:17:38,100 --> 00:17:39,600
 Da hinten ist eine Hütte.
 
-276
+274
 00:17:40,050 --> 00:17:41,815
 Ich glaube, wir sind schon da.
 
-277
+275
 00:17:47,300 --> 00:17:48,800
 Großvater, wir sind da!
 
-278
+276
 00:17:58,900 --> 00:18:00,135
 Grüß Gott, Großvater!
 
-279
+277
 00:18:02,200 --> 00:18:03,300
 Psst, psst!
 
-280
+278
 00:18:16,630 --> 00:18:17,806
 Wir sind angekommen.
 
-281
+279
 00:18:22,230 --> 00:18:24,710
 Grüß Gott, du bist bestimmt der Almöhi.
 
-282
+280
 00:18:25,250 --> 00:18:26,410
 Das bin ich.
 
-283
+281
 00:18:26,590 --> 00:18:29,050
 Und mit wem habe ich das
 Vergnügen zu sprechen?
 
-284
+282
 00:18:29,090 --> 00:18:30,170
 Mit mir.
 
-285
+283
 00:18:32,370 --> 00:18:34,070
 Puh, ich zerlaufe fast.
 
-286
+284
 00:18:34,110 --> 00:18:36,670
 Das ist Heidi, Almöhi, deine Enkelin.
 
-287
+285
 00:18:40,550 --> 00:18:42,270
 Du wirst sie nicht mehr erkennen.
 
-288
+286
 00:18:42,310 --> 00:18:46,310
 Als du sie das letzte Mal sahst,
 war sie noch ein ganz kleines Baby.
 
-289
+287
 00:18:49,330 --> 00:18:50,070
 Du bist spät dran.
 
-290
+288
 00:18:50,110 --> 00:18:50,990
 Ja.
 
-291
+289
 00:18:51,030 --> 00:18:53,590
 Jetzt steh nicht rum,
 als könntest du nicht bis drei zählen.
 
-292
+290
 00:18:53,610 --> 00:18:57,669
 Sieh zu, dass du die Ziegen auf die
 Weide bringst und nimm meine mit.
 
-293
+291
 00:18:58,550 --> 00:18:58,890
 Warte!
 
-294
+292
 00:18:58,930 --> 00:18:59,710
 Du bleibst hier.
 
-295
+293
 00:18:59,750 --> 00:19:01,490
 Im Moment wirst du noch gebraucht. Heidi!
 
-296
+294
 00:19:01,530 --> 00:19:03,230
 Gut, Dete, nun sag schon, was du willst.
 
-297
+295
 00:19:03,270 --> 00:19:05,890
 Du hast das Kind doch bestimmt nicht
 ohne Grund hierher auf die Alm gebracht.
 
-298
+296
 00:19:05,930 --> 00:19:06,930
 Ich kenne dich.
 
-299
+297
 00:19:07,150 --> 00:19:08,810
 Ich kann nicht mehr länger für sie sorgen.
 
-300
+298
 00:19:08,850 --> 00:19:10,210
 Ich will sie bei dir lassen.
 
-301
+299
 00:19:10,250 --> 00:19:11,250
 Was?
 
-302
+300
 00:19:11,800 --> 00:19:12,820
 Es geht nicht anders.
 
-303
+301
 00:19:12,860 --> 00:19:15,340
 Die letzten vier Jahre habe
 ich mich um Heidi gekümmert.
 
-304
+302
 00:19:15,380 --> 00:19:16,760
 Ich habe getan, was ich konnte.
 
-305
+303
 00:19:16,800 --> 00:19:19,094
 Und jetzt bist du an der Reihe, Almöhi.
 
-306
+304
 00:19:20,260 --> 00:19:23,691
 Wenn du das so genau weißt,
 dann kannst du mir auch bestimmt erklären,
 
-307
+305
 00:19:23,691 --> 00:19:28,680
 was so ein alter Mann wie ich mitten in den
 Bergen mit einem kleinen Mädchen anfangen soll.
 
-308
+306
 00:19:28,720 --> 00:19:30,460
 Dir wird schon etwas einfallen.
 
-309
+307
 00:19:30,500 --> 00:19:34,794
 Und egal, was es ist, es wird endlich Zeit,
 dass du dich um sie kümmerst.
 
-310
+308
 00:19:36,400 --> 00:19:39,020
 Als Heidis Eltern damals starben,
 war sie erst ein Jahr alt.
 
-311
+309
 00:19:39,060 --> 00:19:40,100
 Heute ist sie fünf.
 
-312
+310
 00:19:40,140 --> 00:19:43,600
 Es wird jetzt endlich einmal Zeit,
 dass auch du etwas für sie tust.
 
-313
+311
 00:19:43,620 --> 00:19:46,180
 Schließlich bist du ihr
 nächster Verwandter.
 
-314
+312
 00:19:46,220 --> 00:19:47,940
 Heidi ist die Tochter deines Sohnes.
 
-315
+313
 00:19:47,960 --> 00:19:49,254
 Vergiss das nicht.
 
-316
+314
 00:19:50,770 --> 00:19:53,790
 Und wenn du sie nicht hierbehalten willst,
 dann mach mit ihr, was du willst.
 
-317
+315
 00:19:53,830 --> 00:19:57,110
 Doch was auch geschieht, es geschieht auf
 deine Verantwortung. Aber ich nehme an,
 
-318
+316
 00:19:57,110 --> 00:19:59,139
 du bist schon so hartherzig,
 dass dich noch nicht einmal
 
-319
+317
 00:19:59,139 --> 00:20:02,021
 interessiert,
 was aus einem kleinen Mädchen wird.
 
-320
+318
 00:20:04,630 --> 00:20:08,270
 Das Wörtchen Verantwortung scheinst
 du ja noch nie gehört zu haben.
 
-321
+319
 00:20:08,310 --> 00:20:12,110
 Du verkriechst dich hier oben und redest
 mit keiner Menschenseele ein Wort.
 
-322
+320
 00:20:12,150 --> 00:20:13,650
 Wofür hältst du dich eigentlich?
 
-323
+321
 00:20:13,690 --> 00:20:15,330
 Aber das kann ich dir sagen.
 
-324
+322
 00:20:15,370 --> 00:20:16,370
 Aus!
 
-325
+323
 00:20:17,010 --> 00:20:18,010
 Schluss!
 
-326
+324
 00:20:18,630 --> 00:20:19,865
 Nichts sagst du mehr.
 
-327
+325
 00:20:19,950 --> 00:20:22,010
 Mach, dass du endlich fortkommst.
 
-328
+326
 00:20:22,070 --> 00:20:25,710
 Und wage es ja nicht, dich noch ein einziges
 Mal hier bei mir blicken zu lassen.
 
-329
+327
 00:20:25,750 --> 00:20:27,470
 Ich habe genug von deinem Geschwätz.
 
-330
+328
 00:20:27,510 --> 00:20:28,981
 Ein für alle Mal genug.
 
-331
+329
 00:20:29,050 --> 00:20:30,579
 Nimm deine Sachen und geh.
 
-332
+330
 00:20:34,550 --> 00:20:35,903
 Auf Wiedersehen, Heidi.
 
-333
+331
 00:20:36,190 --> 00:20:39,370
 Sei tapfer, Kleines,
 und versuche bitte, mich zu verstehen.
 
-334
+332
 00:20:39,410 --> 00:20:40,870
 Es wird gut werden.
 
-335
+333
 00:20:46,290 --> 00:20:47,525
 Leb wohl, Tante Dete!
 
-336
+334
 00:22:15,600 --> 00:22:18,129
 Ich glaube,
 ich kann mich an dich gewöhnen.
 
-337
+335
 00:22:20,150 --> 00:22:22,239
 Für Heidi sah es in diesem Moment so aus,
 
-338
+336
 00:22:22,239 --> 00:22:26,003
 als wäre es gar nicht so einfach,
 mit diesem Großvater zu leben.
 
-339
+337
 00:22:26,090 --> 00:22:28,561
 Warum musste er sich erst an sie gewöhnen?
 
-340
+338
 00:22:28,690 --> 00:22:30,933
 Konnte er sie denn nicht
 gleich gern haben,
 
-341
+339
 00:22:30,933 --> 00:22:33,816
 so wie sie, Heidi,
 ihn von Anfang an gern hatte?
 
-342
+340
 00:22:46,640 --> 00:22:51,340
 Noch konnte Heidi nicht wissen,
 wie ihr Leben hier oben auf der Alm aussehen würde.
 
-343
+341
 00:22:51,380 --> 00:22:54,498
 Für sie war alles fremd
 und voller Abenteuer.
 
-344
+342
 00:22:54,840 --> 00:22:57,980
 Jeden Tag gab es etwas Neues
 zu sehen und zu lernen.
 
-345
+343
 00:22:58,080 --> 00:22:59,820
 Und Heidi lernte schnell.
 
-346
+344
 00:23:00,740 --> 00:23:04,043
 Es dauerte gar nicht lange und
 sie wusste genau, wie sie diesen
 
-347
+345
 00:23:04,043 --> 00:23:08,043
 mürrischen Großvater,
 den alle im Dorf fürchteten, behandeln musste.
 
-348
+346
 00:23:08,540 --> 00:23:11,820
 Auch für den Almöhi änderte
 sich das Leben von nun an.
 
-349
+347
 00:23:12,180 --> 00:23:14,266
 Er, der es gewohnt war, allein zu sein,
 
-350
+348
 00:23:14,266 --> 00:23:17,148
 hatte auf einmal einen kleinen,
 übermütigen Gast.
 
-351
+349
 00:23:18,000 --> 00:23:21,941
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-352
+350
 00:23:24,200 --> 00:23:31,860
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+351
+00:23:31,900 --> 00:23:39,800
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+352
+00:23:40,000 --> 00:23:46,560
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 353
-00:23:31,900 --> 00:23:39,800
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-354
-00:23:40,000 --> 00:23:46,560
-<i>Heidi, Heidi, komm doch heim</i>
-
-355
 00:23:46,600 --> 00:23:51,000
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

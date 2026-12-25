@@ -1,1386 +1,1379 @@
 1
 00:00:02,700 --> 00:00:08,900
-<i>Holadio</i>
+[Yodeling]
 
 2
 00:00:11,700 --> 00:00:16,900
-<i>Holadio</i>
+[Yodeling]
 
 3
 00:00:19,700 --> 00:00:23,700
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,700 --> 00:00:27,700
-<i>your world is the mountains</i>
+<i>♪ your world is the mountains ♪</i>
 
 5
 00:00:27,700 --> 00:00:31,700
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,700 --> 00:00:35,700
-<i>for up here you are at home</i>
+<i>♪ for up here you are at home ♪</i>
 
 7
 00:00:35,700 --> 00:00:39,700
-<i>Dark fir trees,</i>
+<i>♪ Dark fir trees, ♪</i>
 
 8
 00:00:39,700 --> 00:00:43,700
-<i>green meadows in the sunshine,</i>
+<i>♪ green meadows in the sunshine, ♪</i>
 
 9
 00:00:43,700 --> 00:00:47,700
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,700 --> 00:00:51,700
-<i>that's what you need to be happy</i>
+<i>♪ that's what you
+need to be happy ♪</i>
 
 11
-00:00:51,700 --> 00:01:00,700
-<i>Holadio</i>
+00:00:51,700 --> 00:00:55,900
+[Yodeling]
 
 12
-00:01:00,700 --> 00:01:01,700
-<i>Holadio</i>
+00:01:05,700 --> 00:01:09,700
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,700 --> 00:01:05,700
-<i>Holadio</i>
+00:01:09,700 --> 00:01:11,700
+<i>♪ come back home, ♪</i>
 
 14
-00:01:05,700 --> 00:01:09,700
-<i>Heidi, Heidi,</i>
+00:01:11,700 --> 00:01:13,700
+<i>♪ find your happiness, ♪</i>
 
 15
-00:01:09,700 --> 00:01:11,700
-<i>come back home,</i>
+00:01:13,700 --> 00:01:18,900
+<i>♪ come back again ♪</i>
 
 16
-00:01:11,700 --> 00:01:13,700
-<i>find your happiness,</i>
-
-17
-00:01:13,700 --> 00:01:18,900
-<i>come back again</i>
-
-18
 00:01:36,000 --> 00:01:37,600
 Peter, get up!
 
-19
+17
 00:01:40,200 --> 00:01:41,660
 Hurry up!
 
-20
+18
 00:01:41,700 --> 00:01:43,700
 Yes, I'm coming!
 
-21
+19
 00:01:45,500 --> 00:01:47,000
 Morning!
 
-22
+20
 00:01:47,990 --> 00:01:50,810
 Is it true that you're getting
 a few more goats this year?
 
-23
+21
 00:01:50,850 --> 00:01:51,850
 Yes.
 
-24
+22
 00:02:19,500 --> 00:02:22,000
 I'm back.
 
-25
+23
 00:02:36,150 --> 00:02:37,150
 Hello, Peter!
 
-26
+24
 00:02:37,630 --> 00:02:39,630
 So you're going up this year, too?
 
-27
+25
 00:02:39,950 --> 00:02:41,090
 Morning, Peter!
 
-28
+26
 00:02:41,290 --> 00:02:42,290
 Good morning!
 
-29
+27
 00:02:42,670 --> 00:02:44,650
 This time I'm sending the
 white one along with you, too.
 
-30
+28
 00:02:44,690 --> 00:02:45,690
 Yes, all right.
 
-31
+29
 00:02:45,810 --> 00:02:49,045
 Hello, Schnucki. You still haven't grown.
 
-32
+30
 00:03:07,700 --> 00:03:10,524
 After all, I don't have
 to go to school anymore.
 
-33
+31
 00:03:48,700 --> 00:03:53,800
 Good morning! How long have you been up?
 
-34
+32
 00:03:54,000 --> 00:03:57,260
 It's about time you got up,
 you sleepyhead.
 
-35
+33
 00:03:57,300 --> 00:03:59,888
 Peter's coming with the
 herd of goats today.
 
-36
+34
 00:04:01,000 --> 00:04:03,600
 Good morning, Josef. Get up!
 
-37
+35
 00:04:12,400 --> 00:04:15,760
 Good morning, Schwänli.
 Good morning, Bärli.
 
-38
+36
 00:04:15,800 --> 00:04:18,200
 No, not again, no!
 
-39
+37
 00:04:18,900 --> 00:04:22,200
 Why do you always have to
 be so wild? Stop that.
 
-40
+38
 00:04:22,700 --> 00:04:26,465
 I guess you know, too,
 that we're going up to the pasture again.
 
-41
+39
 00:04:28,200 --> 00:04:30,000
 Schwänli! Bärli!
 
-42
+40
 00:04:37,560 --> 00:04:39,972
 You two can jump better than I can.
 
-43
+41
 00:04:42,260 --> 00:04:43,260
 The bells!
 
-44
+42
 00:04:45,400 --> 00:04:48,929
 There's Peter down there,
 coming up the slope with his herd.
 
-45
+43
 00:04:51,670 --> 00:04:52,670
 Heidi!
 
-46
+44
 00:04:55,700 --> 00:04:58,700
 This is faster than running.
 
-47
+45
 00:05:00,310 --> 00:05:01,890
 Oh, yes!
 
-48
+46
 00:05:07,160 --> 00:05:10,600
 I'm rolling and rolling and
 rolling and rolling and rolling!
 
-49
+47
 00:05:10,640 --> 00:05:11,920
 Heidi, that's enough!
 
-50
+48
 00:05:13,760 --> 00:05:15,600
 Don't be so wild, Heidi.
 
-51
+49
 00:05:15,640 --> 00:05:19,758
 If you bump your head,
 you can't come along to the pasture.
 
-52
+50
 00:05:24,500 --> 00:05:25,460
 Peter!
 
-53
+51
 00:05:25,500 --> 00:05:26,800
 Heidi!
 
-54
+52
 00:05:28,080 --> 00:05:29,668
 The herd of goats, at last!
 
-55
+53
 00:05:33,300 --> 00:05:35,600
 And there's my Schnucki again, too!
 
-56
+54
 00:05:37,460 --> 00:05:38,460
 Little Schnucki!
 
-57
+55
 00:05:38,740 --> 00:05:40,467
 Dear Schnucki,
 I wanted to come and visit you
 
-58
+56
 00:05:40,467 --> 00:05:42,360
 in the winter, but I'm afraid I couldn't.
 
-59
+57
 00:05:42,400 --> 00:05:43,200
 Hello.
 
-60
+58
 00:05:43,240 --> 00:05:45,180
 Hey, you, how are you doing?
 
-61
+59
 00:05:45,440 --> 00:05:47,120
 And you're back again, too.
 
-62
+60
 00:05:47,440 --> 00:05:49,140
 No, stop that.
 
-63
+61
 00:05:49,720 --> 00:05:53,060
 Now we're all together again,
 for a whole summer.
 
-64
+62
 00:05:53,100 --> 00:05:54,420
 I'm so happy.
 
-65
+63
 00:05:55,200 --> 00:05:57,480
 Are you looking forward to
 our meadows too, Peter?
 
-66
+64
 00:05:57,520 --> 00:06:00,620
 I can't wait for us to
 go up there at last.
 
-67
+65
 00:06:00,660 --> 00:06:01,680
 Of course I am!
 
-68
+66
 00:06:01,720 --> 00:06:04,191
 Then listen carefully, all of you.
 
-69
+67
 00:06:06,500 --> 00:06:06,780
 Come on!
 
-70
+68
 00:06:06,780 --> 00:06:08,427
 Don't run so fast!
 
-71
+69
 00:06:12,880 --> 00:06:13,460
 Stop!
 
-72
+70
 00:06:13,460 --> 00:06:14,460
 Wait!
 
-73
+71
 00:06:17,560 --> 00:06:18,560
 Peter!
 
-74
+72
 00:06:19,400 --> 00:06:21,500
 Hello, Alm-Öhi!
 
-75
+73
 00:06:21,590 --> 00:06:24,472
 So here we go again, General of the Goats.
 
-76
+74
 00:06:25,270 --> 00:06:26,930
 Would you take this along, Peter?
 
-77
+75
 00:06:26,970 --> 00:06:28,430
 Heidi forgot it.
 
-78
+76
 00:06:28,470 --> 00:06:29,823
 You know what it's for.
 
-79
+77
 00:06:29,900 --> 00:06:31,600
 What's keeping you?
 
-80
+78
 00:06:32,600 --> 00:06:33,560
 Run along, Peter.
 
-81
+79
 00:06:33,600 --> 00:06:35,060
 And take good care of her.
 
-82
+80
 00:06:35,100 --> 00:06:37,640
 Meanwhile, I'm going down to the
 village to do some shopping.
 
-83
+81
 00:06:37,680 --> 00:06:38,480
 Please tell her that.
 
-84
+82
 00:06:38,520 --> 00:06:40,100
 I'll be back in good time.
 
-85
+83
 00:06:40,140 --> 00:06:41,140
 Yes, all right.
 
-86
+84
 00:06:55,190 --> 00:06:57,396
 So, like last summer, Heidi went up to the
 
-87
+85
 00:06:57,396 --> 00:07:00,161
 pasture with Peter and the herd of goats.
 
-88
+86
 00:07:00,250 --> 00:07:02,450
 Heidi loved this climb.
 
-89
+87
 00:07:02,490 --> 00:07:04,730
 She had waited so long for it.
 
-90
+88
 00:07:08,020 --> 00:07:11,726
 There, Peter, look,
 two squirrels are climbing around up there.
 
-91
+89
 00:07:14,300 --> 00:07:17,800
 A flock of birds!
 
-92
+90
 00:07:24,760 --> 00:07:26,020
 The first birds are coming back.
 
-93
+91
 00:07:26,060 --> 00:07:27,825
 I wonder if Piep is with them.
 
-94
+92
 00:07:31,400 --> 00:07:33,600
 Hello, birdie!
 
-95
+93
 00:07:34,770 --> 00:07:37,123
 Oh, come on, why would he be with them?
 
-96
+94
 00:07:37,500 --> 00:07:42,000
 Piep, don't you know me anymore?
 It's me, Heidi!
 
-97
+95
 00:07:45,430 --> 00:07:50,018
 Tell me, is there a bird among you
 called Piep, and sometimes Birdie?
 
-98
+96
 00:07:51,200 --> 00:07:53,600
 He must be with you.
 
-99
+97
 00:07:56,400 --> 00:07:58,459
 He looks exactly like you!
 
-100
+98
 00:08:04,600 --> 00:08:05,659
 I'm Heidi.
 
-101
+99
 00:08:11,350 --> 00:08:13,570
 If you meet him anywhere,
 please tell him that I
 
-102
+100
 00:08:13,570 --> 00:08:16,629
 haven't forgotten him and
 that I'm waiting for him.
 
-103
+101
 00:08:19,000 --> 00:08:21,600
 Look for him for me! Fly!
 
-104
+102
 00:08:23,000 --> 00:08:25,400
 Please ask everywhere!
 
-105
+103
 00:08:27,860 --> 00:08:30,402
 Heidi firmly believed that
 one day she'd see the
 
-106
+104
 00:08:30,402 --> 00:08:34,755
 little bird she had
 raised last summer again.
 
-107
+105
 00:08:38,100 --> 00:08:44,400
 I know it for sure. You'll find him.
 You have to find him.
 
-108
+106
 00:08:58,550 --> 00:09:00,349
 They'll find him,
 and they'll tell him about me,
 
-109
+107
 00:09:00,349 --> 00:09:02,879
 too, and then he'll come back.
 
-110
+108
 00:09:04,560 --> 00:09:07,240
 Just like I said, he's come back.
 
-111
+109
 00:09:07,280 --> 00:09:10,200
 If he's come back,
 he ought to be here somewhere.
 
-112
+110
 00:09:10,240 --> 00:09:11,420
 I don't see him.
 
-113
+111
 00:09:11,500 --> 00:09:14,580
 The others have to send
 him word first, of course.
 
-114
+112
 00:09:14,620 --> 00:09:15,620
 Send him word?
 
-115
+113
 00:09:15,700 --> 00:09:18,220
 Of course.
 How else is he supposed to know?
 
-116
+114
 00:09:18,260 --> 00:09:20,495
 Of course, how is he supposed to know?
 
-117
+115
 00:09:22,480 --> 00:09:24,774
 You know what? You're absolutely right.
 
-118
+116
 00:09:30,000 --> 00:09:31,000
 Yippee!
 
-119
+117
 00:09:58,900 --> 00:10:03,700
 I won!
 
-120
+118
 00:10:16,310 --> 00:10:19,710
 Even the little flag is
 still where it always was.
 
-121
+119
 00:10:19,750 --> 00:10:21,870
 Are you sick?
 Why are you lying on the ground?
 
-122
+120
 00:10:21,910 --> 00:10:24,910
 I haven't felt this
 healthy in a long time.
 
-123
+121
 00:10:27,300 --> 00:10:34,700
 Hello! Hello! Hello!
 
-124
+122
 00:10:53,300 --> 00:10:57,800
 Peter, wake up!
 There's an eagle flying up there!
 
-125
+123
 00:11:00,500 --> 00:11:01,520
 He's big!
 
-126
+124
 00:11:04,400 --> 00:11:07,694
 Wake up, will you!
 How often do you get to see an eagle?
 
-127
+125
 00:11:15,800 --> 00:11:20,100
 Fly around here until Peter wakes up.
 
-128
+126
 00:11:22,320 --> 00:11:24,085
 Oh, there's still snow here.
 
-129
+127
 00:11:31,380 --> 00:11:32,780
 That's really cold!
 
-130
+128
 00:11:33,420 --> 00:11:34,420
 Ice-cold!
 
-131
+129
 00:11:37,000 --> 00:11:41,000
 There are two of them
 standing guard back there.
 
-132
+130
 00:11:44,920 --> 00:11:46,744
 There aren't just two of them.
 
-133
+131
 00:11:50,710 --> 00:11:52,050
 Oh, I see, they're marmots.
 
-134
+132
 00:11:52,090 --> 00:11:54,530
 And there I was,
 wondering what that could be.
 
-135
+133
 00:11:54,570 --> 00:11:57,230
 They were just as afraid
 of me as I was of them.
 
-136
+134
 00:11:57,270 --> 00:11:59,130
 There's still a lot of snow here, though.
 
-137
+135
 00:11:59,130 --> 00:12:01,248
 I guess spring forgot about it.
 
-138
+136
 00:12:04,020 --> 00:12:05,608
 What's going on down there?
 
-139
+137
 00:12:11,910 --> 00:12:13,750
 That's steep!
 What if I'd fallen down there!
 
-140
+138
 00:12:13,790 --> 00:12:14,790
 An ibex!
 
-141
+139
 00:12:30,740 --> 00:12:31,580
 That was wonderful!
 
-142
+140
 00:12:31,620 --> 00:12:33,060
 You sure can climb!
 
-143
+141
 00:12:36,760 --> 00:12:38,584
 What a beautiful animal.
 
-144
+142
 00:13:15,400 --> 00:13:17,200
 Heidi?
 
-145
+143
 00:13:19,530 --> 00:13:21,430
 She was here just a moment ago.
 
-146
+144
 00:13:25,900 --> 00:13:32,800
 Heidi! Heidi, where are you?
 
-147
+145
 00:13:34,000 --> 00:13:36,800
 Where were you?
 
-148
+146
 00:13:38,810 --> 00:13:39,860
 Just running off like that!
 
-149
+147
 00:13:39,900 --> 00:13:41,470
 Hurry up!
 
-150
+148
 00:13:41,510 --> 00:13:43,030
 You're not supposed to keep running off.
 
-151
+149
 00:13:43,070 --> 00:13:44,310
 What if you fall?
 
-152
+150
 00:13:44,350 --> 00:13:45,585
 Guess what I've got.
 
-153
+151
 00:13:45,950 --> 00:13:46,390
 Flower wreaths.
 
-154
+152
 00:13:46,410 --> 00:13:48,230
 I made one for you, too.
 
-155
+153
 00:13:48,270 --> 00:13:49,270
 For me?
 
-156
+154
 00:13:49,870 --> 00:13:51,710
 Hm, nice.
 
-157
+155
 00:13:51,930 --> 00:13:54,210
 Here, you can hang it around your neck.
 
-158
+156
 00:13:54,250 --> 00:13:55,470
 No, no, thanks.
 
-159
+157
 00:13:56,150 --> 00:13:57,150
 Why not?
 
-160
+158
 00:13:57,190 --> 00:13:58,390
 But they turned out so pretty.
 
-161
+159
 00:13:58,430 --> 00:14:00,290
 I braided them all nice and even.
 
-162
+160
 00:14:00,330 --> 00:14:01,750
 No, it's not that.
 
-163
+161
 00:14:02,490 --> 00:14:03,470
 Oh, well.
 
-164
+162
 00:14:03,510 --> 00:14:04,510
 There!
 
-165
+163
 00:14:04,630 --> 00:14:06,170
 That wreath suits you.
 
-166
+164
 00:14:06,210 --> 00:14:07,550
 Really, it looks good on you.
 
-167
+165
 00:14:07,590 --> 00:14:09,590
 Now I look like an ox
 decked out for a parade.
 
-168
+166
 00:14:09,630 --> 00:14:10,590
 Oh, come on!
 
-169
+167
 00:14:10,630 --> 00:14:13,090
 No, it looks really good on you.
 
-170
+168
 00:14:13,130 --> 00:14:14,350
 Much better than before.
 
-171
+169
 00:14:14,390 --> 00:14:15,390
 Maybe.
 
-172
+170
 00:14:15,610 --> 00:14:17,290
 I do quite like it.
 
-173
+171
 00:14:18,170 --> 00:14:21,052
 I still hope nobody sees me in it.
 
-174
+172
 00:14:23,030 --> 00:14:24,148
 What's she doing?
 
-175
+173
 00:14:25,480 --> 00:14:26,480
 Here, Schnucki!
 
-176
+174
 00:14:29,110 --> 00:14:31,070
 There, Bärli, here's something for you.
 
-177
+175
 00:14:31,110 --> 00:14:33,286
 Say, what are you doing there?
 
-178
+176
 00:14:33,370 --> 00:14:34,723
 What does it look like?
 
-179
+177
 00:14:35,090 --> 00:14:36,678
 I hope you like it.
 
-180
+178
 00:14:39,650 --> 00:14:40,830
 Look at that one.
 
-181
+179
 00:14:48,880 --> 00:14:50,540
 You have to keep it on!
 
-182
+180
 00:14:50,580 --> 00:14:52,580
 But please don't you dare eat it!
 
-183
+181
 00:14:54,200 --> 00:14:59,400
 This is the most beautiful herd
 of goats in the whole world.
 
-184
+182
 00:15:02,450 --> 00:15:04,250
 Heidi was in higher
 spirits than ever before.
 
-185
+183
 00:15:04,290 --> 00:15:06,350
 She'd have liked to hug the whole world.
 
-186
+184
 00:15:06,350 --> 00:15:09,690
 She jumped and sang and danced and
 wanted to hop higher than the goats.
 
-187
+185
 00:15:09,730 --> 00:15:12,039
 The snow hadn't melted everywhere yet,
 
-188
+186
 00:15:12,039 --> 00:15:14,290
 but for her, summer had begun.
 
-189
+187
 00:15:14,330 --> 00:15:16,570
 You sure look silly.
 
-190
+188
 00:15:24,600 --> 00:15:27,100
 The weather's changing.
 
-191
+189
 00:15:28,000 --> 00:15:30,060
 Why is it so dark all of a sudden?
 
-192
+190
 00:15:30,100 --> 00:15:31,100
 A thunderstorm!
 
-193
+191
 00:17:00,700 --> 00:17:03,800
 It's stopped again already.
 
-194
+192
 00:17:03,880 --> 00:17:05,220
 Yes, I saw.
 
-195
+193
 00:17:12,470 --> 00:17:14,882
 Peter, suddenly we've got a little sheep!
 
-196
+194
 00:17:17,040 --> 00:17:18,840
 That's very nice,
 but it isn't one of ours.
 
-197
+195
 00:17:18,880 --> 00:17:22,233
 It must have gotten lost in
 the thunderstorm, that's all.
 
-198
+196
 00:17:22,320 --> 00:17:23,940
 Who do you belong to, little sheep?
 
-199
+197
 00:17:23,980 --> 00:17:24,960
 Tell me!
 
-200
+198
 00:17:25,000 --> 00:17:31,600
 Alma! Alma! Alma!
 
-201
+199
 00:17:32,020 --> 00:17:33,760
 It must belong to another flock.
 
-202
+200
 00:17:33,780 --> 00:17:36,240
 And if there's a flock here,
 there's a shepherd here, too.
 
-203
+201
 00:17:36,280 --> 00:17:37,927
 And he'll be looking for it.
 
-204
+202
 00:17:38,820 --> 00:17:41,385
 He'll come here, find the sheep with us,
 
-205
+203
 00:17:41,385 --> 00:17:43,960
 and think that we stole
 it from him, of course.
 
-206
+204
 00:17:44,000 --> 00:17:46,000
 But we didn't steal it.
 
-207
+205
 00:17:46,400 --> 00:17:47,600
 Alma!
 
-208
+206
 00:17:50,520 --> 00:17:51,720
 Give him the sheep back!
 
-209
+207
 00:17:51,760 --> 00:17:53,701
 It got lost in the rain.
 
-210
+208
 00:17:54,080 --> 00:17:55,080
 What is it?
 
-211
+209
 00:17:55,520 --> 00:17:58,420
 Come here, you!
 I'll teach you to run off like that!
 
-212
+210
 00:17:58,460 --> 00:18:00,166
 It didn't do anything!
 
-213
+211
 00:18:00,600 --> 00:18:02,800
 Stop it!
 
-214
+212
 00:18:03,000 --> 00:18:05,300
 Keep out of this.
 It's none of your business.
 
-215
+213
 00:18:05,340 --> 00:18:06,440
 It is my business.
 
-216
+214
 00:18:06,480 --> 00:18:08,566
 You want to stick your
 nose into something?
 
-217
+215
 00:18:08,566 --> 00:18:11,380
 I'll show you what,
 you brazen cattle thief.
 
-218
+216
 00:18:11,420 --> 00:18:14,240
 Or are you trying to tell me
 that you didn't steal it?
 
-219
+217
 00:18:14,280 --> 00:18:15,640
 Of course I didn't steal it.
 
-220
+218
 00:18:15,640 --> 00:18:18,079
 It's not our fault. It got lost in the
 
-221
+219
 00:18:18,079 --> 00:18:20,040
 thunderstorm. It came all by itself.
 
-222
+220
 00:18:20,080 --> 00:18:22,380
 I know what I see,
 and that's enough for me.
 
-223
+221
 00:18:22,420 --> 00:18:25,538
 It's not enough at all,
 because it simply isn't true.
 
-224
+222
 00:18:26,350 --> 00:18:27,890
 Would you believe it?
 
-225
+223
 00:18:27,890 --> 00:18:29,990
 That little girl's actually
 picking a fight with me!
 
-226
+224
 00:18:30,030 --> 00:18:33,750
 Tell me, are you quite sure that
 you're not sick in the head?
 
-227
+225
 00:18:33,790 --> 00:18:35,555
 Are you sure about yourself?
 
-228
+226
 00:18:37,030 --> 00:18:39,220
 Stealing other people's livestock and
 
-229
+227
 00:18:39,220 --> 00:18:41,690
 being rude on top of it. That figures.
 
-230
+228
 00:18:41,730 --> 00:18:44,050
 We didn't steal anything at all!
 
-231
+229
 00:18:44,090 --> 00:18:46,972
 I guess you're just as
 crazy as your grandfather.
 
-232
+230
 00:18:48,050 --> 00:18:49,930
 If anyone's crazy here, it's you!
 
-233
+231
 00:18:49,970 --> 00:18:50,970
 What?
 
-234
+232
 00:18:51,430 --> 00:18:53,258
 Someone who hits a helpless animal
 
-235
+233
 00:18:53,258 --> 00:18:55,730
 with such a big stick must be crazy!
 
-236
+234
 00:18:55,770 --> 00:18:57,299
 That's not normal!
 
-237
+235
 00:18:57,730 --> 00:18:59,290
 Say that again!
 
-238
+236
 00:18:59,830 --> 00:19:04,610
 What do you know about goats and herds?
 
-239
+237
 00:19:04,610 --> 00:19:06,810
 One look and you can tell that
 you belong in the circus!
 
-240
+238
 00:19:06,850 --> 00:19:08,230
 Get your hands off!
 
-241
+239
 00:19:08,270 --> 00:19:10,682
 Let go of that, it's Peter's!
 
-242
+240
 00:19:11,090 --> 00:19:12,325
 We'll see about that!
 
-243
+241
 00:19:14,040 --> 00:19:16,393
 You mean, nasty old man!
 
-244
+242
 00:19:17,040 --> 00:19:20,393
 Don't get fresh with me,
 too, or I'll lose my temper!
 
-245
+243
 00:19:22,130 --> 00:19:23,330
 Come here, you little rascal!
 
-246
+244
 00:19:23,370 --> 00:19:24,370
 Watch out!
 
-247
+245
 00:19:26,500 --> 00:19:28,300
 I'll pay you back for that!
 
-248
+246
 00:19:28,400 --> 00:19:30,000
 Just wait till I catch you!
 
-249
+247
 00:19:30,000 --> 00:19:32,960
 Now let's see you get out of here,
 you ugly little squirt!
 
-250
+248
 00:19:33,000 --> 00:19:34,160
 Go on!
 
-251
+249
 00:19:34,200 --> 00:19:35,400
 Get lost!
 
-252
+250
 00:19:37,000 --> 00:19:38,160
 No!
 
-253
+251
 00:19:38,200 --> 00:19:42,435
 I'm going to give you such a thrashing
 that you'll never play again!
 
-254
+252
 00:19:42,600 --> 00:19:43,560
 Ow!
 
-255
+253
 00:19:43,600 --> 00:19:44,960
 Are you crazy?
 
-256
+254
 00:19:45,000 --> 00:19:48,800
 Will you let go of my arm,
 you little toad? Let go!
 
-257
+255
 00:19:49,900 --> 00:19:51,080
 Stop it!
 
-258
+256
 00:19:51,120 --> 00:19:53,040
 I'll show you, sonny!
 
-259
+257
 00:19:53,080 --> 00:19:55,340
 Make him let go!
 
-260
+258
 00:19:55,380 --> 00:19:56,860
 I'm calling Josef now!
 
-261
+259
 00:19:57,020 --> 00:19:58,880
 He'll bite you good and hard!
 
-262
+260
 00:19:58,940 --> 00:19:59,520
 What? Huh?
 
-263
+261
 00:19:59,560 --> 00:20:01,207
 And who's this Josef?
 
-264
+262
 00:20:01,600 --> 00:20:03,944
 He's a giant dog!
 He's at least three times
 
-265
+263
 00:20:03,944 --> 00:20:06,560
 as big as you, with a mouth like this!
 
-266
+264
 00:20:06,600 --> 00:20:08,020
 There he is, back there!
 
-267
+265
 00:20:08,060 --> 00:20:10,440
 Where? Where's your dog?
 
-268
+266
 00:20:10,480 --> 00:20:11,715
 I don't see a dog.
 
-269
+267
 00:20:12,160 --> 00:20:14,160
 There's no dog anywhere near here.
 
-270
+268
 00:20:15,320 --> 00:20:17,240
 You lied!
 
-271
+269
 00:20:24,880 --> 00:20:26,560
 Josef, you heard me scream! You came!
 
-272
+270
 00:20:26,600 --> 00:20:28,660
 I've never been so happy to see you.
 
-273
+271
 00:20:28,700 --> 00:20:29,700
 Help!
 
-274
+272
 00:20:35,120 --> 00:20:36,826
 Won't somebody help me! Help!
 
-275
+273
 00:20:40,760 --> 00:20:43,720
 Josef, my dear, good Josef.
 
-276
+274
 00:20:44,000 --> 00:20:46,800
 Alma!
 
-277
+275
 00:20:47,480 --> 00:20:49,774
 Get moving and come here, will you!
 
-278
+276
 00:20:50,000 --> 00:20:52,400
 Alma! Come on!
 
-279
+277
 00:20:53,680 --> 00:20:56,780
 Go! Go on over to him.
 I'm sure he won't dare hit you anymore.
 
-280
+278
 00:20:56,820 --> 00:20:59,349
 But that dog there has
 to stay where he is.
 
-281
+279
 00:21:03,830 --> 00:21:06,090
 And yet Josef wouldn't hurt a fly.
 
-282
+280
 00:21:06,130 --> 00:21:07,483
 It only looks that way.
 
-283
+281
 00:21:26,550 --> 00:21:30,079
 But everything's quiet today.
 Why are you so excited?
 
-284
+282
 00:21:30,150 --> 00:21:33,679
 Grandfather, I'm so glad to be home again.
 
-285
+283
 00:21:34,670 --> 00:21:36,050
 You're back already?
 
-286
+284
 00:21:36,090 --> 00:21:37,830
 But didn't you go to the village at all?
 
-287
+285
 00:21:37,870 --> 00:21:40,670
 You won't believe how Josef helped me.
 
-288
+286
 00:21:40,710 --> 00:21:41,990
 Was it dangerous?
 
-289
+287
 00:21:42,030 --> 00:21:42,610
 Yes.
 
-290
+288
 00:21:42,650 --> 00:21:44,490
 Then tell me about it. I'm curious.
 
-291
+289
 00:21:44,530 --> 00:21:48,090
 Peter was in a huge fight earlier.
 
-292
+290
 00:21:49,330 --> 00:21:51,930
 Yes, but what are you hiding there?
 
-293
+291
 00:21:52,770 --> 00:21:53,770
 Guess.
 
-294
+292
 00:21:54,480 --> 00:21:56,440
 It could be a hat.
 
-295
+293
 00:21:57,200 --> 00:21:59,100
 I brought it for you.
 
-296
+294
 00:21:59,140 --> 00:22:01,160
 My own hat!
 
-297
+295
 00:22:01,320 --> 00:22:02,940
 I have a hat all to myself!
 
-298
+296
 00:22:02,980 --> 00:22:04,680
 I have to show it to Peter right away.
 
-299
+297
 00:22:04,720 --> 00:22:05,720
 Where is he?
 
-300
+298
 00:22:05,820 --> 00:22:08,996
 You haven't finished
 telling me the story yet.
 
-301
+299
 00:22:10,380 --> 00:22:12,160
 How do you like my new hat?
 
-302
+300
 00:22:12,200 --> 00:22:14,141
 Don't I look like a lady?
 
-303
+301
 00:22:14,400 --> 00:22:16,080
 No, still like Heidi.
 
-304
+302
 00:22:16,120 --> 00:22:18,080
 I don't care at all whether you like it.
 
-305
+303
 00:22:18,080 --> 00:22:20,520
 I like my hat, and that's the main thing.
 
-306
+304
 00:22:20,560 --> 00:22:23,440
 I like it, I like it, I like it!
 
-307
+305
 00:22:23,800 --> 00:22:25,630
 Once again, Heidi had found
 a reason to jump around
 
-308
+306
 00:22:25,630 --> 00:22:29,100
 and show everyone how
 extremely happy she was.
 
-309
+307
 00:22:29,140 --> 00:22:31,780
 Of course,
 she was incredibly proud of her hat.
 
-310
+308
 00:22:31,820 --> 00:22:36,920
 She walked around in it all evening and made
 up her mind never to take it off again.
 
-311
+309
 00:22:49,040 --> 00:22:52,069
 The very next morning,
 Heidi put her hat away carefully
 
-312
+310
 00:22:52,069 --> 00:22:54,780
 in the cupboard to save
 it for special occasions.
 
-313
+311
 00:22:54,820 --> 00:22:58,840
 She wanted to run across the
 meadow with her goats undisturbed,
 
-314
+312
 00:22:58,840 --> 00:23:03,428
 and not have a hat distract her from
 the many adventures she had with Peter.
 
-315
+313
 00:23:04,560 --> 00:23:07,089
 Heidi began to have long
 talks with her tree,
 
-316
+314
 00:23:07,089 --> 00:23:09,220
 and sometimes she had bad dreams at night.
 
-317
+315
 00:23:09,260 --> 00:23:11,958
 She often had the feeling
 that something was going to
 
-318
+316
 00:23:11,958 --> 00:23:15,060
 happen soon that she wouldn't
 be happy about at all.
 
-319
+317
 00:23:15,100 --> 00:23:16,700
 Everything was still
 the way it always was.
 
-320
+318
 00:23:16,740 --> 00:23:20,002
 She climbed around in the
 mountains with Peter,
 
-321
+319
 00:23:20,002 --> 00:23:23,720
 and was a bit reckless at times,
 but still, something was bothering her.
 
-322
+320
 00:23:23,760 --> 00:23:26,860
 But we'll tell you about
 that in the next story.
 
-323
+321
 00:23:26,900 --> 00:23:34,560
-<i>Heidi, Heidi,
-your world is the mountains</i>
+<i>♪ Heidi, Heidi,
+your world is the mountains ♪</i>
+
+322
+00:23:34,600 --> 00:23:42,500
+<i>♪ Heidi, Heidi,
+for up here you are at home ♪</i>
+
+323
+00:23:42,700 --> 00:23:49,260
+<i>♪ Heidi, Heidi, come back home ♪</i>
 
 324
-00:23:34,600 --> 00:23:42,500
-<i>Heidi, Heidi,
-for up here you are at home</i>
-
-325
-00:23:42,700 --> 00:23:49,260
-<i>Heidi, Heidi, come back home</i>
-
-326
 00:23:49,300 --> 00:23:53,700
-<i>find your happiness,
-come back again</i>
+<i>♪ find your happiness,
+come back again ♪</i>

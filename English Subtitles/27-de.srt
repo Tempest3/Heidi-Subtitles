@@ -1,1896 +1,1888 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Jodeln]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Jodeln]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>deine Welt sind die Berge</i>
+<i>♪ deine Welt sind die Berge ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>denn hier oben bist du zu Haus</i>
+<i>♪ denn hier oben bist du zu Haus ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dunkle Tannen</i>
+<i>♪ Dunkle Tannen ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>grüne Wiesen im Sonnenschein</i>
+<i>♪ grüne Wiesen im Sonnenschein ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>brauchst du zum Glücklichsein</i>
+<i>♪ brauchst du zum Glücklichsein ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Jodeln]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ komm doch heim ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find dein Glück ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>komm doch heim</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find dein Glück</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>komm doch wieder zurück</i>
-
-18
 00:01:22,400 --> 00:01:26,200
 Nun beeil dich, Tinette. Wo bleibst du?
 
-19
+17
 00:01:29,110 --> 00:01:31,690
 Dich kann ja wohl gar nichts
 aus der Ruhe bringen.
 
-20
+18
 00:01:31,730 --> 00:01:33,970
 Die alte Dame ist nicht mehr die Jüngste.
 
-21
+19
 00:01:34,010 --> 00:01:35,270
 Ja, ja, ich fahr langsam.
 
-22
+20
 00:01:35,310 --> 00:01:36,130
 Es ist fertig.
 
-23
+21
 00:01:36,170 --> 00:01:37,170
 Gut, gut.
 
-24
+22
 00:01:37,670 --> 00:01:39,010
 Dann werde ich mal fahren.
 
-25
+23
 00:01:39,050 --> 00:01:40,050
 Gut.
 
-26
+24
 00:01:42,100 --> 00:01:43,100
 Danke.
 
-27
+25
 00:01:49,910 --> 00:01:52,590
 Wenn du mit meinem Haar fertig bist,
 kämme ich dich.
 
-28
+26
 00:01:52,630 --> 00:01:54,430
 Ich mag mein Haar so, wie es ist.
 
-29
+27
 00:01:54,470 --> 00:01:56,350
 Trotzdem musst du mal gekämmt werden.
 
-30
+28
 00:01:56,390 --> 00:01:58,861
 Du weißt doch, heute kommt die Großmutter.
 
-31
+29
 00:01:59,090 --> 00:02:00,410
 Meinst du, sie schimpft?
 
-32
+30
 00:02:00,450 --> 00:02:01,670
 Großmutter schimpft nie.
 
-33
+31
 00:02:01,710 --> 00:02:03,810
 Aber du willst doch hübsch aussehen.
 
-34
+32
 00:02:03,850 --> 00:02:06,430
 Ist deine Großmutter denn
 sehr streng mit Kindern?
 
-35
+33
 00:02:06,470 --> 00:02:09,390
 Aber nein, sie ist lieb und
 freundlich und immer nett.
 
-36
+34
 00:02:09,430 --> 00:02:12,690
 Und warum lebt deine Großmutter dann
 nicht mit euch hier in dem Haus?
 
-37
+35
 00:02:12,730 --> 00:02:13,970
 Es ist doch groß genug.
 
-38
+36
 00:02:14,010 --> 00:02:15,770
 Frankfurt ist ihr zu groß und zu laut.
 
-39
+37
 00:02:15,810 --> 00:02:19,190
 Sie sagt, sie wäre alt und möchte in
 einer ruhigeren, kleineren Stadt leben.
 
-40
+38
 00:02:19,230 --> 00:02:22,930
 Und warum wohnst du denn hier und lebst
 nicht bei ihr in der kleineren Stadt?
 
-41
+39
 00:02:22,970 --> 00:02:24,790
 Weil es da keine Privatlehrer gibt.
 
-42
+40
 00:02:24,830 --> 00:02:28,170
 Die gibt es nur in der Stadt,
 und ich muss ja noch viel lernen, wie du weißt.
 
-43
+41
 00:02:28,210 --> 00:02:30,190
 Und nicht nur ich, du auch.
 
-44
+42
 00:02:30,530 --> 00:02:31,530
 Leider.
 
-45
+43
 00:02:32,910 --> 00:02:33,810
 Gib mir den Kamm.
 
-46
+44
 00:02:33,830 --> 00:02:36,930
 Du willst doch bestimmt auch hübsch
 sein und meiner Großmutter gefallen.
 
-47
+45
 00:02:36,970 --> 00:02:37,970
 Mhm.
 
-48
+46
 00:02:46,580 --> 00:02:48,680
 Ist deine Großmutter wie
 Fräulein Rottenmeier?
 
-49
+47
 00:02:48,720 --> 00:02:51,960
 Ach was, hab keine Angst,
 sie ist wirklich ganz anders.
 
-50
+48
 00:02:52,320 --> 00:02:54,900
 Du magst sie bestimmt,
 alle Kinder mögen sie.
 
-51
+49
 00:02:54,940 --> 00:02:57,640
 Ich glaub erst, dass sie nett ist,
 wenn ich auch Großmutter sagen darf.
 
-52
+50
 00:02:57,680 --> 00:03:00,740
 Ich glaub schon, dass du das darfst,
 aber du musst sie erst fragen.
 
-53
+51
 00:03:00,780 --> 00:03:03,960
 Wenn wir wollen, dann erzählt
 sie uns den ganzen Tag Märchen.
 
-54
+52
 00:03:03,980 --> 00:03:05,180
 Sie kennt alle, die es gibt.
 
-55
+53
 00:03:05,220 --> 00:03:08,600
 Weißt du was, Klara,
 ich hab deine Großmutter jetzt schon gern.
 
-56
+54
 00:03:08,640 --> 00:03:11,280
 Adelheid, bitte komm zu mir, mein Kind.
 
-57
+55
 00:03:14,870 --> 00:03:18,164
 Ist die Großmutter schon gekommen,
 Fräulein Rottenmeier?
 
-58
+56
 00:03:19,520 --> 00:03:22,180
 Adelheid, wie oft soll ich dir noch sagen,
 dass man anklopft?
 
-59
+57
 00:03:22,220 --> 00:03:23,300
 Das war nur aus Versehen.
 
-60
+58
 00:03:23,340 --> 00:03:24,820
 Ich dulde aber keine Versehen.
 
-61
+59
 00:03:24,860 --> 00:03:26,320
 Geh sofort wieder hinaus.
 
-62
+60
 00:03:26,360 --> 00:03:26,780
 Ja.
 
-63
+61
 00:03:26,820 --> 00:03:28,340
 Wir üben das, bis du es kannst.
 
-64
+62
 00:03:28,380 --> 00:03:33,086
 Stell dir vor, ich wäre Frau Sesemann und
 du kommst herein, um mich zu begrüßen.
 
-65
+63
 00:03:40,050 --> 00:03:41,070
 Hallo, Fräulein Rottenmeier.
 
-66
+64
 00:03:41,110 --> 00:03:42,110
 Natürlich.
 
-67
+65
 00:03:42,830 --> 00:03:45,830
 Es heißt nicht Fräulein Rottenmeier
 und schon gar nicht Hallo.
 
-68
+66
 00:03:45,870 --> 00:03:47,990
 Ich bin Frau Sesemann, verstanden?
 
-69
+67
 00:03:48,230 --> 00:03:49,230
 Ach so.
 
-70
+68
 00:03:49,550 --> 00:03:52,730
 Man kommt herein und fragt,
 wie geht es Ihnen, Frau Sesemann?
 
-71
+69
 00:03:52,770 --> 00:03:54,150
 Wo ist denn die Frau Sesemann?
 
-72
+70
 00:03:54,150 --> 00:03:56,550
 Es hat keinen Zweck, es hat keinen Zweck.
 
-73
+71
 00:03:56,570 --> 00:03:57,810
 Du sollst laut sprechen.
 
-74
+72
 00:03:57,850 --> 00:03:58,850
 Wo ist sie denn?
 
-75
+73
 00:03:59,170 --> 00:03:59,650
 Erbarmung!
 
-76
+74
 00:03:59,650 --> 00:04:01,470
 So dumm kann kein Mensch sein.
 
-77
+75
 00:04:01,510 --> 00:04:03,334
 Wir fangen von vorn an.
 
-78
+76
 00:04:05,430 --> 00:04:07,070
 Guten Tag, Großmutter. Wie geht es dir?
 
-79
+77
 00:04:07,110 --> 00:04:09,950
 Wer hat dir wohl erlaubt,
 sie Großmutter zu nennen?
 
-80
+78
 00:04:09,990 --> 00:04:12,490
 Noch niemand,
 aber sie erlaubt es mir ganz bestimmt.
 
-81
+79
 00:04:12,530 --> 00:04:14,385
 Sie ist die Großmutter von Fräulein Klara,
 
-82
+80
 00:04:14,385 --> 00:04:16,550
 und nur sie hat die Erlaubnis,
 sie so zu nennen.
 
-83
+81
 00:04:16,570 --> 00:04:18,370
 Alle anderen nennen sie gnädige Frau.
 
-84
+82
 00:04:18,410 --> 00:04:19,410
 Warum?
 
-85
+83
 00:04:19,670 --> 00:04:22,810
 Merke dir gut, Frau Sesemann
 ist die Dame dieses Hauses.
 
-86
+84
 00:04:22,850 --> 00:04:25,350
 Wir haben ihr mit großer
 Ehrfurcht zu begegnen.
 
-87
+85
 00:04:25,390 --> 00:04:27,785
 Sie ist eine feine alte Dame,
 und sie weiß genau
 
-88
+86
 00:04:27,785 --> 00:04:30,370
 wie ich gutes Benehmen zu schätzen,
 mein Kind.
 
-89
+87
 00:04:30,410 --> 00:04:33,970
 Sie duldet keinen Lärm und keine
 Ungezogenheiten in ihrer Nähe.
 
-90
+88
 00:04:34,010 --> 00:04:37,550
 Und wenn du dich danebenbenimmst,
 wird es auf mich zurückfallen.
 
-91
+89
 00:04:37,590 --> 00:04:40,030
 Aber Klara hat gesagt, sie ist sehr nett.
 
-92
+90
 00:04:40,170 --> 00:04:41,470
 Natürlich ist sie das.
 
-93
+91
 00:04:41,510 --> 00:04:43,990
 Außerdem verlangt sie absoluten Gehorsam.
 
-94
+92
 00:04:44,310 --> 00:04:47,369
 Dann ist sie keine Großmutter,
 dann ist sie wie Sie.
 
-95
+93
 00:04:47,430 --> 00:04:48,970
 Adelheid, du redest Unsinn.
 
-96
+94
 00:04:49,010 --> 00:04:50,770
 Ich rede keinen Unsinn.
 
-97
+95
 00:04:51,160 --> 00:04:52,500
 Das gehört auch dazu.
 
-98
+96
 00:04:52,540 --> 00:04:54,680
 Die gnädige Frau wünscht
 keinen Widerspruch.
 
-99
+97
 00:04:54,720 --> 00:04:55,720
 Gut.
 
-100
+98
 00:04:56,480 --> 00:04:58,820
 Was ist denn nun schon wieder los?
 
-101
+99
 00:04:59,160 --> 00:05:01,340
 Was haben Sie mit dem Bild vor, Sebastian?
 
-102
+100
 00:05:01,380 --> 00:05:03,200
 Ich wollte es an die Wand hängen.
 
-103
+101
 00:05:03,240 --> 00:05:03,860
 Das ist alles.
 
-104
+102
 00:05:03,900 --> 00:05:05,620
 Wozu? Es hängt bereits
 ein Bild an der Wand.
 
-105
+103
 00:05:05,660 --> 00:05:06,960
 Ich wollte es austauschen.
 
-106
+104
 00:05:06,960 --> 00:05:09,100
 Dieses ist das Lieblingsbild
 der gnädigen Frau.
 
-107
+105
 00:05:09,140 --> 00:05:10,720
 Das ist reine Zeitverschwendung.
 
-108
+106
 00:05:10,760 --> 00:05:12,280
 Aber ich dachte...
 
-109
+107
 00:05:12,280 --> 00:05:14,620
 Sie sollen nicht denken,
 Sie sollen Ihre Arbeit tun.
 
-110
+108
 00:05:14,660 --> 00:05:16,660
 Und was Sie tun, das bestimme ich.
 
-111
+109
 00:05:16,860 --> 00:05:17,860
 Jawohl.
 
-112
+110
 00:05:19,680 --> 00:05:21,080
 Halt, einen Moment noch!
 
-113
+111
 00:05:21,120 --> 00:05:23,860
 Was trägst du da über dem Arm, Tinette?
 
-114
+112
 00:05:23,900 --> 00:05:24,480
 Vorhänge!
 
-115
+113
 00:05:24,520 --> 00:05:27,500
 Macht ihr beiden euch über mich lustig,
 oder was ist hier los?
 
-116
+114
 00:05:27,540 --> 00:05:30,200
 Was wollt ihr denn mit
 diesen Vorhängen anfangen?
 
-117
+115
 00:05:30,240 --> 00:05:30,680
 Aufhängen.
 
-118
+116
 00:05:30,700 --> 00:05:33,700
 Die gnädige Frau bevorzugt
 helle Farben im Haus.
 
-119
+117
 00:05:33,740 --> 00:05:37,080
 Herr Sesemann hat mir die Leitung
 seines Haushaltes übertragen.
 
-120
+118
 00:05:37,120 --> 00:05:38,970
 Und ich kann mich nicht erinnern,
 dass ich den
 
-121
+119
 00:05:38,970 --> 00:05:41,852
 Auftrag gegeben habe,
 die Vorhänge auszutauschen.
 
-122
+120
 00:05:43,920 --> 00:05:44,500
 Ach, das ist sie!
 
-123
+121
 00:05:44,540 --> 00:05:46,120
 Was steht ihr denn noch rum?
 
-124
+122
 00:05:46,160 --> 00:05:47,160
 Beeilt euch!
 
-125
+123
 00:05:49,080 --> 00:05:52,220
 Und du, Adelheid, vergiss bitte nicht,
 was wir vorhin miteinander geübt haben.
 
-126
+124
 00:05:52,260 --> 00:05:55,440
 Man macht einen Knicks und fragt,
 wie geht es Ihnen, gnädige Frau?
 
-127
+125
 00:05:55,480 --> 00:05:57,080
 Sag ja nicht Großmutter zu ihr.
 
-128
+126
 00:05:57,120 --> 00:05:58,520
 Oje, sie kommt.
 
-129
+127
 00:06:06,390 --> 00:06:09,130
 Hallo, gnädige Großmutter,
 wie geht es Fräulein Rottenmeier?
 
-130
+128
 00:06:09,170 --> 00:06:11,456
 Bei Peters Großmutter war das ganz leicht,
 
-131
+129
 00:06:11,456 --> 00:06:14,338
 da hieß es einfach
 Großmutter ohne Gnädige.
 
-132
+130
 00:06:16,940 --> 00:06:20,900
 Gnädige Frau, gnädige Frau, gnädige Frau,
 gnädige Frau, gnädige Frau Dingsda.
 
-133
+131
 00:06:20,940 --> 00:06:22,340
 Wie geht es Ihnen denn, Großmutter?
 
-134
+132
 00:06:22,380 --> 00:06:23,360
 Geht es gut?
 
-135
+133
 00:06:23,400 --> 00:06:24,920
 Dankeschön, mein Kind, mir geht es gut.
 
-136
+134
 00:06:24,960 --> 00:06:26,560
 Ich bin Klaras Großmutter.
 
-137
+135
 00:06:29,460 --> 00:06:31,754
 Und wenn sie gleich schimpft?
 
-138
+136
 00:06:34,720 --> 00:06:36,540
 Herzlich willkommen, gnädige Frau.
 
-139
+137
 00:06:36,580 --> 00:06:37,992
 Ja, herzlich willkommen.
 
-140
+138
 00:06:42,900 --> 00:06:43,900
 Äh?
 
-141
+139
 00:06:47,380 --> 00:06:49,660
 Fräulein Rottenmeier, kommen Sie zu sich.
 
-142
+140
 00:06:49,700 --> 00:06:50,920
 Was ist denn mit Ihnen?
 
-143
+141
 00:06:50,960 --> 00:06:53,960
 Ihre Nerven scheinen nicht
 ganz in Ordnung zu sein.
 
-144
+142
 00:06:54,520 --> 00:06:55,820
 Ach, Frau Sesemann.
 
-145
+143
 00:06:55,860 --> 00:06:57,535
 Es tut mir leid, Fräulein Rottenmeier,
 
-146
+144
 00:06:57,535 --> 00:07:00,400
 aber woher sollte ich wissen,
 dass Sie so schreckhaft sind?
 
-147
+145
 00:07:00,440 --> 00:07:03,240
 Ich wollte Klara und das
 Schweizer Mädchen überraschen.
 
-148
+146
 00:07:03,280 --> 00:07:05,868
 Ich befürchte, ich wurde überrascht.
 
-149
+147
 00:07:07,000 --> 00:07:08,800
 Na, was sagen Sie zu meinem Bären?
 
-150
+148
 00:07:08,840 --> 00:07:10,840
 Sieht er nicht ganz natürlich aus?
 
-151
+149
 00:07:11,480 --> 00:07:13,940
 Oh, schrecklich natürlich sieht er aus.
 
-152
+150
 00:07:13,980 --> 00:07:15,080
 Ich bin ganz glücklich.
 
-153
+151
 00:07:15,120 --> 00:07:17,780
 Dabei war es ein reiner Zufall,
 dass ich ihn entdeckt habe.
 
-154
+152
 00:07:17,820 --> 00:07:19,380
 Mal sehen, was die Kinder sagen.
 
-155
+153
 00:07:19,420 --> 00:07:20,560
 Oh, gnädige Frau!
 
-156
+154
 00:07:20,660 --> 00:07:21,880
 Das können Sie doch nicht tun.
 
-157
+155
 00:07:21,920 --> 00:07:23,080
 Klara ist doch so empfindlich.
 
-158
+156
 00:07:23,120 --> 00:07:24,820
 Wo hat sie den denn aufgetrieben?
 
-159
+157
 00:07:24,860 --> 00:07:27,228
 Wir sind unterwegs an einem
 Zirkus vorbeigekommen,
 
-160
+158
 00:07:27,228 --> 00:07:29,060
 und da hat sie ihn sich ausgeliehen.
 
-161
+159
 00:07:29,100 --> 00:07:30,350
 Das sieht ihr ähnlich.
 
-162
+160
 00:07:30,390 --> 00:07:34,743
 Das Gesicht von Fräulein Rottenmeier
 werde ich nicht so schnell vergessen.
 
-163
+161
 00:07:39,070 --> 00:07:42,550
 Frau Sesemann, gnädige Frau,
 denken Sie an Ihre Gesundheit.
 
-164
+162
 00:07:43,250 --> 00:07:45,050
 Ich flehe Sie an.
 
-165
+163
 00:07:49,090 --> 00:07:50,090
 Herein.
 
-166
+164
 00:07:54,000 --> 00:07:55,260
 Ach, Großmutter.
 
-167
+165
 00:07:55,300 --> 00:07:56,660
 Ich fresse dich.
 
-168
+166
 00:07:56,700 --> 00:07:59,200
 Ich bin ein großer, böser Bär.
 
-169
+167
 00:07:59,440 --> 00:08:01,920
 Du wirst gut schmecken.
 
-170
+168
 00:08:01,960 --> 00:08:04,100
 Honig würde dir sehr
 viel besser schmecken.
 
-171
+169
 00:08:04,140 --> 00:08:08,199
 Aber du hast doch heute Morgen
 bestimmt Honig zum Frühstück gegessen.
 
-172
+170
 00:08:09,440 --> 00:08:10,680
 Liebe Großmutter.
 
-173
+171
 00:08:10,860 --> 00:08:13,000
 Hast du wenigstens Angst gehabt?
 
-174
+172
 00:08:13,040 --> 00:08:14,040
 Nein, kein bisschen.
 
-175
+173
 00:08:14,080 --> 00:08:15,900
 Ich habe gleich gewusst, dass du es bist.
 
-176
+174
 00:08:15,940 --> 00:08:18,000
 Du siehst ja lustig aus.
 
-177
+175
 00:08:18,100 --> 00:08:19,100
 Lustig?
 
-178
+176
 00:08:19,220 --> 00:08:21,340
 Ich sehe großartig aus.
 
-179
+177
 00:08:21,420 --> 00:08:22,200
 Ja?
 
-180
+178
 00:08:22,240 --> 00:08:23,240
 Ja.
 
-181
+179
 00:08:25,780 --> 00:08:27,620
 Du siehst gut aus, Klara.
 
-182
+180
 00:08:27,660 --> 00:08:29,420
 Viel besser, als ich befürchtet habe.
 
-183
+181
 00:08:29,460 --> 00:08:30,813
 Ich freue mich darüber.
 
-184
+182
 00:08:31,300 --> 00:08:32,740
 Schön, dass du da bist.
 
-185
+183
 00:08:32,840 --> 00:08:34,722
 Lass dich umarmen, mein Kind.
 
-186
+184
 00:08:42,000 --> 00:08:46,200
 Wo ist denn das kleine
 Mädchen aus der Schweiz?
 
-187
+185
 00:08:46,440 --> 00:08:50,160
 Was hältst du davon, Klara,
 wenn wir beide sie mit dem Bärenkostüm überraschen?
 
-188
+186
 00:08:50,200 --> 00:08:52,200
 Oh ja!
 
-189
+187
 00:08:52,500 --> 00:08:55,780
 Ich bin doch bestimmt die erste Großmutter für sie,
 die wie ein Bär aussieht.
 
-190
+188
 00:08:55,800 --> 00:08:57,682
 Ich bin neugierig, was sie sagt.
 
-191
+189
 00:08:57,800 --> 00:08:59,480
 Du musst laut brummen.
 
-192
+190
 00:08:59,520 --> 00:09:02,108
 Du wirst dich wundern,
 wie schön ich brumme.
 
-193
+191
 00:09:04,600 --> 00:09:05,900
 Nein, nicht!
 
-194
+192
 00:09:05,940 --> 00:09:08,440
 Sie können den Wagen doch
 nicht selbst schieben!
 
-195
+193
 00:09:08,480 --> 00:09:10,245
 Sebastian, schnell, Sebastian!
 
-196
+194
 00:09:10,740 --> 00:09:14,180
 Warten Sie, ich nehme Ihnen den Wagen ab.
 - Aber das kann ich doch selbst.
 
-197
+195
 00:09:14,220 --> 00:09:15,985
 Er ist viel zu schwer für Sie.
 
-198
+196
 00:09:16,960 --> 00:09:19,195
 Gnädige Frau, gnädige Frau Großmutter.
 
-199
+197
 00:09:41,550 --> 00:09:44,315
 Oh, du hast dich vor mir versteckt,
 so ist das.
 
-200
+198
 00:09:44,870 --> 00:09:47,050
 Ich bin der große Bär.
 
-201
+199
 00:09:47,090 --> 00:09:48,230
 Lauf vor mir weg.
 
-202
+200
 00:09:53,370 --> 00:09:54,950
 Warte, ich fang dich.
 
-203
+201
 00:09:55,910 --> 00:09:57,930
 Ich bin schneller als du.
 
-204
+202
 00:09:57,970 --> 00:09:59,990
 Ich mag Schweizer Mädchen.
 
-205
+203
 00:10:12,420 --> 00:10:16,780
 Ich bin ein Bär,
 ich bin ein großer, böser Bär.
 
-206
+204
 00:10:16,820 --> 00:10:18,840
 Nicht mal Heidi hat Angst.
 
-207
+205
 00:10:19,380 --> 00:10:22,040
 Was, du hast keine Angst?
 
-208
+206
 00:10:22,080 --> 00:10:25,492
 Und ich habe mir solche Mühe gegeben,
 dich zu erschrecken.
 
-209
+207
 00:10:36,900 --> 00:10:39,400
 Hallo, liebe Großmutter.
 
-210
+208
 00:10:39,440 --> 00:10:40,900
 Hallo, kleine Heidi.
 
-211
+209
 00:10:40,940 --> 00:10:42,140
 Adelheid, was fällt dir ein?
 
-212
+210
 00:10:42,180 --> 00:10:45,340
 Wie oft soll ich dir noch sagen,
 wie du zu grüßen hast?
 
-213
+211
 00:10:45,380 --> 00:10:47,439
 Zeig, was ich dir beigebracht habe.
 
-214
+212
 00:10:48,080 --> 00:10:49,400
 Es ist nicht nötig.
 
-215
+213
 00:10:49,400 --> 00:10:51,220
 Wir beide haben uns bereits begrüßt.
 
-216
+214
 00:10:51,260 --> 00:10:55,080
 Ich habe mit Adelheid heute Morgen geübt,
 und ich möchte, dass sie sich daran hält.
 
-217
+215
 00:10:55,120 --> 00:10:57,121
 Es tut mir leid,
 dass ich Ihnen widersprechen muss,
 
-218
+216
 00:10:57,121 --> 00:10:59,400
 aber in diesem Punkt kann
 ich leider nicht nachgeben.
 
-219
+217
 00:10:59,440 --> 00:11:02,500
 Ich möchte mich selbstverständlich
 nicht in Ihre Erziehung einmischen.
 
-220
+218
 00:11:02,540 --> 00:11:03,920
 Das würde mich freuen.
 
-221
+219
 00:11:04,530 --> 00:11:06,910
 Also gut, Adelheid,
 alles noch mal von vorne.
 
-222
+220
 00:11:06,950 --> 00:11:07,950
 Ja, gut.
 
-223
+221
 00:11:10,900 --> 00:11:12,429
 Wie geht es, Frau Gnädige?
 
-224
+222
 00:11:12,820 --> 00:11:14,300
 Frau Gnädige?
 
-225
+223
 00:11:14,340 --> 00:11:15,987
 Alle Mühe umsonst.
 
-226
+224
 00:11:18,930 --> 00:11:21,990
 Sagt man zu Hause bei euch
 in den Bergen Frau Gnädige?
 
-227
+225
 00:11:22,030 --> 00:11:23,990
 Nein, natürlich nicht, das sagt niemand.
 
-228
+226
 00:11:24,030 --> 00:11:25,270
 Und bei uns auch nicht.
 
-229
+227
 00:11:25,310 --> 00:11:27,170
 Ich habe es jedenfalls noch nie gehört.
 
-230
+228
 00:11:27,210 --> 00:11:29,030
 Was ist, Adelheid, du weißt es doch.
 
-231
+229
 00:11:29,070 --> 00:11:30,070
 Es ist gut.
 
-232
+230
 00:11:30,290 --> 00:11:33,466
 Wenn du möchtest,
 bin ich für dich die Großmutter, ja?
 
-233
+231
 00:11:33,890 --> 00:11:36,243
 Aber natürlich möchte ich, und wie gern.
 
-234
+232
 00:11:36,570 --> 00:11:39,210
 Und jetzt bist du an der Reihe,
 dich vorzustellen.
 
-235
+233
 00:11:39,210 --> 00:11:40,790
 Ich muss doch wissen, wie du heißt.
 
-236
+234
 00:11:40,830 --> 00:11:42,006
 Mein Name ist Heidi.
 
-237
+235
 00:11:44,150 --> 00:11:45,650
 Vielleicht heiße ich auch Adelheid.
 
-238
+236
 00:11:45,690 --> 00:11:46,990
 Hast du zwei Namen?
 
-239
+237
 00:11:47,030 --> 00:11:49,170
 Oder darf ich mir den aussuchen,
 der mir gefällt?
 
-240
+238
 00:11:49,210 --> 00:11:51,410
 Das kann ich Ihnen erklären,
 wenn Sie erlauben.
 
-241
+239
 00:11:51,410 --> 00:11:52,850
 Sie selbst nennt sich nur Heidi.
 
-242
+240
 00:11:52,890 --> 00:11:54,870
 Ihr korrekter Taufname ist Adelheid.
 
-243
+241
 00:11:54,910 --> 00:11:56,170
 Ach, so ist das also.
 
-244
+242
 00:11:56,210 --> 00:11:57,550
 Sie nennt sich selbst Heidi.
 
-245
+243
 00:11:57,590 --> 00:12:00,830
 Na, dann scheint sie ja an
 diesen Namen gewöhnt zu sein.
 
-246
+244
 00:12:00,870 --> 00:12:01,950
 Guten Tag, Heidi.
 
-247
+245
 00:12:01,990 --> 00:12:02,790
 Wie geht es dir?
 
-248
+246
 00:12:02,830 --> 00:12:04,477
 Danke, mir geht es sehr gut.
 
-249
+247
 00:12:13,780 --> 00:12:17,240
 Fräulein Klara, ich soll melden,
 dass der Herr Kandidat wartet.
 
-250
+248
 00:12:17,280 --> 00:12:19,060
 Müssen wir denn heute auch lernen?
 
-251
+249
 00:12:19,100 --> 00:12:21,360
 Warum sollten wir wohl
 heute eine Ausnahme machen?
 
-252
+250
 00:12:21,400 --> 00:12:24,160
 Weil heute eine Ausnahme ist,
 die Großmutter ist gekommen.
 
-253
+251
 00:12:24,200 --> 00:12:26,900
 Und diese Großmutter läuft auch
 gar nicht so schnell wieder weg.
 
-254
+252
 00:12:26,940 --> 00:12:29,040
 Ich möchte gern mal am
 Unterricht teilnehmen.
 
-255
+253
 00:12:29,080 --> 00:12:31,220
 Ich möchte sehen,
 welche Fortschritte gemacht wurden.
 
-256
+254
 00:12:31,260 --> 00:12:34,840
 Sie haben doch nichts dagegen,
 Fräulein Rottenmeier?
 
-257
+255
 00:12:34,880 --> 00:12:35,320
 Wie?
 
-258
+256
 00:12:35,360 --> 00:12:36,536
 Warum, warum, wieso?
 
-259
+257
 00:12:37,210 --> 00:12:39,650
 Sebastian,
 bitte gib das Bärenfell dem Johann.
 
-260
+258
 00:12:39,690 --> 00:12:41,630
 Er soll es dem Zirkus zurückgeben.
 
-261
+259
 00:12:41,670 --> 00:12:42,970
 Jawohl, gnädige Frau.
 
-262
+260
 00:12:44,200 --> 00:12:45,600
 Herein!
 
-263
+261
 00:12:45,860 --> 00:12:47,260
 Guten Tag!
 
-264
+262
 00:12:50,440 --> 00:12:55,381
 Oh, welch angenehme Überraschung,
 Sie hier wieder begrüßen zu dürfen, Frau Sesemann.
 
-265
+263
 00:12:58,740 --> 00:13:01,330
 Sie waren doch mindestens
 nicht mehr drei oder nein,
 
-266
+264
 00:13:01,330 --> 00:13:04,100
 zwei, vielleicht auch nur
 ein Jahr nicht mehr hier.
 
-267
+265
 00:13:04,140 --> 00:13:06,520
 Ja, ja, daran merkt man,
 wie die Zeit vergeht.
 
-268
+266
 00:13:06,520 --> 00:13:07,560
 Man wird nicht jünger.
 
-269
+267
 00:13:07,560 --> 00:13:09,980
 Die Augen wollen auch nicht mehr so recht,
 und von den Beinen wollen...
 
-270
+268
 00:13:09,980 --> 00:13:11,080
 Ja, ist gut, Herr Kandidat.
 
-271
+269
 00:13:11,120 --> 00:13:13,500
 Wir können nachher ein
 bisschen miteinander plaudern.
 
-272
+270
 00:13:13,500 --> 00:13:15,860
 Jetzt wollen wir erst mit
 dem Unterricht beginnen.
 
-273
+271
 00:13:15,900 --> 00:13:17,547
 Ja, ja, ich habe verstanden.
 
-274
+272
 00:13:18,100 --> 00:13:19,860
 Adelheid, sag uns bitte das Alphabet auf.
 
-275
+273
 00:13:19,900 --> 00:13:22,280
 Wir wollen Frau Sesemann zeigen,
 was du hier gelernt hast.
 
-276
+274
 00:13:22,320 --> 00:13:26,380
 A, B, C, D, E, F, G, H, I
 
-277
+275
 00:13:28,220 --> 00:13:34,620
 und dann A, B, C, D, E, F, G
 
-278
+276
 00:13:34,620 --> 00:13:41,260
 und H, I, J, K, L, M, N,
 
-279
+277
 00:13:41,300 --> 00:13:48,400
 O, P, Q, S, T, U, V, W, X,
 
-280
+278
 00:13:48,440 --> 00:13:50,300
 Y und Z.
 
-281
+279
 00:13:54,740 --> 00:13:55,620
 Und noch einmal.
 
-282
+280
 00:13:55,660 --> 00:14:02,700
 A, B, C, D, E, F, G, H, I, J,
 
-283
+281
 00:14:02,740 --> 00:14:09,640
 K, L, M, N, O, P, Q, L, S,
 
-284
+282
 00:14:09,680 --> 00:14:11,620
 T, U, V,
 
-285
+283
 00:14:15,540 --> 00:14:20,120
 X, Y, Z, A, B, C, D, E, F, G, H...
 
-286
+284
 00:14:32,510 --> 00:14:35,454
 Fräulein Rottenmeier wünscht,
 dass ich Sie darauf aufmerksam mache,
 
-287
+285
 00:14:35,454 --> 00:14:38,450
 dass wir den Hausregeln entsprechend
 erst um sieben Uhr speisen.
 
-288
+286
 00:14:38,490 --> 00:14:39,830
 Was, erst um sieben Uhr?
 
-289
+287
 00:14:39,870 --> 00:14:42,930
 Aber dann müssen wir ja noch
 eine halbe Stunde warten.
 
-290
+288
 00:14:42,970 --> 00:14:44,510
 Wir werden das ändern müssen.
 
-291
+289
 00:14:44,550 --> 00:14:45,844
 Ich will früher essen.
 
-292
+290
 00:14:46,090 --> 00:14:48,753
 Was ich fragen wollte,
 isst du immer noch so schlecht,
 
-293
+291
 00:14:48,753 --> 00:14:51,224
 oder hast du mehr Appetit, Klara?
 
-294
+292
 00:14:52,760 --> 00:14:55,580
 Aber wie sollst du denn groß und stark werden,
 wenn du nicht essen willst?
 
-295
+293
 00:14:55,580 --> 00:14:56,540
 Ich mag nichts essen.
 
-296
+294
 00:14:56,580 --> 00:14:58,460
 Ich finde Essen schrecklich langweilig.
 
-297
+295
 00:14:58,460 --> 00:14:59,380
 Was ist es?
 
-298
+296
 00:14:59,420 --> 00:15:01,140
 Seit wann ist Essen denn langweilig?
 
-299
+297
 00:15:01,140 --> 00:15:02,620
 Also, mir schmeckt es immer.
 
-300
+298
 00:15:02,660 --> 00:15:04,425
 Ich finde es schön, am Tisch zu sitzen,
 
-301
+299
 00:15:04,425 --> 00:15:07,895
 besonders wenn etwas auf dem Teller liegt,
 was mir gefällt.
 
-302
+300
 00:15:10,770 --> 00:15:13,670
 Was glaubt ihr,
 was man mit Tellern alles machen kann?
 
-303
+301
 00:15:13,710 --> 00:15:18,298
 Wenn sie richtig blank sind,
 kann man sich manchmal sogar in ihnen spiegeln.
 
-304
+302
 00:15:21,010 --> 00:15:22,758
 Man kann in den Teller
 auch Wasser füllen und
 
-305
+303
 00:15:22,758 --> 00:15:24,570
 kleine Schiffchen drauf schwimmen lassen.
 
-306
+304
 00:15:24,610 --> 00:15:27,610
 Und mit ganz tiefen Tellern
 kann man sogar zaubern.
 
-307
+305
 00:15:27,890 --> 00:15:28,890
 Zaubern?
 
-308
+306
 00:15:29,150 --> 00:15:30,150
 Zaubern?
 
-309
+307
 00:15:30,230 --> 00:15:31,230
 Sebastian?
 
-310
+308
 00:15:31,330 --> 00:15:32,590
 Jawohl, Sie wünschen?
 
-311
+309
 00:15:32,630 --> 00:15:35,590
 Bitte sei so lieb und hol mir
 einen noch tieferen Teller.
 
-312
+310
 00:15:35,630 --> 00:15:37,850
 Das sind die tiefsten Teller,
 die wir haben.
 
-313
+311
 00:15:37,890 --> 00:15:39,150
 Dann hol mir Gläser.
 
-314
+312
 00:15:39,190 --> 00:15:40,210
 Gläser gehen auch.
 
-315
+313
 00:15:40,250 --> 00:15:40,750
 Gläser?
 
-316
+314
 00:15:40,790 --> 00:15:41,290
 Jawohl.
 
-317
+315
 00:15:41,330 --> 00:15:43,506
 Ich werde mich beeilen, gnädige Frau.
 
-318
+316
 00:15:50,710 --> 00:15:52,470
 Ich habe gleich Wasser mitgebracht.
 
-319
+317
 00:15:52,510 --> 00:15:53,863
 Das ist gut, Sebastian.
 
-320
+318
 00:15:54,130 --> 00:15:58,150
 Ich glaube, diese Gläser
 sind richtige Zaubergläser.
 
-321
+319
 00:16:08,530 --> 00:16:10,610
 Was machst du denn damit, Großmutter?
 
-322
+320
 00:16:10,650 --> 00:16:12,768
 Nur Geduld, du wirst es schon sehen.
 
-323
+321
 00:16:27,510 --> 00:16:29,210
 Eine bunte Blume.
 
-324
+322
 00:16:30,290 --> 00:16:32,530
 Du kannst zaubern, Großmutter.
 
-325
+323
 00:16:33,610 --> 00:16:36,830
 Aber das ist doch nicht alles,
 was man mit Gläsern machen kann.
 
-326
+324
 00:16:36,870 --> 00:16:38,090
 Wartet nur mal ab.
 
-327
+325
 00:16:44,790 --> 00:16:47,261
 Das hier scheint etwas verstimmt zu sein.
 
-328
+326
 00:16:51,800 --> 00:16:54,100
 Oh, die Tonleiter!
 
-329
+327
 00:16:54,150 --> 00:16:56,170
 Du kannst Musik machen!
 
-330
+328
 00:17:00,120 --> 00:17:01,120
 Na?
 
-331
+329
 00:17:09,430 --> 00:17:11,110
 Das ist die Melodie von Hänschen klein.
 
-332
+330
 00:17:11,150 --> 00:17:14,410
 Wenn ihr es erkannt habt,
 dann könnt ihr es doch mit mir zusammen spielen.
 
-333
+331
 00:17:14,450 --> 00:17:16,310
 Gern, aber womit denn?
 
-334
+332
 00:17:16,550 --> 00:17:18,844
 Es wird ja wohl noch mehr Gläser geben.
 
-335
+333
 00:17:19,030 --> 00:17:22,148
 Sebastian, gibt es noch
 ein paar Gläser im Haus?
 
-336
+334
 00:17:30,580 --> 00:17:32,620
 Na, dann lasst es uns
 mal zusammen versuchen.
 
-337
+335
 00:17:32,660 --> 00:17:33,660
 Eins, zwei...
 
-338
+336
 00:17:35,800 --> 00:17:36,800
 Schön!
 
-339
+337
 00:17:53,900 --> 00:17:55,800
 Gut.
 
-340
+338
 00:18:14,040 --> 00:18:14,980
 Seit wann steht man denn auf dem Stuhl?
 
-341
+339
 00:18:15,000 --> 00:18:17,060
 Hast du nur Unsinn im Kopf?
 
-342
+340
 00:18:17,100 --> 00:18:19,571
 Hören Sie damit auf, Fräulein Rottenmeier.
 
-343
+341
 00:18:19,620 --> 00:18:22,240
 Ich hatte zufälligerweise
 den Unsinn im Kopf.
 
-344
+342
 00:18:22,280 --> 00:18:24,800
 Frau Sesemann,
 das kann doch nicht wahr sein.
 
-345
+343
 00:18:24,840 --> 00:18:27,300
 Oh doch, Fräulein Rottenmeier,
 das kann wahr sein.
 
-346
+344
 00:18:27,340 --> 00:18:30,162
 Und Sie können sich gar nicht vorstellen,
 was es für einen Spaß macht,
 
-347
+345
 00:18:30,162 --> 00:18:33,632
 mit einem einfachen Löffel und
 mit Gläsern Musik zu machen.
 
-348
+346
 00:18:43,700 --> 00:18:45,860
 Aufhören! Und zwar sofort!
 
-349
+347
 00:18:45,900 --> 00:18:47,830
 Sie sind nicht zum Musikmachen da.
 
-350
+348
 00:18:47,870 --> 00:18:49,610
 Ich höre auf, wenn ich will.
 
-351
+349
 00:18:49,650 --> 00:18:51,790
 Es wird Zeit, dass wir zu Abend essen.
 
-352
+350
 00:18:51,830 --> 00:18:52,570
 Es ist sieben.
 
-353
+351
 00:18:52,610 --> 00:18:55,670
 Wenn das so ist,
 müssen wir jetzt leider wirklich aufhören.
 
-354
+352
 00:18:55,710 --> 00:18:58,122
 Ich bin sowieso schon beinahe verhungert.
 
-355
+353
 00:19:03,800 --> 00:19:05,057
 Es ist schön mit deiner Großmutter,
 
-356
+354
 00:19:05,057 --> 00:19:07,240
 du hattest recht, Klara,
 sie ist wirklich sehr nett.
 
-357
+355
 00:19:07,280 --> 00:19:08,800
 Ich hab sie sehr, sehr gern.
 
-358
+356
 00:19:08,840 --> 00:19:11,560
 Sie ist immer so,
 ihr fällt dauernd etwas Lustiges ein.
 
-359
+357
 00:19:11,600 --> 00:19:14,320
 Ich beneide dich,
 du hast die beste Großmutter der Welt.
 
-360
+358
 00:19:14,360 --> 00:19:15,831
 Sie ist jetzt auch deine.
 
-361
+359
 00:19:16,060 --> 00:19:17,640
 Weißt du, was mir aufgefallen ist?
 
-362
+360
 00:19:17,680 --> 00:19:20,798
 Du hast heute kein einziges
 Mal an die Berge gedacht.
 
-363
+361
 00:19:21,380 --> 00:19:22,380
 Ja, stimmt.
 
-364
+362
 00:19:22,840 --> 00:19:24,360
 Wieso weißt du das denn?
 
-365
+363
 00:19:24,760 --> 00:19:27,140
 Ich hab es von deinem Gesicht abgelesen.
 
-366
+364
 00:19:28,260 --> 00:19:30,180
 Da stehen Buchstaben drauf.
 
-367
+365
 00:19:30,220 --> 00:19:31,320
 Also, Klara!
 
-368
+366
 00:19:36,180 --> 00:19:38,299
 Geh jetzt lieber in dein Zimmer,
 Heidi, sonst findet dich
 
-369
+367
 00:19:38,299 --> 00:19:41,769
 Fräulein Rottenmeier hier und
 schimpft dich wieder aus.
 
-370
+368
 00:19:42,380 --> 00:19:44,980
 Adelheid, was hast du in Fräulein
 Klaras Zimmer zu suchen?
 
-371
+369
 00:19:45,020 --> 00:19:46,196
 Hinaus, aber sofort!
 
-372
+370
 00:19:48,980 --> 00:19:50,080
 Gute Nacht, Klara.
 
-373
+371
 00:19:50,700 --> 00:19:51,860
 Gute Nacht, Heidi.
 
-374
+372
 00:19:58,580 --> 00:19:59,920
 Aber, aber, das geht doch nicht.
 
-375
+373
 00:19:59,960 --> 00:20:01,340
 Glaubst du etwa, ich belüge dich?
 
-376
+374
 00:20:01,380 --> 00:20:03,027
 Nein, nein, natürlich nicht.
 
-377
+375
 00:20:03,080 --> 00:20:04,680
 Dann geh und tue, was ich dir sage.
 
-378
+376
 00:20:04,720 --> 00:20:07,240
 Frau Sesemann bleibt nicht lange,
 sie fährt bald wieder weg.
 
-379
+377
 00:20:07,280 --> 00:20:08,920
 Ja, sehr wohl, ich habe verstanden.
 
-380
+378
 00:20:08,960 --> 00:20:09,960
 Wird erledigt.
 
-381
+379
 00:20:29,510 --> 00:20:32,530
 Die Großmutter ist wirklich sehr lustig.
 
-382
+380
 00:20:38,580 --> 00:20:39,580
 Wer ist da?
 
-383
+381
 00:20:39,900 --> 00:20:41,600
 Ich bin's.
 
-384
+382
 00:20:45,580 --> 00:20:46,698
 Hallo, Großmutter.
 
-385
+383
 00:20:46,840 --> 00:20:48,960
 Psst, darf ich reinkommen?
 
-386
+384
 00:20:49,040 --> 00:20:50,040
 Natürlich.
 
-387
+385
 00:20:50,180 --> 00:20:53,980
 Wir müssen leise sein, sonst hört uns
 Fräulein Rottenmeier und schimpft wieder.
 
-388
+386
 00:20:54,020 --> 00:20:56,600
 Sag mal, warum bist du denn
 noch nicht schlafen gegangen?
 
-389
+387
 00:20:56,640 --> 00:20:58,160
 Kannst du nicht einschlafen?
 
-390
+388
 00:20:58,200 --> 00:20:59,200
 Nein.
 
-391
+389
 00:20:59,660 --> 00:21:02,280
 Ich habe etwas für dich,
 was ich dir geben wollte.
 
-392
+390
 00:21:02,320 --> 00:21:03,560
 Ein Geschenk?
 
-393
+391
 00:21:04,460 --> 00:21:05,460
 Das hier.
 
-394
+392
 00:21:07,860 --> 00:21:08,880
 Gefällt es dir nicht?
 
-395
+393
 00:21:08,920 --> 00:21:10,802
 Doch, es gefällt mir sogar sehr.
 
-396
+394
 00:21:10,890 --> 00:21:12,370
 Aber ich kann noch nicht lesen.
 
-397
+395
 00:21:12,370 --> 00:21:13,390
 Das macht gar nichts.
 
-398
+396
 00:21:13,430 --> 00:21:15,090
 Es sind auch schöne Bilder
 zum Anschauen drin.
 
-399
+397
 00:21:15,130 --> 00:21:16,130
 Schau mal.
 
-400
+398
 00:21:16,190 --> 00:21:19,110
 Vielleicht lernst du ja
 mit diesem Buch lesen.
 
-401
+399
 00:21:19,150 --> 00:21:22,091
 So schwer, wie du glaubst,
 ist das auch gar nicht.
 
-402
+400
 00:21:25,520 --> 00:21:26,820
 Soll ich dir daraus vorlesen?
 
-403
+401
 00:21:26,840 --> 00:21:27,800
 Oh ja!
 
-404
+402
 00:21:27,840 --> 00:21:29,440
 Na, dann schnell ins Bett, Heidi!
 
-405
+403
 00:21:29,480 --> 00:21:32,420
 Ich lese dir so lange vor,
 bis deine Augen zufallen.
 
-406
+404
 00:21:32,460 --> 00:21:33,460
 Hurra!
 
-407
+405
 00:21:37,300 --> 00:21:38,300
 Ich bin fertig!
 
-408
+406
 00:21:40,280 --> 00:21:41,100
 Du, Großmutter?
 
-409
+407
 00:21:41,140 --> 00:21:42,520
 Was ist denn, mein Kind?
 
-410
+408
 00:21:42,560 --> 00:21:45,678
 Fräulein Rottenmeier sagt,
 du fährst bald wieder weg.
 
-411
+409
 00:21:45,920 --> 00:21:46,979
 Sagt sie das?
 
-412
+410
 00:21:47,200 --> 00:21:49,965
 Ja, sie hat es heute Abend
 zu Sebastian gesagt.
 
-413
+411
 00:21:50,160 --> 00:21:54,520
 Noch bin ich hier, und ich habe auch nicht vor,
 so schnell wieder zu gehen.
 
-414
+412
 00:21:54,560 --> 00:21:56,160
 Ah, das ist schön.
 
-415
+413
 00:21:56,300 --> 00:21:57,360
 Bist du bereit?
 
-416
+414
 00:21:57,400 --> 00:21:58,420
 Kann ich anfangen?
 
-417
+415
 00:21:58,460 --> 00:21:59,360
 Ja.
 
-418
+416
 00:21:59,400 --> 00:22:03,695
 Es war einmal vor langer,
 langer Zeit in einem fernen Land,
 
-419
+417
 00:22:03,695 --> 00:22:07,680
 weit hinter den sieben Bergen,
 ein kleines Mädchen.
 
-420
+418
 00:22:08,080 --> 00:22:12,120
 Die Großmutter las und las,
 und Heidi hörte aufmerksam zu.
 
-421
+419
 00:22:12,380 --> 00:22:16,367
 Drei lange Märchen musste die Großmutter vorlesen,
 bis Heidi auch beim
 
-422
+420
 00:22:16,367 --> 00:22:20,661
 besten Willen die Augen nicht mehr
 aufhalten konnte und einschlief.
 
-423
+421
 00:22:20,900 --> 00:22:21,900
 Endlich!
 
-424
+422
 00:22:51,280 --> 00:22:53,900
 Heidi hatte die Großmutter
 von Herzen lieb gewonnen,
 
-425
+423
 00:22:53,900 --> 00:22:56,720
 und auch Frau Sesemann
 mochte das kleine Mädchen.
 
-426
+424
 00:22:56,760 --> 00:23:00,960
 Sie verbrachte viel Zeit damit,
 Heidi das Lesen und Schreiben beizubringen.
 
-427
+425
 00:23:01,000 --> 00:23:05,234
 Und dann kam sie eines Tages durch
 Zufall hinter das Geheimnis,
 
-428
+426
 00:23:05,234 --> 00:23:07,920
 warum Heidi manchmal so traurig war.
 
-429
+427
 00:23:08,380 --> 00:23:11,000
 Sie begriff, dass Heidi Heimweh hatte.
 
-430
+428
 00:23:11,920 --> 00:23:15,151
 Um Klara eine Freude zu machen
 und Heidi etwas zu trösten,
 
-431
+429
 00:23:15,151 --> 00:23:18,360
 dachte sie sich für die
 Kinder eine Überraschung aus.
 
-432
+430
 00:23:18,800 --> 00:23:22,780
 Sie fuhr mit ihnen an einem warmen
 Frühlingstag hinaus aufs Land.
 
-433
+431
 00:23:22,820 --> 00:23:27,160
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-434
+432
 00:23:27,400 --> 00:23:35,060
-<i>Heidi, Heidi,
-deine Welt sind die Berge</i>
+<i>♪ Heidi, Heidi,
+deine Welt sind die Berge ♪</i>
+
+433
+00:23:35,100 --> 00:23:43,000
+<i>♪ Heidi, Heidi,
+denn hier oben bist du zu Haus ♪</i>
+
+434
+00:23:43,200 --> 00:23:49,760
+<i>♪ Heidi, Heidi, komm doch heim ♪</i>
 
 435
-00:23:35,100 --> 00:23:43,000
-<i>Heidi, Heidi,
-denn hier oben bist du zu Haus</i>
-
-436
-00:23:43,200 --> 00:23:49,760
-<i>Heidi, Heidi, komm doch heim</i>
-
-437
 00:23:49,800 --> 00:23:54,200
-<i>find dein Glück,
-komm doch wieder zurück</i>
+<i>♪ find dein Glück,
+komm doch wieder zurück ♪</i>

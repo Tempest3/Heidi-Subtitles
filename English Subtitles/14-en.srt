@@ -1,1521 +1,1514 @@
 1
 00:00:02,800 --> 00:00:09,000
-<i>Holadio</i>
+[Yodeling]
 
 2
 00:00:11,800 --> 00:00:17,000
-<i>Holadio</i>
+[Yodeling]
 
 3
 00:00:19,800 --> 00:00:23,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 4
 00:00:23,800 --> 00:00:27,800
-<i>your world is the mountains</i>
+<i>♪ your world is the mountains ♪</i>
 
 5
 00:00:27,800 --> 00:00:31,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 6
 00:00:31,800 --> 00:00:35,800
-<i>for up here you are at home</i>
+<i>♪ for up here you are at home ♪</i>
 
 7
 00:00:35,800 --> 00:00:39,800
-<i>Dark fir trees,</i>
+<i>♪ Dark fir trees, ♪</i>
 
 8
 00:00:39,800 --> 00:00:43,800
-<i>green meadows in the sunshine,</i>
+<i>♪ green meadows in the sunshine, ♪</i>
 
 9
 00:00:43,800 --> 00:00:47,800
-<i>Heidi, Heidi,</i>
+<i>♪ Heidi, Heidi, ♪</i>
 
 10
 00:00:47,800 --> 00:00:51,800
-<i>that's what you need to be happy</i>
+<i>♪ that's what you
+need to be happy ♪</i>
 
 11
-00:00:51,800 --> 00:01:00,800
-<i>Holadio</i>
+00:00:51,800 --> 00:00:56,000
+[Yodeling]
 
 12
-00:01:00,800 --> 00:01:01,800
-<i>Holadio</i>
+00:01:05,800 --> 00:01:09,800
+<i>♪ Heidi, Heidi, ♪</i>
 
 13
-00:01:01,800 --> 00:01:05,800
-<i>Holadio</i>
+00:01:09,800 --> 00:01:11,800
+<i>♪ come back home, ♪</i>
 
 14
-00:01:05,800 --> 00:01:09,800
-<i>Heidi, Heidi,</i>
+00:01:11,800 --> 00:01:13,800
+<i>♪ find your happiness, ♪</i>
 
 15
-00:01:09,800 --> 00:01:11,800
-<i>come back home,</i>
+00:01:13,800 --> 00:01:19,000
+<i>♪ come back again ♪</i>
 
 16
-00:01:11,800 --> 00:01:13,800
-<i>find your happiness,</i>
-
-17
-00:01:13,800 --> 00:01:19,000
-<i>come back again</i>
-
-18
 00:01:30,900 --> 00:01:33,100
 Peter!
 
-19
+17
 00:01:34,900 --> 00:01:37,700
 Faster! What's taking you so long?
 
-20
+18
 00:01:42,130 --> 00:01:43,890
 On this morning, too, Heidi and Peter went
 
-21
+19
 00:01:43,890 --> 00:01:45,770
 up to their favorite
 pasture with the goats.
 
-22
+20
 00:01:45,770 --> 00:01:50,890
 To Heidi, everything seemed the same as always.
 She was cheerful and carefree.
 
-23
+21
 00:01:50,890 --> 00:01:57,830
 Peter, on the other hand,
 was very worried.
 
-24
+22
 00:01:57,830 --> 00:02:01,948
 If only I knew how to break this to her.
 
-25
+23
 00:02:14,800 --> 00:02:16,600
 Schnucki, careful!
 
-26
+24
 00:02:16,800 --> 00:02:18,560
 You'll tear a hole in my skirt.
 
-27
+25
 00:02:18,600 --> 00:02:20,600
 Watch out, be careful.
 
-28
+26
 00:02:23,630 --> 00:02:24,630
 Schnucki!
 
-29
+27
 00:02:27,730 --> 00:02:30,890
 Do you care about nothing but that goat?
 
-30
+28
 00:02:30,930 --> 00:02:33,990
 And besides,
 she's up here to eat and not to play.
 
-31
+29
 00:02:34,010 --> 00:02:35,363
 You ought to know that.
 
-32
+30
 00:02:35,970 --> 00:02:37,470
 What's wrong, Peter?
 
-33
+31
 00:02:37,690 --> 00:02:39,790
 You're not usually so angry.
 
-34
+32
 00:02:39,830 --> 00:02:40,970
 Come on, tell me.
 
-35
+33
 00:02:41,830 --> 00:02:43,350
 It's none of your business.
 
-36
+34
 00:02:43,390 --> 00:02:44,830
 Of course it's my business.
 
-37
+35
 00:02:44,870 --> 00:02:46,050
 I'm your friend.
 
-38
+36
 00:02:46,090 --> 00:02:47,830
 That's just what you think...
 
-39
+37
 00:02:50,600 --> 00:02:53,700
 You're strange.
 
-40
+38
 00:02:54,160 --> 00:02:56,920
 Peter wasn't angry. He was worried.
 
-41
+39
 00:02:57,040 --> 00:03:00,216
 He wanted to tell Heidi
 something and didn't know how.
 
-42
+40
 00:03:00,320 --> 00:03:03,700
 He had heard something down
 in Dörfli that morning.
 
-43
+41
 00:03:03,740 --> 00:03:05,360
 I'm sorry that I'm late.
 
-44
+42
 00:03:05,400 --> 00:03:07,800
 Never mind,
 Schnucki isn't here yet, either.
 
-45
+43
 00:03:07,840 --> 00:03:09,700
 What, didn't anyone tell you?
 
-46
+44
 00:03:09,740 --> 00:03:11,360
 She's not coming along anymore,
 starting today.
 
-47
+45
 00:03:11,400 --> 00:03:13,165
 But why, all of a sudden?
 
-48
+46
 00:03:13,220 --> 00:03:15,820
 I thought you'd be
 horrified when you heard.
 
-49
+47
 00:03:15,840 --> 00:03:17,480
 You can imagine what's going to happen.
 
-50
+48
 00:03:17,480 --> 00:03:18,951
 She's going to be sold.
 
-51
+49
 00:03:20,000 --> 00:03:21,340
 Oh, no, but why?
 
-52
+50
 00:03:21,400 --> 00:03:23,820
 I don't know,
 I haven't heard anything yet.
 
-53
+51
 00:03:23,860 --> 00:03:25,389
 There she comes after all.
 
-54
+52
 00:03:25,700 --> 00:03:26,540
 Good morning.
 
-55
+53
 00:03:26,560 --> 00:03:27,160
 Here we are, the two of us.
 
-56
+54
 00:03:27,200 --> 00:03:28,200
 Hello, Peter.
 
-57
+55
 00:03:31,730 --> 00:03:34,436
 Is it true that you want to sell Schnucki?
 
-58
+56
 00:03:34,530 --> 00:03:36,570
 Yes. So you know already.
 
-59
+57
 00:03:36,610 --> 00:03:37,690
 I can't keep her anymore.
 
-60
+58
 00:03:37,730 --> 00:03:39,090
 This is her last summer.
 
-61
+59
 00:03:39,130 --> 00:03:40,730
 She just won't grow.
 
-62
+60
 00:03:40,770 --> 00:03:42,250
 That doesn't matter.
 
-63
+61
 00:03:42,790 --> 00:03:44,410
 It just takes longer with her.
 
-64
+62
 00:03:44,450 --> 00:03:45,950
 She'll still grow.
 
-65
+63
 00:03:45,990 --> 00:03:47,130
 I don't think so.
 
-66
+64
 00:03:47,170 --> 00:03:49,641
 She doesn't eat and doesn't give any milk.
 
-67
+65
 00:04:37,300 --> 00:04:38,300
 Peter?
 
-68
+66
 00:04:39,220 --> 00:04:42,279
 Back there on the rock.
 What's he looking for there?
 
-69
+67
 00:04:44,540 --> 00:04:45,540
 Peter?
 
-70
+68
 00:04:45,700 --> 00:04:47,080
 What did you find there?
 
-71
+69
 00:04:47,120 --> 00:04:48,120
 Show me!
 
-72
+70
 00:04:48,280 --> 00:04:49,440
 Some herbs or other.
 
-73
+71
 00:04:49,480 --> 00:04:50,920
 Here, take them from me, please.
 
-74
+72
 00:04:50,960 --> 00:04:52,254
 Just drop them.
 
-75
+73
 00:04:52,880 --> 00:04:55,340
 I've got them. They really do smell good.
 
-76
+74
 00:04:55,380 --> 00:04:57,851
 And what do we do with the herbs now?
 
-77
+75
 00:05:02,200 --> 00:05:03,960
 Now I really don't understand you.
 
-78
+76
 00:05:04,000 --> 00:05:05,440
 What's the matter with you?
 
-79
+77
 00:05:05,480 --> 00:05:08,678
 First you yell at me for
 playing with Schnucki,
 
-80
+78
 00:05:08,678 --> 00:05:12,480
 and then you climb up the rocks
 yourself and pick herbs for her.
 
-81
+79
 00:05:12,520 --> 00:05:13,840
 Come on, let's go eat.
 
-82
+80
 00:05:15,100 --> 00:05:16,560
 What is it with you?
 
-83
+81
 00:05:22,160 --> 00:05:23,807
 Did you sleep badly?
 
-84
+82
 00:05:28,720 --> 00:05:30,191
 I never sleep badly.
 
-85
+83
 00:05:30,500 --> 00:05:32,820
 But still,
 something's wrong with you today.
 
-86
+84
 00:05:32,860 --> 00:05:35,820
 You're in a worse mood than ever.
 I've never seen you like this.
 
-87
+85
 00:05:35,860 --> 00:05:38,331
 What do you care what kind of mood I'm in?
 
-88
+86
 00:05:40,980 --> 00:05:43,000
 Peter, what's the matter with you today?
 
-89
+87
 00:05:43,040 --> 00:05:47,275
 Won't you finally tell me
 why you're in a bad mood?
 
-90
+88
 00:05:50,420 --> 00:05:51,680
 I'll have to tell you sometime.
 
-91
+89
 00:05:51,720 --> 00:05:53,367
 What do you have to tell me?
 
-92
+90
 00:05:53,500 --> 00:05:54,900
 Schnucki's being sold.
 
-93
+91
 00:05:55,540 --> 00:05:56,000
 Sold?
 
-94
+92
 00:05:56,040 --> 00:05:57,080
 Our Schnucki?
 
-95
+93
 00:05:57,100 --> 00:05:59,660
 Yes, our Schnucki's being sold.
 To the butcher.
 
-96
+94
 00:05:59,700 --> 00:06:01,620
 No, I don't believe it.
 
-97
+95
 00:06:01,660 --> 00:06:03,140
 I just don't believe it.
 
-98
+96
 00:06:03,180 --> 00:06:04,740
 You can't allow that.
 
-99
+97
 00:06:04,740 --> 00:06:06,100
 We mustn't allow that.
 
-100
+98
 00:06:06,140 --> 00:06:06,880
 They can't do that.
 
-101
+99
 00:06:06,880 --> 00:06:08,939
 There's nothing at all we can do.
 
-102
+100
 00:06:09,980 --> 00:06:13,540
 They say she isn't growing,
 and so she'll never give any milk.
 
-103
+101
 00:06:13,580 --> 00:06:15,100
 Believe me, it's hopeless.
 
-104
+102
 00:06:15,140 --> 00:06:16,600
 I won't allow it.
 
-105
+103
 00:06:16,980 --> 00:06:18,020
 They're not allowed to do that at all.
 
-106
+104
 00:06:18,060 --> 00:06:19,820
 Why don't you think of something, Peter?
 
-107
+105
 00:06:19,860 --> 00:06:20,900
 Why don't you use your head?
 
-108
+106
 00:06:20,940 --> 00:06:22,720
 Schnucki's my favorite goat.
 
-109
+107
 00:06:22,760 --> 00:06:24,520
 What do you think I've
 been doing all this time?
 
-110
+108
 00:06:24,560 --> 00:06:25,540
 But I can't think of anything.
 
-111
+109
 00:06:25,580 --> 00:06:27,720
 I don't know what can be done, either.
 
-112
+110
 00:06:27,760 --> 00:06:29,260
 No, they can't do that.
 
-113
+111
 00:06:29,300 --> 00:06:30,280
 It can't be.
 
-114
+112
 00:06:30,320 --> 00:06:31,967
 It just can't be.
 
-115
+113
 00:06:32,780 --> 00:06:34,520
 I love Schnucki so much.
 
-116
+114
 00:06:34,560 --> 00:06:36,120
 Don't you care at all?
 
-117
+115
 00:06:36,160 --> 00:06:37,513
 Of course I do.
 
-118
+116
 00:06:37,880 --> 00:06:39,645
 Do you think I'm made of wood?
 
-119
+117
 00:06:45,240 --> 00:06:48,046
 Little Schnucki, poor Schnucki,
 they can't do that,
 
-120
+118
 00:06:48,046 --> 00:06:50,660
 they won't do it, I won't let them.
 
-121
+119
 00:07:11,800 --> 00:07:14,565
 They want to sell Schnucki to a butcher.
 
-122
+120
 00:07:15,140 --> 00:07:16,728
 Why don't you say anything?
 
-123
+121
 00:07:20,790 --> 00:07:22,830
 I could tell by looking at
 you that something's wrong.
 
-124
+122
 00:07:22,870 --> 00:07:24,930
 You've got a face like a rainy day.
 
-125
+123
 00:07:24,970 --> 00:07:26,590
 I just told you something.
 
-126
+124
 00:07:26,630 --> 00:07:28,310
 Were you even listening to me properly?
 
-127
+125
 00:07:28,350 --> 00:07:32,291
 Schnucki's going to be killed,
 and you wonder why I look like this.
 
-128
+126
 00:07:32,370 --> 00:07:33,550
 Yes, I do wonder.
 
-129
+127
 00:07:34,330 --> 00:07:35,936
 In the country, goats are kept
 
-130
+128
 00:07:35,936 --> 00:07:38,550
 to be milked, not to be loved.
 
-131
+129
 00:07:38,590 --> 00:07:40,590
 Goats just have to give milk.
 
-132
+130
 00:07:40,650 --> 00:07:42,510
 No, no, no, no, no!
 
-133
+131
 00:07:42,730 --> 00:07:45,480
 Yes, Heidi. That's just how it is.
 
-134
+132
 00:07:45,520 --> 00:07:47,917
 We farmers keep the goats
 so that they give milk,
 
-135
+133
 00:07:47,917 --> 00:07:49,760
 and then we make cheese from the milk.
 
-136
+134
 00:07:49,780 --> 00:07:52,820
 And then we sell the cheese or trade it.
 
-137
+135
 00:07:52,860 --> 00:07:54,900
 What else would we live on up here?
 
-138
+136
 00:07:54,940 --> 00:07:57,528
 I don't care what we live on!
 
-139
+137
 00:08:21,400 --> 00:08:22,400
 Heidi!
 
-140
+138
 00:08:24,240 --> 00:08:26,887
 Heidi, go to bed now, it's late.
 
-141
+139
 00:08:27,700 --> 00:08:29,860
 Heidi, I'm talking to you.
 
-142
+140
 00:08:30,460 --> 00:08:34,813
 Can't you do anything at all,
 Grandfather? You always know everything.
 
-143
+141
 00:08:37,360 --> 00:08:38,948
 No, Heidi, not this time.
 
-144
+142
 00:08:39,440 --> 00:08:42,380
 Schnucki doesn't belong to us,
 and I have no right to interfere.
 
-145
+143
 00:08:42,420 --> 00:08:45,714
 There are things that
 you just have to accept.
 
-146
+144
 00:08:50,400 --> 00:08:52,400
 Now calm down, Heidi.
 
-147
+145
 00:08:52,400 --> 00:08:56,360
 I wouldn't dream of calming down.
 
-148
+146
 00:08:56,400 --> 00:09:00,600
 Sometimes you have to make an exception.
 
-149
+147
 00:09:19,520 --> 00:09:22,020
 Schnucki, come here, come!
 
-150
+148
 00:09:27,120 --> 00:09:28,355
 No, don't hit her!
 
-151
+149
 00:09:31,300 --> 00:09:34,300
 No, don't! Stay here, don't take her away!
 
-152
+150
 00:09:34,300 --> 00:09:36,300
 No, no!
 
-153
+151
 00:09:36,300 --> 00:09:38,600
 Schnucki!
 
-154
+152
 00:09:39,300 --> 00:09:41,420
 That's my goat!
 
-155
+153
 00:09:41,460 --> 00:09:44,754
 Where are you taking her?
 You can't do that! No!
 
-156
+154
 00:09:51,300 --> 00:09:54,660
 Schnucki, stay with me!
 
-157
+155
 00:09:54,700 --> 00:09:56,800
 Heidi! Heidi!
 
-158
+156
 00:10:02,640 --> 00:10:03,640
 Heidi!
 
-159
+157
 00:10:05,720 --> 00:10:07,680
 Wake up, my child, wake up!
 
-160
+158
 00:10:12,400 --> 00:10:15,560
 They took her away.
 
-161
+159
 00:10:15,600 --> 00:10:17,560
 No, nobody's been taken away yet.
 
-162
+160
 00:10:17,600 --> 00:10:19,860
 You just had a bad dream, Heidi.
 
-163
+161
 00:10:19,900 --> 00:10:22,560
 A strange man hit her
 and dragged her away.
 
-164
+162
 00:10:22,600 --> 00:10:24,400
 Hush, child.
 
-165
+163
 00:10:24,900 --> 00:10:27,665
 Maybe it was only a dream tonight.
 
-166
+164
 00:10:27,800 --> 00:10:29,660
 But that's just how it'll be someday.
 
-167
+165
 00:10:29,700 --> 00:10:31,760
 Drink this, then you'll feel better.
 
-168
+166
 00:10:31,800 --> 00:10:33,000
 Thank you.
 
-169
+167
 00:10:39,670 --> 00:10:41,750
 Shall I get you another cup?
 
-170
+168
 00:10:41,790 --> 00:10:43,530
 Can't anything be done?
 
-171
+169
 00:10:45,460 --> 00:10:47,440
 Can't you really think of
 anything at all, Grandfather?
 
-172
+170
 00:10:47,440 --> 00:10:49,200
 Not even if you think really hard?
 
-173
+171
 00:10:49,240 --> 00:10:50,880
 It mustn't happen!
 
-174
+172
 00:10:52,360 --> 00:10:55,040
 There's only one single way to help.
 
-175
+173
 00:10:55,080 --> 00:10:56,600
 We have to improve her milk.
 
-176
+174
 00:10:56,640 --> 00:10:57,760
 Is that possible?
 
-177
+175
 00:10:57,820 --> 00:11:00,860
 I can't promise you anything,
 but we'll try.
 
-178
+176
 00:11:00,900 --> 00:11:02,320
 What do we have to do?
 
-179
+177
 00:11:02,360 --> 00:11:03,480
 Tell me!
 
-180
+178
 00:11:04,120 --> 00:11:05,800
 Feed her when she won't eat.
 
-181
+179
 00:11:05,840 --> 00:11:07,100
 Do you think she'll take it?
 
-182
+180
 00:11:07,140 --> 00:11:07,750
 Yes.
 
-183
+181
 00:11:07,790 --> 00:11:09,230
 She'll take it from you, I'm sure.
 
-184
+182
 00:11:09,270 --> 00:11:10,830
 She likes you, and she trusts you.
 
-185
+183
 00:11:10,870 --> 00:11:13,990
 But look for the best herbs and
 the freshest grass for her.
 
-186
+184
 00:11:14,030 --> 00:11:15,650
 Peter picked herbs.
 
-187
+185
 00:11:15,690 --> 00:11:16,770
 That's good, yes.
 
-188
+186
 00:11:16,810 --> 00:11:18,290
 Peter knows a thing or two about goats.
 
-189
+187
 00:11:18,330 --> 00:11:21,506
 The herbs that grow the
 highest are the best.
 
-190
+188
 00:11:21,710 --> 00:11:23,170
 I know which ones you mean.
 
-191
+189
 00:11:23,170 --> 00:11:25,810
 You mean the herbs with the
 broad leaves that smell so good.
 
-192
+190
 00:11:25,850 --> 00:11:29,430
 They grow so high up that not even
 the goats can really reach them.
 
-193
+191
 00:11:29,470 --> 00:11:31,352
 Leave the climbing to Peter.
 
-194
+192
 00:11:31,690 --> 00:11:34,514
 I don't want you to go and fall.
 
-195
+193
 00:11:34,640 --> 00:11:36,680
 Peter grew up here in the mountains.
 
-196
+194
 00:11:36,720 --> 00:11:39,020
 He climbs almost better than the chamois.
 
-197
+195
 00:11:39,060 --> 00:11:42,295
 But go to sleep now.
 We'll manage it somehow.
 
-198
+196
 00:11:42,480 --> 00:11:44,300
 I was right after all, wasn't I?
 
-199
+197
 00:11:44,340 --> 00:11:46,840
 When you think really hard,
 you always come up with something.
 
-200
+198
 00:11:46,880 --> 00:11:49,140
 We can only hope that
 it was the right thing.
 
-201
+199
 00:11:49,180 --> 00:11:51,380
 Oh yes, I think so, I'm quite sure.
 
-202
+200
 00:11:51,420 --> 00:11:53,040
 And now I can sleep at last.
 
-203
+201
 00:11:53,080 --> 00:11:55,198
 Good night, and thank you very much.
 
-204
+202
 00:12:04,180 --> 00:12:06,775
 The next morning,
 Heidi told Peter everything that
 
-205
+203
 00:12:06,775 --> 00:12:10,360
 she and Grandfather had
 discussed the evening before.
 
-206
+204
 00:12:10,420 --> 00:12:14,260
 And the two children firmly made
 up their minds to help Schnucki.
 
-207
+205
 00:12:14,900 --> 00:12:18,460
 There's one growing up there.
 That's just the kind Grandfather meant.
 
-208
+206
 00:12:18,500 --> 00:12:20,560
 You can't go up there,
 it's much too steep.
 
-209
+207
 00:12:20,600 --> 00:12:22,860
 Oh, come on, it's not steep at all.
 
-210
+208
 00:12:22,900 --> 00:12:24,606
 Stay here, you'll fall.
 
-211
+209
 00:12:24,660 --> 00:12:27,286
 Of course, Heidi hadn't
 mentioned that Grandfather had
 
-212
+210
 00:12:27,286 --> 00:12:30,620
 expressly asked her not to
 do any climbing herself.
 
-213
+211
 00:12:30,620 --> 00:12:33,675
 She wanted to help Schnucki,
 and once Heidi had set her
 
-214
+212
 00:12:33,675 --> 00:12:37,204
 mind on something,
 she didn't give it up so easily.
 
-215
+213
 00:12:39,360 --> 00:12:43,948
 There, I knew it! Now you're stuck.
 You have to keep more to the left.
 
-216
+214
 00:12:44,150 --> 00:12:45,630
 And how am I supposed
 to know where left is?
 
-217
+215
 00:12:45,670 --> 00:12:49,082
 There, of course,
 on the side where the herbs are growing.
 
-218
+216
 00:12:50,750 --> 00:12:53,490
 I can't reach it, my arm's too short.
 
-219
+217
 00:12:57,600 --> 00:13:00,160
 Why don't you help me?
 
-220
+218
 00:13:00,200 --> 00:13:01,360
 Hurry up!
 
-221
+219
 00:13:01,400 --> 00:13:02,100
 But how?
 
-222
+220
 00:13:02,100 --> 00:13:03,200
 How should I know?
 
-223
+221
 00:13:03,200 --> 00:13:04,660
 Think of something.
 
-224
+222
 00:13:04,700 --> 00:13:07,800
 All right, I'm coming,
 but this is the last time.
 
-225
+223
 00:13:10,260 --> 00:13:11,554
 Careful now!
 
-226
+224
 00:13:13,930 --> 00:13:14,410
 Slowly!
 
-227
+225
 00:13:14,410 --> 00:13:15,410
 Watch out!
 
-228
+226
 00:13:16,390 --> 00:13:18,890
 Well, who do you think you are?
 
-229
+227
 00:13:18,930 --> 00:13:21,830
 Can't you ever listen when
 people tell you something?
 
-230
+228
 00:13:21,870 --> 00:13:23,694
 It didn't look steep at all.
 
-231
+229
 00:13:38,000 --> 00:13:41,176
 You won't believe what I found back there.
 
-232
+230
 00:13:43,440 --> 00:13:45,240
 Well, what do you say to that?
 
-233
+231
 00:13:45,500 --> 00:13:46,500
 Nothing.
 
-234
+232
 00:13:49,940 --> 00:13:51,411
 Is something wrong?
 
-235
+233
 00:13:51,760 --> 00:13:53,231
 Those are different ones.
 
-236
+234
 00:13:53,580 --> 00:13:55,051
 These are the right ones.
 
-237
+235
 00:14:31,200 --> 00:14:34,120
 Heidi and Peter worked hard.
 
-238
+236
 00:14:34,160 --> 00:14:36,630
 All day long, they climbed around in the
 
-239
+237
 00:14:36,630 --> 00:14:39,100
 rocks and picked fresh herbs for Schnucki.
 
-240
+238
 00:14:39,100 --> 00:14:43,440
 In the evening,
 when the sun went down, Heidi was so
 
-241
+239
 00:14:43,440 --> 00:14:47,980
 tired that she could hardly put one foot
 in front of the other. But still, she was
 
-242
+240
 00:14:47,980 --> 00:14:51,123
 very, very happy.
 She was firmly convinced that,
 
-243
+241
 00:14:51,123 --> 00:14:54,180
 with Peter's help,
 she could save Schnucki.
 
-244
+242
 00:15:04,000 --> 00:15:09,700
 What is it, Heidi?
 
-245
+243
 00:15:10,600 --> 00:15:12,480
 Do you feel sick all of a sudden?
 
-246
+244
 00:15:12,520 --> 00:15:15,080
 I'm just tired, that's all.
 
-247
+245
 00:15:15,120 --> 00:15:16,060
 Where's Schnucki?
 
-248
+246
 00:15:16,100 --> 00:15:18,276
 She's gone, I can't see her anymore.
 
-249
+247
 00:15:18,360 --> 00:15:19,700
 She's right there.
 
-250
+248
 00:15:22,390 --> 00:15:23,830
 Thank God!
 
-251
+249
 00:15:28,600 --> 00:15:30,600
 Thank you.
 
-252
+250
 00:15:31,480 --> 00:15:32,460
 She looks very tired.
 
-253
+251
 00:15:32,500 --> 00:15:35,265
 I guess she didn't give
 herself a break today.
 
-254
+252
 00:15:35,900 --> 00:15:37,000
 You know how she is.
 
-255
+253
 00:15:37,040 --> 00:15:40,380
 She won't rest until she's
 picked the very last herb.
 
-256
+254
 00:15:40,420 --> 00:15:41,714
 Take good care of her.
 
-257
+255
 00:15:43,040 --> 00:15:46,220
 I think that from tomorrow on,
 I'll send Josef along with you.
 
-258
+256
 00:15:46,260 --> 00:15:48,340
 He'll make sure that nothing happens here.
 
-259
+257
 00:15:48,380 --> 00:15:50,086
 Good, that's some help to me.
 
-260
+258
 00:15:50,260 --> 00:15:52,142
 I'll pick you up again tomorrow.
 
-261
+259
 00:15:53,480 --> 00:15:54,080
 Heidi!
 
-262
+260
 00:15:54,120 --> 00:15:55,200
 I don't see her.
 
-263
+261
 00:15:55,240 --> 00:15:56,360
 Heidi! Heidi!
 
-264
+262
 00:16:12,300 --> 00:16:14,400
 Heidi!
 
-265
+263
 00:16:15,160 --> 00:16:18,395
 She seems to have overdone it again,
 as always.
 
-266
+264
 00:16:23,670 --> 00:16:24,670
 See you tomorrow.
 
-267
+265
 00:16:57,560 --> 00:17:01,140
 The Alm-Öhi kept his promise and
 sent Josef along the next day.
 
-268
+266
 00:17:01,180 --> 00:17:03,120
 For Peter, that was a great help.
 
-269
+267
 00:17:03,160 --> 00:17:06,502
 He knew that his herd was
 safe in Josef's care,
 
-270
+268
 00:17:06,502 --> 00:17:10,384
 and so he could look for the
 herbs with Heidi in peace.
 
-271
+269
 00:17:18,070 --> 00:17:19,835
 Look, there are lots of them.
 
-272
+270
 00:17:21,350 --> 00:17:22,950
 Come on, Schnucki, quick!
 
-273
+271
 00:17:23,290 --> 00:17:25,510
 Don't leave any. You have to eat them all.
 
-274
+272
 00:17:25,550 --> 00:17:26,830
 That's very nice.
 
-275
+273
 00:17:27,190 --> 00:17:28,190
 Good girl.
 
-276
+274
 00:17:30,900 --> 00:17:32,606
 Peter, did you hurt yourself?
 
-277
+275
 00:17:32,800 --> 00:17:35,860
 What is it? Say something, Peter!
 
-278
+276
 00:17:35,900 --> 00:17:36,340
 Peter!
 
-279
+277
 00:17:36,340 --> 00:17:37,980
 Is it very bad, Peter?
 
-280
+278
 00:17:38,020 --> 00:17:39,020
 Does it hurt?
 
-281
+279
 00:17:40,980 --> 00:17:43,100
 You found some, too.
 
-282
+280
 00:17:43,320 --> 00:17:46,140
 Do you think I climbed
 up there just for fun?
 
-283
+281
 00:17:46,180 --> 00:17:47,800
 There, Schnucki, for you.
 
-284
+282
 00:17:49,300 --> 00:17:50,300
 Thank you.
 
-285
+283
 00:17:52,000 --> 00:17:53,980
 But your knee's bleeding.
 
-286
+284
 00:17:54,080 --> 00:17:55,200
 Does it hurt?
 
-287
+285
 00:17:55,240 --> 00:17:56,200
 No, not at all.
 
-288
+286
 00:17:56,240 --> 00:17:57,240
 The main thing is that you like them.
 
-289
+287
 00:17:57,280 --> 00:17:58,868
 The knee isn't bad.
 
-290
+288
 00:18:00,310 --> 00:18:02,350
 The things you come up with.
 
-291
+289
 00:18:02,410 --> 00:18:05,750
 I learned that from the dogs.
 They always do it that way.
 
-292
+290
 00:18:05,790 --> 00:18:07,555
 Come along, Schnucki, come on!
 
-293
+291
 00:18:07,830 --> 00:18:12,070
 Heidi and Peter had made up their minds
 to help Schnucki, and they never tired
 
-294
+292
 00:18:12,070 --> 00:18:15,830
 of looking for fresh herbs
 and feeding them to Schnucki.
 
-295
+293
 00:18:15,870 --> 00:18:18,497
 And each time the Alm-Öhi went up
 into the mountains to cut wood,
 
-296
+294
 00:18:18,497 --> 00:18:21,968
 he didn't forget the little goat, either.
 
-297
+295
 00:18:25,500 --> 00:18:28,760
 Thank you, Grandfather. Here,
 Schnucki, this is for you. There, eat.
 
-298
+296
 00:18:28,800 --> 00:18:31,941
 It went on like this for many days,
 but then suddenly
 
-299
+297
 00:18:31,941 --> 00:18:35,260
 it began to rain,
 and it just wouldn't stop again.
 
-300
+298
 00:18:35,300 --> 00:18:38,497
 Heidi was very worried.
 Who would give Schnucki the
 
-301
+299
 00:18:38,497 --> 00:18:42,085
 herbs now that she needed
 to grow big and strong?
 
-302
+300
 00:18:53,460 --> 00:18:57,360
 Heidi, don't worry yourself.
 She'll grow, I know she will.
 
-303
+301
 00:18:57,400 --> 00:18:58,920
 Is that really true?
 
-304
+302
 00:18:59,460 --> 00:19:01,500
 Yes, I think she's over the worst.
 
-305
+303
 00:19:01,540 --> 00:19:02,952
 That would be wonderful.
 
-306
+304
 00:19:03,380 --> 00:19:04,380
 Grandfather!
 
-307
+305
 00:19:04,680 --> 00:19:05,720
 Yes, what do you want?
 
-308
+306
 00:19:05,760 --> 00:19:07,960
 Give it to me. I'll carry it for you.
 
-309
+307
 00:19:09,940 --> 00:19:12,408
 You know what?
 When I was petting Schnucki the other day,
 
-310
+308
 00:19:12,408 --> 00:19:14,820
 she already felt a bit fatter.
 
-311
+309
 00:19:15,740 --> 00:19:16,740
 There, you see?
 
-312
+310
 00:19:17,950 --> 00:19:20,370
 Slowly, the summer was drawing to a close.
 
-313
+311
 00:19:20,410 --> 00:19:24,410
 The days were getting cooler,
 and now it was very often foggy, too.
 
-314
+312
 00:19:24,450 --> 00:19:27,150
 Sometimes you could hardly see
 your hand in front of your face.
 
-315
+313
 00:19:27,190 --> 00:19:30,890
 It was much too dangerous to
 go on big climbing trips.
 
-316
+314
 00:19:31,090 --> 00:19:34,010
 But those look so good. We have to get them.
 We can't leave them there.
 
-317
+315
 00:19:34,030 --> 00:19:36,010
 No, we're not getting them.
 They're staying where they are.
 
-318
+316
 00:19:36,050 --> 00:19:37,790
 There's hardly any,
 and it's much too high up.
 
-319
+317
 00:19:37,830 --> 00:19:40,536
 Come on, we're turning back.
 There's no point.
 
-320
+318
 00:19:52,240 --> 00:19:56,593
 But Schnucki hasn't had any of
 the herbs for such a long time.
 
-321
+319
 00:20:36,660 --> 00:20:37,720
 There they are!
 
-322
+320
 00:20:59,100 --> 00:21:01,200
 Heidi!
 
-323
+321
 00:21:01,800 --> 00:21:03,400
 Heidi!
 
-324
+322
 00:21:03,600 --> 00:21:05,800
 Peter, help me!
 
-325
+323
 00:21:23,600 --> 00:21:27,000
 Heidi! Hold on tight! Hold on!
 
-326
+324
 00:21:30,600 --> 00:21:34,000
 Hurry! I can't hold on anymore!
 
-327
+325
 00:21:36,000 --> 00:21:38,600
 Don't let go!
 
-328
+326
 00:21:44,000 --> 00:21:48,000
 Hold out just one more moment.
 
-329
+327
 00:21:51,000 --> 00:21:53,500
 I can't hold on anymore. Hurry!
 
-330
+328
 00:21:54,000 --> 00:21:56,260
 You have to! Come on! Here, take my hand!
 
-331
+329
 00:21:56,300 --> 00:21:57,700
 I can't!
 
-332
+330
 00:21:57,800 --> 00:21:58,960
 Yes, you can!
 
-333
+331
 00:21:59,000 --> 00:22:00,360
 Careful, hold on tight.
 
-334
+332
 00:22:00,400 --> 00:22:02,000
 I'm scared.
 
-335
+333
 00:22:02,600 --> 00:22:04,400
 Don't let go!
 
-336
+334
 00:22:25,500 --> 00:22:31,200
 And once again, Heidi made up her
 mind to listen to Peter at last.
 
-337
+335
 00:22:33,330 --> 00:22:37,977
 If we hadn't had Josef,
 we wouldn't be doing so well now.
 
-338
+336
 00:22:38,590 --> 00:22:42,590
 She had sprained her foot and had
 scrapes and bruises all over.
 
-339
+337
 00:22:42,630 --> 00:22:45,330
 But that didn't bother Heidi in the least.
 
-340
+338
 00:22:45,610 --> 00:22:48,434
 The main thing was that
 she could help Schnucki.
 
-341
+339
 00:22:49,490 --> 00:22:52,790
 The very next day,
 she was back on her feet, climbing up
 
-342
+340
 00:22:52,790 --> 00:22:56,930
 and down the rocks, never tiring of looking
 for fresh herbs for the little goat.
 
-343
+341
 00:22:56,970 --> 00:22:59,690
 Only the best was good
 enough for Schnucki.
 
-344
+342
 00:22:59,730 --> 00:23:02,024
 And so she went deeper and
 deeper into the forest,
 
-345
+343
 00:23:02,024 --> 00:23:04,150
 climbed higher and higher up the mountain,
 
-346
+344
 00:23:04,150 --> 00:23:07,444
 and discovered places that
 she didn't even know yet.
 
-347
+345
 00:23:09,560 --> 00:23:11,744
 Peter went with her every day and tried to
 
-348
+346
 00:23:11,744 --> 00:23:14,840
 look after his careless
 friend even better.
 
-349
+347
 00:23:14,880 --> 00:23:17,400
 But all their efforts
 seemed to be in vain.
 
-350
+348
 00:23:17,440 --> 00:23:20,980
 The news that he brought from
 the village wasn't always good.
 
-351
+349
 00:23:21,020 --> 00:23:23,420
 But Heidi didn't give up hope.
 
-352
+350
 00:23:23,700 --> 00:23:27,641
 But we'll tell you about
 that in our next story.
 
-353
+351
 00:23:27,700 --> 00:23:35,360
-<i>Heidi, Heidi,
-your world is the mountains</i>
+<i>♪ Heidi, Heidi,
+your world is the mountains ♪</i>
+
+352
+00:23:35,400 --> 00:23:43,300
+<i>♪ Heidi, Heidi,
+for up here you are at home ♪</i>
+
+353
+00:23:43,500 --> 00:23:50,060
+<i>♪ Heidi, Heidi, come back home ♪</i>
 
 354
-00:23:35,400 --> 00:23:43,300
-<i>Heidi, Heidi,
-for up here you are at home</i>
-
-355
-00:23:43,500 --> 00:23:50,060
-<i>Heidi, Heidi, come back home</i>
-
-356
 00:23:50,100 --> 00:23:54,500
-<i>find your happiness,
-come back again</i>
+<i>♪ find your happiness,
+come back again ♪</i>
