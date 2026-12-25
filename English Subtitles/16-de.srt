@@ -1315,334 +1315,330 @@ Ich weiß nicht, ich weiß nicht,
 ich weiß nicht.
 
 308
-00:19:22,960 --> 00:19:24,320
+00:19:22,960 --> 00:19:24,784
 Vielleicht hat sie sogar Läuse.
 
 309
-00:19:23,900 --> 00:19:25,200
-Ja, Läuse.
+00:19:25,100 --> 00:19:27,660
+Ja, das kann gut sein,
+aber ich glaube es nicht.
 
 310
-00:19:26,160 --> 00:19:28,460
-Das kann gut sein, aber ich glaube es nicht.
-Mein Sohn, der hat sie heute
-
-311
-00:19:28,460 --> 00:19:30,600
-gesehen und gesagt,
+00:19:27,700 --> 00:19:30,600
+Mein Sohn, der hat sie heute gesehen und gesagt,
 sie wäre ein sehr hübsches Mädchen.
 
-312
+311
 00:19:30,620 --> 00:19:31,800
 Läuse hat er nicht gesehen.
 
-313
+312
 00:19:31,840 --> 00:19:34,480
 Umso wichtiger ist es,
 dass sie in die Schule geht.
 
-314
+313
 00:19:34,520 --> 00:19:38,880
 Ja, ja, ja, ja, aber der Alte
 will ja nicht auf uns hören.
 
-315
+314
 00:19:38,920 --> 00:19:41,020
 Mich hat er noch kein
 einziges Mal gegrüßt.
 
-316
+315
 00:19:41,060 --> 00:19:42,780
 Neulich habe ich ihm sogar zugewunken.
 
-317
+316
 00:19:42,820 --> 00:19:44,240
 Genau, das sieht ihm ähnlich.
 
-318
+317
 00:19:44,280 --> 00:19:47,339
 Er sieht durch einen durch,
 als wäre man Luft.
 
-319
+318
 00:20:01,600 --> 00:20:04,600
 Großvater, ich bin wieder da!
 
-320
+319
 00:20:04,690 --> 00:20:05,690
 Na endlich!
 
-321
+320
 00:20:07,860 --> 00:20:10,742
 Ich war unten in Dörfli
 und hab Schnucki besucht.
 
-322
+321
 00:20:10,940 --> 00:20:11,860
 Da bin ich.
 
-323
+322
 00:20:11,900 --> 00:20:12,640
 Du bist spät.
 
-324
+323
 00:20:12,660 --> 00:20:15,560
 Ich hab mir gerade den Mantel angezogen
 und wollte dich suchen gehen.
 
-325
+324
 00:20:15,600 --> 00:20:16,960
 Ich war doch bei Schnucki.
 
-326
+325
 00:20:17,000 --> 00:20:19,440
 Es geht ihr gut,
 und sie soll nicht mehr verkauft werden.
 
-327
+326
 00:20:19,480 --> 00:20:21,040
 Oh, das freut mich zu hören.
 
-328
+327
 00:20:21,080 --> 00:20:23,962
 Ja, und stell dir vor,
 sie gibt immer noch Milch.
 
-329
+328
 00:20:27,640 --> 00:20:28,900
 Das tut mir gut.
 
-330
+329
 00:20:28,940 --> 00:20:30,400
 Meine Hände sind eiskalt.
 
-331
+330
 00:20:30,400 --> 00:20:31,518
 Zeig mal den Brief.
 
-332
+331
 00:20:32,040 --> 00:20:34,088
 Unten im Dorf sagen sie,
 der Lehrer hat geschrieben,
 
-333
+332
 00:20:34,088 --> 00:20:36,794
 dass ich jetzt auch in
 die Schule kommen darf.
 
-334
+333
 00:20:38,000 --> 00:20:39,980
 Dann haben sie dich also
 darauf angesprochen.
 
-335
+334
 00:20:40,020 --> 00:20:41,460
 War das falsch?
 
-336
+335
 00:20:41,740 --> 00:20:43,916
 Warum bist du auf einmal so böse?
 
-337
+336
 00:20:46,680 --> 00:20:49,621
 Warum hast du mir nie etwas
 von der Schule gesagt?
 
-338
+337
 00:20:51,990 --> 00:20:54,108
 Weil ich es nicht für richtig halte.
 
-339
+338
 00:20:56,470 --> 00:20:58,090
 Warst du etwa nie in der Schule?
 
-340
+339
 00:20:58,130 --> 00:21:02,150
 Doch, das war ich, aber diese Schule ist
 unten im Dörfli, und das ist was anderes.
 
-341
+340
 00:21:02,190 --> 00:21:05,610
 Aber es gibt doch keine andere,
 und ich muss doch in die Schule gehen.
 
-342
+341
 00:21:05,650 --> 00:21:06,650
 Du nicht.
 
-343
+342
 00:21:07,710 --> 00:21:10,886
 Schluss jetzt,
 ich will nichts mehr davon hören.
 
-344
+343
 00:21:14,200 --> 00:21:15,200
 Warum denn?
 
-345
+344
 00:21:24,920 --> 00:21:27,626
 Es ist verlorene Zeit,
 in die Schule zu gehen.
 
-346
+345
 00:21:28,560 --> 00:21:29,814
 Da bringen sie den Kindern bei,
 
-347
+346
 00:21:29,814 --> 00:21:32,500
 wie man schreibt und liest,
 aber sie verderben sie auch.
 
-348
+347
 00:21:32,540 --> 00:21:35,027
 Die vergessen, euch Kindern beizubringen,
 dass es für den
 
-349
+348
 00:21:35,027 --> 00:21:38,040
 Menschen noch etwas Wichtigeres
 als Buchstaben und Zahlen gibt.
 
-350
+349
 00:21:38,080 --> 00:21:40,231
 Die schauen sich unsere Welt
 in Büchern an und wissen
 
-351
+350
 00:21:40,231 --> 00:21:42,920
 längst nicht mehr,
 wie schön sie eigentlich ist.
 
-352
+351
 00:21:42,960 --> 00:21:44,540
 Aber du weißt es noch.
 
-353
+352
 00:21:46,640 --> 00:21:47,640
 Ich weiß nicht.
 
-354
+353
 00:21:50,640 --> 00:21:52,580
 Dann bringst du mir eben das
 Schreiben und Lesen bei.
 
-355
+354
 00:21:52,620 --> 00:21:56,208
 Es reicht ja auch für uns beide,
 wenn du in der Schule warst.
 
-356
+355
 00:21:57,140 --> 00:22:00,980
 Ich mach uns jetzt was zu essen,
 du warst den ganzen Tag in der frischen Luft.
 
-357
+356
 00:22:01,020 --> 00:22:02,200
 Gut, ich hab Hunger.
 
-358
+357
 00:22:07,920 --> 00:22:10,524
 Als Heidi dann mit dem Großvater
 am Abendbrottisch saß,
 
-359
+358
 00:22:10,524 --> 00:22:13,680
 hatte sie den Plan,
 in die Schule zu gehen, längst vergessen.
 
-360
+359
 00:22:13,720 --> 00:22:17,620
 Sie erzählte ausführlich von dem,
 was sie erlebt hatte, von Schnucki, von der
 
-361
+360
 00:22:17,620 --> 00:22:20,640
 Milch, die Schnucki gab,
 und von der Schneeballschlacht natürlich.
 
-362
+361
 00:22:20,680 --> 00:22:24,800
 Sie ließ nichts aus in ihrem Bericht,
 auch nicht, dass sie von den Dorfjungen
 
-363
+362
 00:22:24,800 --> 00:22:28,360
 ausgelacht wurde und dass Peter
 das Alphabet nicht konnte.
 
-364
+363
 00:22:28,980 --> 00:22:31,900
 Sie erzählte von dem großen
 Schlitten und der Kuhglocke
 
-365
+364
 00:22:31,900 --> 00:22:35,253
 und behauptete,
 sie wären schneller als der Wind gewesen.
 
-366
+365
 00:22:44,530 --> 00:22:48,190
 Als der Schnee dann schmolz und es
 Frühling wurde, liefen Heidi und
 
-367
+366
 00:22:48,190 --> 00:22:52,072
 Josef wieder jeden Tag über die
 Wiesen und suchten neue Abenteuer.
 
-368
+367
 00:22:52,290 --> 00:22:56,970
 Und auf einem dieser Streifzüge
 erlebten die beiden eine Überraschung.
 
-369
+368
 00:22:59,130 --> 00:23:01,012
 Aufgepasst, der fliegt weit!
 
-370
+369
 00:23:03,670 --> 00:23:07,970
 Ein fremder Mann kam zu ihnen hochgestiegen,
 den Heidi zuvor noch nie gesehen hatte.
 
-371
+370
 00:23:08,010 --> 00:23:09,870
 Was wollte er hier oben?
 
-372
+371
 00:23:09,910 --> 00:23:13,070
 Er war freundlich zu ihr und
 sprach lange mit dem Großvater.
 
-373
+372
 00:23:13,110 --> 00:23:15,605
 Heidi durfte nicht dabei sein,
 als die beiden sich
 
-374
+373
 00:23:15,605 --> 00:23:18,428
 unterhielten,
 aber der Großvater war sehr ernst.
 
-375
+374
 00:23:18,550 --> 00:23:22,460
 Doch davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-376
+375
 00:23:22,500 --> 00:23:30,160
 <i>Heidi, Heidi,
 deine Welt sind die Berge</i>
 
-377
+376
 00:23:30,200 --> 00:23:38,100
 <i>Heidi, Heidi,
 denn hier oben bist du zu Haus</i>
 
-378
+377
 00:23:38,300 --> 00:23:44,860
 <i>Heidi, Heidi, komm doch heim</i>
 
-379
+378
 00:23:44,900 --> 00:23:49,300
 <i>find dein Glück,
 komm doch wieder zurück</i>

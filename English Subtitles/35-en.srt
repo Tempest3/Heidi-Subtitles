@@ -1189,11 +1189,11 @@ Oh, come now, you must be mistaken.
 I'm sure there was nobody there.
 
 288
-00:16:48,200 --> 00:16:49,900
+00:16:48,200 --> 00:16:49,910
 Yes, somebody was there again just now.
 
 289
-00:16:49,520 --> 00:16:50,720
+00:16:49,950 --> 00:16:51,009
 Is somebody there?
 
 290

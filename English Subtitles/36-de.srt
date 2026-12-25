@@ -170,7 +170,7 @@ Guten Morgen!
 Hast du endlich ausgeschlafen?
 
 43
-00:03:15,080 --> 00:03:16,520
+00:03:15,440 --> 00:03:16,520
 Du bist ein schöner Freund.
 
 44

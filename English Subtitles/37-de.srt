@@ -511,7 +511,7 @@ Doch, aber der Großvater ist mitgekommen.
 Er will wieder eure Hütte reparieren.
 
 120
-00:06:27,060 --> 00:06:28,300
+00:06:27,440 --> 00:06:28,440
 Der Almöhi.
 
 121

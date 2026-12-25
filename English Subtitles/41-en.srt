@@ -67,7 +67,7 @@
 <i>come back again</i>
 
 18
-00:01:27,900 --> 00:01:28,800
+00:01:27,900 --> 00:01:28,620
 Good morning.
 
 19
@@ -887,11 +887,11 @@ So what?
 Do you know why Clara didn't come?
 
 213
-00:11:10,750 --> 00:11:11,190
+00:11:10,750 --> 00:11:11,380
 Clara!
 
 214
-00:11:11,100 --> 00:11:13,830
+00:11:11,420 --> 00:11:13,830
 Can't you think of
 anything else but Clara?
 

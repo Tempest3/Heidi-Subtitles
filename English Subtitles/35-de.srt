@@ -1213,11 +1213,11 @@ Ach was, du musst dich getäuscht haben.
 Da war bestimmt niemand.
 
 288
-00:16:48,200 --> 00:16:49,900
+00:16:48,200 --> 00:16:49,910
 Doch, da war eben wieder jemand.
 
 289
-00:16:49,520 --> 00:16:50,720
+00:16:49,950 --> 00:16:51,009
 Ist da jemand?
 
 290

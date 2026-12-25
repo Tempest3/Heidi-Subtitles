@@ -90,8 +90,9 @@ ihre ganz persönlichen Freunde,
 und dann wartete sie ungeduldig auf Peter.
 
 23
-00:01:35,400 --> 00:01:36,800
-Peter, da geht's nicht!
+00:01:35,400 --> 00:01:38,400
+Peter, schneller!
+- Schneller geht's nicht!
 
 24
 00:01:44,280 --> 00:01:47,809
@@ -443,145 +444,146 @@ es ist alles vorbei.
 So schnell kann das in den Bergen gehen.
 
 106
-00:07:39,800 --> 00:07:42,035
+00:07:39,800 --> 00:07:41,460
 Du brauchst keine Angst mehr zu haben.
 
 107
+00:07:41,500 --> 00:07:42,900
+Meinst du wirklich?
+
+108
 00:07:48,280 --> 00:07:49,751
 Die Sonne scheint wieder.
 
-108
+109
 00:07:55,220 --> 00:07:56,220
 Schön!
 
-109
+110
 00:08:05,910 --> 00:08:09,498
 Wenn du mir das erzählt hättest,
 hätte ich es nicht geglaubt.
 
-110
+111
 00:08:15,000 --> 00:08:16,900
 Warte mal, ich höre was.
 
-111
+112
 00:08:17,420 --> 00:08:18,420
 Ich nicht.
 
-112
+113
 00:08:20,900 --> 00:08:22,800
 Ein kleiner Vogel.
 
-113
+114
 00:08:23,160 --> 00:08:24,560
 Ein Vogel?
 
-114
+115
 00:08:24,820 --> 00:08:27,940
 Ach, da drüben sitzt ja auch ein Vogel.
 
-115
+116
 00:08:37,900 --> 00:08:39,460
 Er kann nicht mehr fliegen.
 
-116
+117
 00:08:39,500 --> 00:08:41,290
 Peter, komm doch mal schnell her zu mir.
 
-117
+118
 00:08:41,330 --> 00:08:45,290
 Er ist krank. Armer kleiner Vogel.
 
-118
+119
 00:08:47,410 --> 00:08:52,116
 Vielleicht ist da oben irgendwo ein Nest,
 und er ist bei dem Sturm rausgefallen.
 
-119
+120
 00:08:53,080 --> 00:08:55,040
 Weißt du was,
 ich setze ihn einfach wieder rein.
 
-120
+121
 00:08:55,080 --> 00:08:57,600
 Nein, nein, nein,
 das kommt überhaupt nicht in Frage.
 
-121
+122
 00:08:57,640 --> 00:08:58,760
 Warum denn nicht?
 
-122
+123
 00:08:58,800 --> 00:09:00,760
 Weil irgendetwas mit
 seinem Flügel nicht in
 
-123
+124
 00:09:00,760 --> 00:09:03,231
 Ordnung ist und ich ihn erst pflegen muss.
 
-124
+125
 00:09:03,440 --> 00:09:05,280
 Wir geben ihn dem Großvater.
 
-125
+126
 00:09:05,320 --> 00:09:06,800
 Der wird sich bedanken.
 
-126
+127
 00:09:06,840 --> 00:09:07,840
 Warum nicht?
 
-127
+128
 00:09:08,400 --> 00:09:12,040
 Der hat genug mit seinen Ziegen.
 Wie soll er sich da noch um einen Vogel kümmern?
 
-128
+129
 00:09:12,080 --> 00:09:13,780
 Dann brüte ich ihn selbst aus.
 
-129
+130
 00:09:13,820 --> 00:09:15,500
 Er ist schon ausgebrütet.
 
-130
+131
 00:09:15,540 --> 00:09:18,422
 Dann werde ich ihn gesund
 pflegen und aufziehen.
 
-131
-00:09:19,340 --> 00:09:22,420
+132
+00:09:19,340 --> 00:09:22,460
 Der ist viel zu klein dazu,
 das schaffst du nie im Leben.
 
-132
-00:09:22,460 --> 00:09:25,040
+133
+00:09:22,500 --> 00:09:24,060
 Und ob! Doch!
 
-133
-00:09:23,400 --> 00:09:26,200
-Lass den Vogel hier! - Das lass ich nicht.
-
 134
+00:09:24,100 --> 00:09:26,600
+Lass den Vogel hier!
+- Das lass ich nicht.
+
+135
 00:09:29,590 --> 00:09:31,943
 Ich werde dir beweisen, dass ich's kann.
 
-135
+136
 00:09:32,930 --> 00:09:33,960
 Aber Heidi...
 
-136
+137
 00:09:34,000 --> 00:09:38,200
 Du kannst doch nicht
 alleine nach Hause gehen!
 
-137
+138
 00:09:40,200 --> 00:09:41,200
 Schnucki!
-
-138
-00:09:46,800 --> 00:09:48,200
-He!
 
 139
 00:10:07,200 --> 00:10:09,160
@@ -1137,7 +1139,7 @@ Sie wird ihm geschmeckt haben.
 Meinst du?
 
 269
-00:17:55,630 --> 00:17:58,689
+00:17:55,630 --> 00:17:58,983
 Warum soll er nicht mal
 Appetit auf Schnecken haben?
 

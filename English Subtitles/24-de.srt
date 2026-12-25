@@ -924,491 +924,488 @@ Ihr Vater hat Ihnen alle Spielsachen gekauft,
 die es gibt.
 
 214
-00:14:36,520 --> 00:14:37,820
+00:14:36,520 --> 00:14:37,960
 Er hat sogar das Kind geholt.
 
 215
-00:14:37,700 --> 00:14:38,300
+00:14:38,000 --> 00:14:40,280
 Aber...
+- Nein, die Katze muss aus dem Haus.
 
 216
-00:14:38,120 --> 00:14:40,120
-Nein, die Katze muss aus dem Haus.
-
-217
 00:14:40,320 --> 00:14:42,180
 Und nun keine Widerrede mehr.
 
-218
+217
 00:14:53,940 --> 00:14:55,869
 Tinette hat hoffentlich
 inzwischen meinen Auftrag
 
-219
+218
 00:14:55,869 --> 00:14:58,516
 befolgt und die Katze
 aus dem Haus geschafft.
 
-220
+219
 00:14:59,100 --> 00:14:59,780
 Klara!
 
-221
+220
 00:14:59,820 --> 00:15:01,702
 Du hältst dich da raus, ja?
 
-222
+221
 00:15:03,480 --> 00:15:04,480
 Verstanden?
 
-223
+222
 00:15:04,860 --> 00:15:07,331
 Haben Sie auch verstanden, Fräulein Klara?
 
-224
+223
 00:15:28,000 --> 00:15:30,000
 Hiergeblieben!
 
-225
+224
 00:15:30,900 --> 00:15:33,660
 Was stehst du da noch rum?
 Schaff endlich die Katze nach draußen!
 
-226
+225
 00:15:33,700 --> 00:15:35,406
 Oui, Madame! Sofort, Madame!
 
-227
+226
 00:15:35,710 --> 00:15:37,970
 Mau Mau! Geben Sie sie her! Mau Mau!
 
-228
+227
 00:15:38,010 --> 00:15:39,150
 Was für ein alberner Name!
 
-229
+228
 00:15:39,190 --> 00:15:40,563
 Wie oft soll ich denn noch sagen,
 
-230
+229
 00:15:40,563 --> 00:15:44,387
 dass du verschwinden und die Katze
 aus dem Haus schmeißen sollst?
 
-231
+230
 00:15:45,550 --> 00:15:46,550
 Mau Mau!
 
-232
+231
 00:15:47,600 --> 00:15:50,400
 Klara! Klara, hilf mir doch!
 
-233
+232
 00:15:58,600 --> 00:16:02,960
 Nein, ich will meine Katze.
 
-234
+233
 00:16:03,000 --> 00:16:06,176
 Du willst gar nichts, du bleibst drin.
 
-235
+234
 00:16:06,550 --> 00:16:10,668
 Und ich hol dich erst wieder raus,
 wenn du zur Vernunft gekommen bist.
 
-236
+235
 00:16:38,880 --> 00:16:40,360
 Fräulein Rottenmeier schickt mich,
 sie möchte,
 
-237
+236
 00:16:40,360 --> 00:16:43,184
 dass Sie Ihre Medizin nehmen,
 Fräulein Klara.
 
-238
+237
 00:16:45,940 --> 00:16:48,234
 Weint Heidi immer noch in ihrem Zimmer?
 
-239
+238
 00:16:48,280 --> 00:16:51,515
 Nein, sie hat sich beruhigt,
 man hört nichts mehr.
 
-240
+239
 00:17:00,600 --> 00:17:01,600
 Es wundert mich.
 
-241
+240
 00:17:01,920 --> 00:17:04,460
 Ich hätte nicht gedacht,
 dass sie sich beruhigt.
 
-242
+241
 00:17:04,500 --> 00:17:07,324
 Ich dachte,
 sie würde sich nicht mehr beruhigen.
 
-243
+242
 00:17:07,860 --> 00:17:08,860
 Ich auch.
 
-244
+243
 00:17:45,910 --> 00:17:46,850
 Auf Wiedersehen, Klara.
 
-245
+244
 00:17:46,890 --> 00:17:47,890
 Leb wohl.
 
-246
+245
 00:18:37,400 --> 00:18:40,100
 Wie finde ich den Weg zum Bahnhof?
 
-247
+246
 00:18:40,660 --> 00:18:42,020
 Was zahlst du mir,
 wenn ich dich hinbringe?
 
-248
+247
 00:18:42,060 --> 00:18:43,440
 Ich hab kein Geld.
 
-249
+248
 00:18:43,480 --> 00:18:44,940
 Dann frag doch Klara.
 
-250
+249
 00:18:46,500 --> 00:18:48,853
 Dahin gehe ich nie wieder, nie mehr.
 
-251
+250
 00:18:49,160 --> 00:18:50,748
 Ich will wieder nach Hause.
 
-252
+251
 00:18:53,330 --> 00:18:54,490
 Und da willst du mit dem Zug hinfahren?
 
-253
+252
 00:18:54,530 --> 00:18:56,710
 Ich denke, du hast kein Geld?
 
-254
+253
 00:19:04,000 --> 00:19:07,150
 Warum läufst denn du überhaupt
 aus dem reichen Haus weg?
 
-255
+254
 00:19:07,190 --> 00:19:09,050
 Da hast du doch bestimmt alles,
 was du brauchst.
 
-256
+255
 00:19:09,090 --> 00:19:10,570
 Kennst du das Kätzchen?
 
-257
+256
 00:19:10,770 --> 00:19:12,410
 Sie haben's weggejagt.
 
-258
+257
 00:19:12,450 --> 00:19:13,990
 Und jetzt läufst du auch weg.
 
-259
+258
 00:19:14,030 --> 00:19:15,030
 Ach so.
 
-260
+259
 00:19:15,910 --> 00:19:17,322
 Hast du sie gern gehabt?
 
-261
+260
 00:19:22,950 --> 00:19:25,538
 Nimm die mit, ich leihe sie dir.
 
-262
+261
 00:19:26,740 --> 00:19:29,328
 Keine Angst, du musst nichts bezahlen.
 
-263
+262
 00:19:44,400 --> 00:19:47,800
 Johann? Halt!
 
-264
+263
 00:19:48,000 --> 00:19:51,800
 Johann! Anhalten!
 
-265
+264
 00:19:56,000 --> 00:20:02,300
 Du unmögliches Geschöpf,
 was hast du hier auf der Straße zu suchen?
 
-266
+265
 00:20:03,290 --> 00:20:03,970
 So, komm!
 
-267
+266
 00:20:04,010 --> 00:20:05,834
 Nein, ich will nicht mitkommen!
 
-268
+267
 00:20:09,390 --> 00:20:11,214
 Du ungezogenes Kind, steig ein!
 
-269
+268
 00:20:11,300 --> 00:20:13,200
 Ich möchte nach Hause.
 
-270
+269
 00:20:14,580 --> 00:20:15,815
 Meine Brötchen, nein!
 
-271
+270
 00:20:18,600 --> 00:20:20,240
 Wo sind die Brötchen?
 
-272
+271
 00:20:20,280 --> 00:20:22,320
 Jetzt sind sie alle verloren.
 
-273
+272
 00:20:49,680 --> 00:20:51,755
 Fräulein Rottenmeier,
 es ist etwas Entsetzliches,
 
-274
+273
 00:20:51,755 --> 00:20:55,160
 es ist etwas Unglaubliches,
 es ist etwas ganz Fürchterliches.
 
-275
+274
 00:20:55,200 --> 00:20:57,980
 Adelheid, stell dir vor,
 sie war mitten in der Stadt.
 
-276
+275
 00:20:58,020 --> 00:20:59,880
 Das ist für mich schon
 nicht mehr zu ertragen.
 
-277
+276
 00:20:59,920 --> 00:21:00,380
 Entsetzlich.
 
-278
+277
 00:21:00,420 --> 00:21:01,300
 Ja.
 
-279
+278
 00:21:01,340 --> 00:21:02,988
 Was da alles hätte passieren können,
 
-280
+279
 00:21:02,988 --> 00:21:05,500
 sie kennt sich doch überhaupt
 nicht aus in der Stadt.
 
-281
+280
 00:21:05,540 --> 00:21:07,620
 Immerhin bin ich für sie verantwortlich.
 
-282
+281
 00:21:07,660 --> 00:21:08,840
 Guten Tag, Heidi.
 
-283
+282
 00:21:09,420 --> 00:21:12,660
 Kopf hoch, kleines Mädchen,
 wir haben uns alle große Sorgen gemacht.
 
-284
+283
 00:21:12,700 --> 00:21:14,340
 Ganz besonders Fräulein Klara.
 
-285
+284
 00:21:14,380 --> 00:21:17,130
 Sie will überhaupt nicht
 mehr aufhören zu weinen.
 
-286
+285
 00:21:17,170 --> 00:21:19,990
 Ich muss dir noch was wegen Mau Mau sagen.
 
-287
+286
 00:21:20,030 --> 00:21:24,736
 Tinette hat sie mir gegeben,
 und ich habe sie meinem Bruder nach Hause gebracht.
 
-288
+287
 00:21:25,610 --> 00:21:27,230
 Da geht es ihr sehr gut.
 
-289
+288
 00:21:27,270 --> 00:21:28,690
 Mein Bruder hat auch zwei Kinder.
 
-290
+289
 00:21:28,730 --> 00:21:30,370
 Die spielen mit ihr den ganzen Tag.
 
-291
+290
 00:21:30,410 --> 00:21:33,763
 Mein Bruder hat einen Garten,
 da kann sie draußen laufen.
 
-292
+291
 00:21:33,930 --> 00:21:36,390
 Heidi, da geht es ihr gut.
 
-293
+292
 00:21:36,430 --> 00:21:37,489
 Glaub's mir ruhig.
 
-294
+293
 00:21:38,310 --> 00:21:39,290
 Ja.
 
-295
+294
 00:21:39,330 --> 00:21:41,250
 Na, etwas beruhigter?
 
-296
+295
 00:21:41,290 --> 00:21:43,720
 Wenigstens haben wir sie
 nicht auf die Straße gejagt.
 
-297
+296
 00:21:43,760 --> 00:21:46,289
 Wir gehen jetzt zu Klara,
 die wartet schon.
 
-298
+297
 00:21:58,400 --> 00:22:02,400
 Heidi, ist Heidi wieder
 nach Hause gekommen?
 
-299
+298
 00:22:02,600 --> 00:22:04,260
 Heidi, oh Heidi.
 
-300
+299
 00:22:04,300 --> 00:22:06,660
 Ich bin so froh, dass du da bist.
 
-301
+300
 00:22:09,310 --> 00:22:11,230
 Lauf bitte nie mehr heimlich weg.
 
-302
+301
 00:22:11,270 --> 00:22:15,211
 Ich habe solche Angst gehabt,
 wenn du dich jetzt verlaufen hättest.
 
-303
+302
 00:22:16,630 --> 00:22:19,770
 Bitte, Heidi, versprich mir,
 dass du nie wieder wegläufst, ja?
 
-304
+303
 00:22:19,770 --> 00:22:20,770
 Bitte.
 
-305
+304
 00:22:25,490 --> 00:22:28,372
 Ich könnte ja gar nicht,
 auch wenn ich es wollte.
 
-306
+305
 00:22:29,400 --> 00:22:31,100
 Aber Heidi...
 
-307
+306
 00:22:38,100 --> 00:22:40,680
 Das war kein schöner Tag
 für die beiden Mädchen.
 
-308
+307
 00:22:40,720 --> 00:22:44,308
 Wie sollten sie aber auch Fräulein
 Rottenmeier begreifen, die sich einbildete,
 
-309
+308
 00:22:44,308 --> 00:22:48,200
 so viel von Kindern zu verstehen,
 und doch so wenig von ihnen verstand.
 
-310
+309
 00:22:48,240 --> 00:22:51,640
 Noch hatte Heidi die Hoffnung nicht aufgegeben,
 ihren Traum wahrzumachen.
 
-311
+310
 00:22:51,680 --> 00:22:54,793
 Noch glaubte sie fest daran,
 dass sie eines Tages der Großmutter
 
-312
+311
 00:22:54,793 --> 00:22:58,340
 und Brigitte einen ganzen Korb voll
 weißer Brötchen bringen könnte.
 
-313
+312
 00:22:58,380 --> 00:23:01,067
 Heidi konnte quietschen vor
 Vergnügen bei der Vorstellung,
 
-314
+313
 00:23:01,067 --> 00:23:03,920
 wie sie Fräulein Rottenmeier
 eines Tages überlisten würde.
 
-315
+314
 00:23:03,960 --> 00:23:07,116
 Sie träumte davon, mitten in der
 Nacht an Tinette vorbei aus dem Haus
 
-316
+315
 00:23:07,116 --> 00:23:10,998
 zu schleichen und auf einem großen
 Steinbock nach Hause zu reiten.
 
-317
+316
 00:23:11,380 --> 00:23:14,339
 Aber bis dieser Traum auch nur in
 etwa in Erfüllung gehen konnte,
 
-318
+317
 00:23:14,339 --> 00:23:16,700
 hatte Heidi noch viele
 Schwierigkeiten zu erleben.
 
-319
+318
 00:23:16,740 --> 00:23:20,780
 So fand zum Beispiel Fräulein Rottenmeier
 eines Tages die weißen Brötchen.
 
-320
+319
 00:23:20,820 --> 00:23:24,761
 Aber davon wollen wir euch in unserer
 nächsten Geschichte erzählen.
 
-321
+320
 00:23:26,000 --> 00:23:33,660
 <i>Heidi, Heidi,
 deine Welt sind die Berge</i>
 
-322
+321
 00:23:33,700 --> 00:23:41,600
 <i>Heidi, Heidi,
 denn hier oben bist du zu Haus</i>
 
-323
+322
 00:23:41,800 --> 00:23:48,360
 <i>Heidi, Heidi, komm doch heim</i>
 
-324
+323
 00:23:48,400 --> 00:23:52,800
 <i>find dein Glück,
 komm doch wieder zurück</i>

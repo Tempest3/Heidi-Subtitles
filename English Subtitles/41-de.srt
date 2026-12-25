@@ -67,7 +67,7 @@
 <i>komm doch wieder zurück</i>
 
 18
-00:01:27,900 --> 00:01:28,800
+00:01:27,900 --> 00:01:28,620
 Guten Morgen.
 
 19
@@ -905,11 +905,11 @@ Weißt du,
 warum die Klara nicht gekommen ist?
 
 213
-00:11:10,750 --> 00:11:11,190
+00:11:10,750 --> 00:11:11,380
 Klara!
 
 214
-00:11:11,100 --> 00:11:13,830
+00:11:11,420 --> 00:11:13,830
 Kannst du eigentlich an nichts
 anderes denken als an die Klara?
 

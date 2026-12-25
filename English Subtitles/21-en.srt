@@ -917,11 +917,11 @@ But please not with that
 disgusting hat on your head.
 
 215
-00:11:54,000 --> 00:11:54,900
+00:11:54,000 --> 00:11:54,720
 No!
 
 216
-00:11:54,290 --> 00:11:58,410
+00:11:54,760 --> 00:11:58,410
 Who knows, this hat might even have
 been lying in the goat stable.
 
@@ -1245,8 +1245,8 @@ Nobody can catch up with them anymore.
 
 292
 00:19:30,390 --> 00:19:33,390
-Not a mouse left in sight,
-Madame. - Are you sure?
+Not a mouse left in sight, Madame.
+- Are you sure?
 
 293
 00:19:33,500 --> 00:19:34,960

@@ -645,11 +645,11 @@ stimmt nicht.
 Sie kann die Heidi nur nicht ausstehen.
 
 148
-00:08:17,000 --> 00:08:17,900
+00:08:17,000 --> 00:08:18,100
 So.
 
 149
-00:08:17,070 --> 00:08:21,350
+00:08:18,300 --> 00:08:21,350
 Heidi ist es nur nicht gewohnt,
 in einem Haus und in einer Stadt zu leben.
 

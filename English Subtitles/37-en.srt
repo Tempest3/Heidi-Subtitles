@@ -500,7 +500,7 @@ Yes, but Grandfather came along.
 He wants to repair your hut again.
 
 120
-00:06:27,060 --> 00:06:28,300
+00:06:27,440 --> 00:06:28,440
 The Alm-Öhi.
 
 121

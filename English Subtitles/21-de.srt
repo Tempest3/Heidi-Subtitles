@@ -935,11 +935,11 @@ Aber bitte nicht mit diesem
 ekelhaften Hut auf dem Kopf.
 
 215
-00:11:54,000 --> 00:11:54,900
+00:11:54,000 --> 00:11:54,720
 Nein!
 
 216
-00:11:54,290 --> 00:11:58,410
+00:11:54,760 --> 00:11:58,410
 Wer weiß denn, ob dieser Hut nicht
 sogar schon im Ziegenstall gelegen hat.
 
@@ -1272,8 +1272,8 @@ Die holt keiner mehr ein.
 
 292
 00:19:30,390 --> 00:19:33,390
-Keine Maus mehr zu sehen,
-Madame. - Bist du sicher?
+Keine Maus mehr zu sehen, Madame.
+- Bist du sicher?
 
 293
 00:19:33,500 --> 00:19:34,960

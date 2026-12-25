@@ -986,7 +986,7 @@ I don't care, but I want my rolls back.
 Heidi, stay here. There's no point.
 
 232
-00:14:46,940 --> 00:14:49,740
+00:14:47,340 --> 00:14:49,740
 Those rolls haven't been
 fit to eat for a long time.
 

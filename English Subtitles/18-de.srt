@@ -1175,11 +1175,11 @@ Sie ist so gemein!
 Dete hat sie mit nach Frankfurt genommen!
 
 263
-00:14:01,900 --> 00:14:02,700
+00:14:01,900 --> 00:14:02,740
 Nein!
 
 264
-00:14:02,660 --> 00:14:04,400
+00:14:02,780 --> 00:14:04,400
 Doch, ich hab's ja gesehen.
 
 265
@@ -1559,12 +1559,12 @@ Wenn wir uns nicht beeilen,
 bin ich nie heute Abend zurück.
 
 352
-00:22:04,000 --> 00:22:06,000
+00:22:04,000 --> 00:22:06,010
 Ich kann mit dem langen
 Rock nicht schneller.
 
 353
-00:22:05,550 --> 00:22:07,670
+00:22:06,050 --> 00:22:07,670
 Ich bin schon dreimal gestolpert.
 
 354

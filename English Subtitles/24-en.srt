@@ -912,485 +912,482 @@ Your father's bought
 you every toy there is.
 
 214
-00:14:36,520 --> 00:14:37,820
+00:14:36,520 --> 00:14:37,960
 He even sent for the child.
 
 215
-00:14:37,700 --> 00:14:38,300
+00:14:38,000 --> 00:14:40,280
 But...
+- No, the cat must leave the house.
 
 216
-00:14:38,120 --> 00:14:40,120
-No, the cat must leave the house.
-
-217
 00:14:40,320 --> 00:14:42,180
 And now, no more back talk.
 
-218
+217
 00:14:53,940 --> 00:14:55,869
 I hope that Tinette has
 carried out my orders
 
-219
+218
 00:14:55,869 --> 00:14:58,516
 by now and gotten the
 cat out of the house.
 
-220
+219
 00:14:59,100 --> 00:14:59,780
 Clara!
 
-221
+220
 00:14:59,820 --> 00:15:01,702
 You stay out of this, all right?
 
-222
+221
 00:15:03,480 --> 00:15:04,480
 Understood?
 
-223
+222
 00:15:04,860 --> 00:15:07,331
 Did you understand too, Miss Clara?
 
-224
+223
 00:15:28,000 --> 00:15:30,000
 You stay here!
 
-225
+224
 00:15:30,900 --> 00:15:33,660
 Why are you still standing there?
 Get that cat outside!
 
-226
+225
 00:15:33,700 --> 00:15:35,406
 Oui, Madame! At once, Madame!
 
-227
+226
 00:15:35,710 --> 00:15:37,970
 Mau Mau! Give her to me! Mau Mau!
 
-228
+227
 00:15:38,010 --> 00:15:39,150
 What a silly name!
 
-229
+228
 00:15:39,190 --> 00:15:40,563
 How many more times do I have to tell you
 
-230
+229
 00:15:40,563 --> 00:15:44,387
 to go and throw that cat out of the house?
 
-231
+230
 00:15:45,550 --> 00:15:46,550
 Mau Mau!
 
-232
+231
 00:15:47,600 --> 00:15:50,400
 Clara! Clara, help me!
 
-233
+232
 00:15:58,600 --> 00:16:02,960
 No, I want my cat.
 
-234
+233
 00:16:03,000 --> 00:16:06,176
 What you want doesn't matter.
 You're staying in there.
 
-235
+234
 00:16:06,550 --> 00:16:10,668
 And I won't let you out until
 you've come to your senses.
 
-236
+235
 00:16:38,880 --> 00:16:40,360
 Miss Rottenmeier sent me.
 
-237
+236
 00:16:40,360 --> 00:16:43,184
 She wants you to take your medicine,
 Miss Clara.
 
-238
+237
 00:16:45,940 --> 00:16:48,234
 Is Heidi still crying in her room?
 
-239
+238
 00:16:48,280 --> 00:16:51,515
 No, she's calmed down.
 You can't hear anything anymore.
 
-240
+239
 00:17:00,600 --> 00:17:01,600
 I'm surprised.
 
-241
+240
 00:17:01,920 --> 00:17:04,460
 I wouldn't have expected her to calm down.
 
-242
+241
 00:17:04,500 --> 00:17:07,324
 I thought she'd never calm down.
 
-243
+242
 00:17:07,860 --> 00:17:08,860
 Me, too.
 
-244
+243
 00:17:45,910 --> 00:17:46,850
 Goodbye, Clara.
 
-245
+244
 00:17:46,890 --> 00:17:47,890
 Farewell.
 
-246
+245
 00:18:37,400 --> 00:18:40,100
 How do I find the way
 to the train station?
 
-247
+246
 00:18:40,660 --> 00:18:42,020
 What will you pay me if I take you there?
 
-248
+247
 00:18:42,060 --> 00:18:43,440
 I have no money.
 
-249
+248
 00:18:43,480 --> 00:18:44,940
 Then ask Clara.
 
-250
+249
 00:18:46,500 --> 00:18:48,853
 I'm never going back there, never again.
 
-251
+250
 00:18:49,160 --> 00:18:50,748
 I want to go back home.
 
-252
+251
 00:18:53,330 --> 00:18:54,490
 And you want to go there by train?
 
-253
+252
 00:18:54,530 --> 00:18:56,710
 I thought you had no money.
 
-254
+253
 00:19:04,000 --> 00:19:07,150
 Why are you running away from
 that rich house, anyway?
 
-255
+254
 00:19:07,190 --> 00:19:09,050
 I'm sure you have everything
 that you need there.
 
-256
+255
 00:19:09,090 --> 00:19:10,570
 You know the kitten?
 
-257
+256
 00:19:10,770 --> 00:19:12,410
 They chased it away.
 
-258
+257
 00:19:12,450 --> 00:19:13,990
 And now you're running away, too.
 
-259
+258
 00:19:14,030 --> 00:19:15,030
 I see.
 
-260
+259
 00:19:15,910 --> 00:19:17,322
 Were you fond of her?
 
-261
+260
 00:19:22,950 --> 00:19:25,538
 Take this one with you,
 I'll lend it to you.
 
-262
+261
 00:19:26,740 --> 00:19:29,328
 Don't worry,
 you don't have to pay anything.
 
-263
+262
 00:19:44,400 --> 00:19:47,800
 Johann? Stop!
 
-264
+263
 00:19:48,000 --> 00:19:51,800
 Johann! Stop!
 
-265
+264
 00:19:56,000 --> 00:20:02,300
 You impossible creature,
 what are you doing out here in the street?
 
-266
+265
 00:20:03,290 --> 00:20:03,970
 Now come along!
 
-267
+266
 00:20:04,010 --> 00:20:05,834
 No, I don't want to come along!
 
-268
+267
 00:20:09,390 --> 00:20:11,214
 You naughty child, get in!
 
-269
+268
 00:20:11,300 --> 00:20:13,200
 I want to go home.
 
-270
+269
 00:20:14,580 --> 00:20:15,815
 My rolls, no!
 
-271
+270
 00:20:18,600 --> 00:20:20,240
 Where are the rolls?
 
-272
+271
 00:20:20,280 --> 00:20:22,320
 Now they're all lost.
 
-273
+272
 00:20:49,680 --> 00:20:51,755
 Miss Rottenmeier,
 it's something appalling,
 
-274
+273
 00:20:51,755 --> 00:20:55,160
 it's something unbelievable,
 it's something quite terrible.
 
-275
+274
 00:20:55,200 --> 00:20:57,980
 Adelheid, just imagine,
 she was in the middle of the city.
 
-276
+275
 00:20:58,020 --> 00:20:59,880
 It's more than I can bear.
 
-277
+276
 00:20:59,920 --> 00:21:00,380
 Appalling.
 
-278
+277
 00:21:00,420 --> 00:21:01,300
 Yes.
 
-279
+278
 00:21:01,340 --> 00:21:02,988
 The things that could have happened!
 
-280
+279
 00:21:02,988 --> 00:21:05,500
 She doesn't know her way
 around the city at all.
 
-281
+280
 00:21:05,540 --> 00:21:07,620
 After all, I'm responsible for her.
 
-282
+281
 00:21:07,660 --> 00:21:08,840
 Hello, Heidi.
 
-283
+282
 00:21:09,420 --> 00:21:12,660
 Chin up, little girl,
 we were all very worried.
 
-284
+283
 00:21:12,700 --> 00:21:14,340
 Especially Miss Clara.
 
-285
+284
 00:21:14,380 --> 00:21:17,130
 She just won't stop crying.
 
-286
+285
 00:21:17,170 --> 00:21:19,990
 There's something I have
 to tell you about Mau Mau.
 
-287
+286
 00:21:20,030 --> 00:21:24,736
 Tinette gave her to me,
 and I took her to my brother's home.
 
-288
+287
 00:21:25,610 --> 00:21:27,230
 She's doing very well there.
 
-289
+288
 00:21:27,270 --> 00:21:28,690
 My brother has two children, too.
 
-290
+289
 00:21:28,730 --> 00:21:30,370
 They play with her all day long.
 
-291
+290
 00:21:30,410 --> 00:21:33,763
 My brother has a garden,
 so she can run around outside.
 
-292
+291
 00:21:33,930 --> 00:21:36,390
 Heidi, she's fine there.
 
-293
+292
 00:21:36,430 --> 00:21:37,489
 Believe me.
 
-294
+293
 00:21:38,310 --> 00:21:39,290
 Yes.
 
-295
+294
 00:21:39,330 --> 00:21:41,250
 Well, feeling a little better?
 
-296
+295
 00:21:41,290 --> 00:21:43,720
 At least we didn't chase
 her out into the street.
 
-297
+296
 00:21:43,760 --> 00:21:46,289
 We'll go to Clara now. She's waiting.
 
-298
+297
 00:21:58,400 --> 00:22:02,400
 Heidi, has Heidi come back home?
 
-299
+298
 00:22:02,600 --> 00:22:04,260
 Heidi, oh Heidi.
 
-300
+299
 00:22:04,300 --> 00:22:06,660
 I'm so glad you're here.
 
-301
+300
 00:22:09,310 --> 00:22:11,230
 Please don't ever sneak
 off like that again.
 
-302
+301
 00:22:11,270 --> 00:22:15,211
 I was so afraid you
 might have gotten lost.
 
-303
+302
 00:22:16,630 --> 00:22:19,770
 Please, Heidi, promise me that you'll
 never run away again, all right?
 
-304
+303
 00:22:19,770 --> 00:22:20,770
 Please.
 
-305
+304
 00:22:25,490 --> 00:22:28,372
 I couldn't, even if I wanted to.
 
-306
+305
 00:22:29,400 --> 00:22:31,100
 But Heidi...
 
-307
+306
 00:22:38,100 --> 00:22:40,680
 That wasn't a good day for the two girls.
 
-308
+307
 00:22:40,720 --> 00:22:44,308
 But how could they understand Miss
 Rottenmeier, who fancied that she
 
-309
+308
 00:22:44,308 --> 00:22:48,200
 knew so much about children,
 and yet understood so little of them?
 
-310
+309
 00:22:48,240 --> 00:22:51,640
 Heidi hadn't yet given up hope
 of making her dream come true.
 
-311
+310
 00:22:51,680 --> 00:22:54,793
 She still firmly believed that
 one day she'd be able to bring
 
-312
+311
 00:22:54,793 --> 00:22:58,340
 Grandmother and Brigitte a whole
 basket full of white rolls.
 
-313
+312
 00:22:58,380 --> 00:23:01,067
 Heidi could have squealed
 with delight when she
 
-314
+313
 00:23:01,067 --> 00:23:03,920
 pictured how she'd outwit
 Miss Rottenmeier one day.
 
-315
+314
 00:23:03,960 --> 00:23:07,116
 She dreamed of sneaking past
 Tinette out of the house in
 
-316
+315
 00:23:07,116 --> 00:23:10,998
 the middle of the night and
 riding home on a big ibex.
 
-317
+316
 00:23:11,380 --> 00:23:14,339
 But before that dream could
 even come close to coming true,
 
-318
+317
 00:23:14,339 --> 00:23:16,700
 Heidi still had many difficulties to face.
 
-319
+318
 00:23:16,740 --> 00:23:20,780
 One day, for example,
 Miss Rottenmeier found the white rolls.
 
-320
+319
 00:23:20,820 --> 00:23:24,761
 But we'll tell you about
 that in our next story.
 
-321
+320
 00:23:26,000 --> 00:23:33,660
 <i>Heidi, Heidi,
 your world is the mountains</i>
 
-322
+321
 00:23:33,700 --> 00:23:41,600
 <i>Heidi, Heidi,
 for up here you are at home</i>
 
-323
+322
 00:23:41,800 --> 00:23:48,360
 <i>Heidi, Heidi, come back home</i>
 
-324
+323
 00:23:48,400 --> 00:23:52,800
 <i>find your happiness,
 come back again</i>

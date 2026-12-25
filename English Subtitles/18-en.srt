@@ -1150,11 +1150,11 @@ She's so mean!
 Dete's taken her to Frankfurt!
 
 263
-00:14:01,900 --> 00:14:02,700
+00:14:01,900 --> 00:14:02,740
 No!
 
 264
-00:14:02,660 --> 00:14:04,400
+00:14:02,780 --> 00:14:04,400
 Yes, I saw it.
 
 265
@@ -1526,11 +1526,11 @@ If we don't hurry,
 I'll never be back tonight.
 
 352
-00:22:04,000 --> 00:22:06,000
+00:22:04,000 --> 00:22:06,010
 I can't go any faster in this long skirt.
 
 353
-00:22:05,550 --> 00:22:07,670
+00:22:06,050 --> 00:22:07,670
 I've already tripped three times.
 
 354

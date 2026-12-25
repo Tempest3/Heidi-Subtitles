@@ -170,7 +170,7 @@ Good morning!
 Did you finally get enough sleep?
 
 43
-00:03:15,080 --> 00:03:16,520
+00:03:15,440 --> 00:03:16,520
 You're a fine friend.
 
 44

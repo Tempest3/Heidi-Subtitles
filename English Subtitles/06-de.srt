@@ -340,24 +340,24 @@ Ich werde es schon lernen.
 Das kann doch nur am Eimer liegen.
 
 81
-00:05:57,300 --> 00:05:59,050
+00:05:57,300 --> 00:05:59,500
 Ich will es schaffen.
 
 82
-00:05:59,090 --> 00:06:00,384
+00:06:01,100 --> 00:06:03,100
 Oh, ich hab's gekonnt!
 
 83
-00:06:02,800 --> 00:06:03,660
+00:06:04,300 --> 00:06:05,300
+Aua!
+
+84
+00:06:05,400 --> 00:06:08,341
 Kannst du nicht ruhig stehen,
 wenn ich dich melke?
 
-84
-00:06:03,400 --> 00:06:04,800
-Aua!
-
 85
-00:06:06,130 --> 00:06:09,189
+00:06:10,600 --> 00:06:12,840
 Warum schiebst du sie denn
 vom Eimer weg, Bärli?
 
@@ -590,12 +590,12 @@ Jetzt wirst du was erleben.
 Da gibt's überhaupt nichts zu lachen!
 
 139
-00:09:37,880 --> 00:09:39,980
+00:09:37,880 --> 00:09:40,060
 Wenn ich nicht pfeifen kann,
 dann treibe ich sie eben her.
 
 140
-00:09:39,800 --> 00:09:43,000
+00:09:40,100 --> 00:09:43,000
 Kommt her. Alle mal herhören!
 
 141
@@ -641,16 +641,16 @@ Keine Sorge, ich weiß schon,
 was ich tun muss.
 
 151
-00:10:18,000 --> 00:10:20,660
+00:10:18,000 --> 00:10:20,400
 Mir ist eingefallen,
 wie ich sie behandeln muss.
 
 152
-00:10:20,700 --> 00:10:22,400
+00:10:20,400 --> 00:10:22,400
 Auf den Einfall bin ich gespannt.
 
 153
-00:10:21,950 --> 00:10:24,330
+00:10:22,500 --> 00:10:24,400
 Ich zähle sie einfach durch!
 
 154

@@ -1013,7 +1013,7 @@ Heidi, bleib hier.
 Das hat doch keinen Zweck.
 
 232
-00:14:46,940 --> 00:14:49,740
+00:14:47,340 --> 00:14:49,740
 Die Brötchen kannst du doch
 schon lange nicht mehr essen.
 
