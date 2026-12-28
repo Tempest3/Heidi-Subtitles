@@ -60,11 +60,11 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:32,200 --> 00:01:42,600
+00:01:32,200 --> 00:01:41,960
 One, two, one, two, one, two, one.
 
 17
-00:01:43,700 --> 00:01:44,280
+00:01:42,000 --> 00:01:44,280
 Just a tiny little bit more.
 
 18
@@ -147,7 +147,7 @@ I'd have told everybody long ago.
 Well, you're a blabbermouth.
 
 36
-00:02:33,100 --> 00:02:34,800
+00:02:31,880 --> 00:02:34,800
 Haha, me, a blabbermouth?
 Don't make me laugh.
 
@@ -356,7 +356,7 @@ I hope so,
 I do hope you're right, Brigitte.
 
 84
-00:05:02,600 --> 00:05:06,200
+00:05:03,660 --> 00:05:06,000
 A warm welcome! Hello!
 
 85
@@ -488,7 +488,7 @@ My father came along.
 Hello.
 
 116
-00:06:17,500 --> 00:06:20,260
+00:06:18,640 --> 00:06:20,260
 Do you think we should do it now?
 
 117
@@ -673,11 +673,11 @@ I'm afraid, Brigitte,
 I'm afraid that they'll take Heidi with them.
 
 159
-00:08:33,130 --> 00:08:34,660
+00:08:33,130 --> 00:08:35,071
 Ask her, she's running toward us.
 
 160
-00:08:34,700 --> 00:08:38,160
+00:08:35,380 --> 00:08:38,160
 I'll be right back. Hello, Grandmother.
 
 161
@@ -1159,11 +1159,11 @@ I don't like reading.
 Goodbye.
 
 275
-00:15:22,400 --> 00:15:23,760
+00:15:22,400 --> 00:15:23,900
 Goodbye.
 
 276
-00:15:23,800 --> 00:15:27,800
+00:15:25,060 --> 00:15:27,707
 Don't forget to write. Goodbye.
 
 277
@@ -1179,11 +1179,11 @@ I'll come back next year!
 Farewell, Clara! Goodbye!
 
 280
-00:15:44,800 --> 00:15:48,200
+00:15:44,800 --> 00:15:47,760
 Farewell, Heidi! Goodbye, Peter!
 
 281
-00:15:48,600 --> 00:15:50,800
+00:15:47,800 --> 00:15:50,000
 Goodbye, Clara!
 
 282
@@ -1267,7 +1267,7 @@ You're not against it anymore?
 Not at all.
 
 300
-00:18:34,200 --> 00:18:37,400
+00:18:35,400 --> 00:18:37,300
 What do you see out there?
 
 301
@@ -1348,11 +1348,11 @@ Hello, train, bring us Clara!
 Hello, train, bring us Clara!
 
 320
-00:20:30,600 --> 00:20:32,800
+00:20:31,800 --> 00:20:33,400
 Clara!
 
 321
-00:21:14,800 --> 00:21:17,760
+00:21:15,980 --> 00:21:17,760
 The time hadn't come yet.
 
 322

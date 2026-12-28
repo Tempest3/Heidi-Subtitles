@@ -704,7 +704,7 @@ Ich flehe Sie an.
 Herein.
 
 164
-00:07:54,000 --> 00:07:55,260
+00:07:54,600 --> 00:07:55,260
 Ach, Großmutter.
 
 165
@@ -786,7 +786,7 @@ Schön, dass du da bist.
 Lass dich umarmen, mein Kind.
 
 184
-00:08:42,000 --> 00:08:46,200
+00:08:43,860 --> 00:08:46,400
 Wo ist denn das kleine
 Mädchen aus der Schweiz?
 
@@ -1405,7 +1405,7 @@ Wartet nur mal ab.
 Das hier scheint etwas verstimmt zu sein.
 
 326
-00:16:51,800 --> 00:16:54,100
+00:16:52,580 --> 00:16:54,110
 Oh, die Tonleiter!
 
 327
@@ -1452,7 +1452,7 @@ Eins, zwei...
 Schön!
 
 337
-00:17:53,900 --> 00:17:55,800
+00:17:54,880 --> 00:17:56,500
 Gut.
 
 338

@@ -169,11 +169,11 @@ Bitte?
 Anna, Apfel, Abend, Annemarie,
 
 41
-00:02:36,000 --> 00:02:43,200
+00:02:37,660 --> 00:02:45,420
 Affe, acht, Adler, allerlei,
 
 42
-00:02:44,000 --> 00:02:50,800
+00:02:45,460 --> 00:02:48,500
 Angst, Amsel,
 
 43
@@ -568,7 +568,7 @@ wirklich zum ersten Mal?
 Eins, zwei, drei!
 
 133
-00:07:12,800 --> 00:07:16,900
+00:07:14,040 --> 00:07:16,840
 Hurra! Gewonnen, gewonnen, gewonnen!
 
 134
@@ -581,11 +581,11 @@ Wir sind noch lange
 nicht auf dem Dachboden.
 
 136
-00:07:21,590 --> 00:07:22,590
+00:07:21,590 --> 00:07:22,050
 Stimmt.
 
 137
-00:07:24,150 --> 00:07:24,590
+00:07:22,090 --> 00:07:24,570
 Dann musst du dich aber anstrengen.
 
 138
@@ -792,7 +792,7 @@ So viele Bücher!
 Das ist das Zauberland, das ich meine.
 
 185
-00:10:21,800 --> 00:10:23,790
+00:10:22,900 --> 00:10:23,790
 Komm mit, Heidi.
 
 186
@@ -804,7 +804,7 @@ Worauf wartest du?
 Ah!
 
 188
-00:10:46,870 --> 00:10:48,790
+00:10:45,330 --> 00:10:48,500
 Als ich ein Kind war,
 bin ich hier oft hergekommen.
 
@@ -850,7 +850,7 @@ Ich verstehe das nicht.
 Vielleicht sollte ich doch mal aufräumen.
 
 198
-00:11:50,800 --> 00:11:53,600
+00:11:51,560 --> 00:11:53,340
 Meine Berge!
 
 199
@@ -911,7 +911,7 @@ Ich glaube, ich weiß,
 womit ich dich trösten kann.
 
 212
-00:13:32,400 --> 00:13:35,200
+00:13:33,500 --> 00:13:35,040
 Das ist es!
 
 213
@@ -943,7 +943,7 @@ Und Heidi wird vielleicht
 dadurch etwas getröstet.
 
 219
-00:14:01,400 --> 00:14:04,330
+00:14:02,860 --> 00:14:04,100
 Ein Picknick, wo?
 
 220
@@ -1270,7 +1270,7 @@ So ein bisschen hampeln würde dir
 eigentlich gar nichts schaden.
 
 293
-00:18:00,500 --> 00:18:02,660
+00:18:01,440 --> 00:18:02,660
 Bist du fertig?
 
 294
@@ -1278,7 +1278,7 @@ Bist du fertig?
 Ja.
 
 295
-00:18:06,610 --> 00:18:07,870
+00:18:05,000 --> 00:18:07,870
 Klara, siehst du aber hübsch aus,
 mein Kind.
 
@@ -1299,7 +1299,7 @@ Sind die Pferde gefüttert?
 Ja!
 
 300
-00:20:26,400 --> 00:20:30,200
+00:20:27,400 --> 00:20:30,020
 Klara, wir sind da! Wir sind da, Klara!
 
 301
@@ -1307,7 +1307,7 @@ Klara, wir sind da! Wir sind da, Klara!
 Hurra! Wir sind da! Hurra!
 
 302
-00:20:41,400 --> 00:20:44,100
+00:20:42,280 --> 00:20:43,900
 Kommt, steigt aus!
 
 303
@@ -1350,11 +1350,11 @@ Ich bin froh,
 dass ich die beiden hergebracht habe.
 
 312
-00:21:25,600 --> 00:21:31,200
+00:21:26,980 --> 00:21:31,520
 Dankeschön, Heidi. Die sind aber schön.
 
 313
-00:21:32,000 --> 00:21:36,200
+00:21:34,220 --> 00:21:35,940
 Schön, wunderschön.
 
 314
@@ -1362,11 +1362,11 @@ Schön, wunderschön.
 Ich möchte nie wieder zurück in die Stadt.
 
 315
-00:21:48,800 --> 00:21:51,900
+00:21:50,000 --> 00:21:52,000
 Wollen wir mal da drüben hingehen?
 
 316
-00:22:06,900 --> 00:22:07,980
+00:22:05,800 --> 00:22:07,900
 Heidi, schau, was ist das da?
 
 317
@@ -1386,7 +1386,7 @@ Er hat runde Punkte.
 Ja.
 
 321
-00:22:17,940 --> 00:22:19,116
+00:22:16,460 --> 00:22:18,260
 Und da oben, Vögel.
 
 322

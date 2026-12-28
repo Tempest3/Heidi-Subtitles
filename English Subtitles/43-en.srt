@@ -60,7 +60,7 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:30,500 --> 00:01:35,000
+00:01:31,980 --> 00:01:34,720
 Heidi? Heidi, wake up!
 
 17
@@ -144,7 +144,7 @@ steady for a moment?
 Yes. Can you manage?
 
 36
-00:02:45,300 --> 00:02:47,700
+00:02:48,500 --> 00:02:50,800
 Clara! What's wrong, Clara?
 
 37
@@ -507,7 +507,7 @@ We should have breakfast, children.
 Adelheid, you too, please.
 
 123
-00:06:34,400 --> 00:06:37,760
+00:06:35,600 --> 00:06:37,620
 Did you see her face?
 
 124
@@ -515,7 +515,7 @@ Did you see her face?
 Yes.
 
 125
-00:06:40,240 --> 00:06:42,181
+00:06:39,300 --> 00:06:41,241
 Are you coming to breakfast, too?
 
 126
@@ -1262,7 +1262,7 @@ I'd love to see it.
 Then you will see it.
 
 302
-00:18:31,280 --> 00:18:31,740
+00:18:29,720 --> 00:18:31,740
 This is my bed, Clara.
 
 303
@@ -1547,12 +1547,12 @@ Very well.
 Just as you wish.
 
 369
-00:20:58,390 --> 00:21:01,960
+00:20:58,390 --> 00:21:02,508
 But I'll hold you responsible if
 anything happens to the child.
 
 370
-00:21:02,000 --> 00:21:04,620
+00:21:03,200 --> 00:21:04,620
 You can stay, Clara.
 
 371
@@ -1613,7 +1613,7 @@ Yes.
 Let's go.
 
 384
-00:21:38,800 --> 00:21:42,300
+00:21:40,000 --> 00:21:42,100
 Hello, Peter!
 
 385

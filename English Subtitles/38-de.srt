@@ -147,7 +147,7 @@ wenn er am Abend nach Hause kam,
 mit ihr zufrieden war.
 
 35
-00:02:51,000 --> 00:02:55,300
+00:02:52,200 --> 00:02:55,140
 Ich bin froh, dass du wieder da bist.
 
 36
@@ -167,11 +167,11 @@ Alles für dich, Großvater.
 Wartet doch!
 
 40
-00:03:47,800 --> 00:03:49,680
+00:03:47,800 --> 00:03:49,040
 Weißt du schon, Geißlein,
 
 41
-00:03:49,720 --> 00:03:50,920
+00:03:49,080 --> 00:03:50,920
 dass wir nicht zu Hause
 bleiben in diesem Winter?
 
@@ -375,7 +375,7 @@ Kommt rein!
 Äh, ja, ich komme.
 
 88
-00:06:34,400 --> 00:06:37,580
+00:06:35,560 --> 00:06:37,580
 Das ist euer Stall, Geißlein.
 
 89
@@ -805,11 +805,11 @@ Hier, leg dir das um.
 Danke, Almöhi.
 
 187
-00:11:49,430 --> 00:11:50,430
+00:11:49,430 --> 00:11:49,660
 Bis morgen!
 
 188
-00:11:50,600 --> 00:11:52,300
+00:11:49,700 --> 00:11:52,200
 Und keine neue Ausrede.
 
 189

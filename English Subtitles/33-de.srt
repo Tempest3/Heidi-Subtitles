@@ -388,11 +388,11 @@ Geist heute Nacht auflauern,
 aber ich hätte gern unseren Arzt dabei.
 
 92
-00:05:14,930 --> 00:05:15,960
+00:05:14,930 --> 00:05:16,165
 Treten Sie bitte ein.
 
 93
-00:05:16,000 --> 00:05:18,100
+00:05:17,000 --> 00:05:18,000
 Guten Tag.
 
 94
@@ -459,12 +459,12 @@ Nein, das brauchen Sie nicht.
 Ich bin ganz gesund.
 
 109
-00:05:47,200 --> 00:05:51,260
+00:05:47,200 --> 00:05:51,400
 Vielleicht erlaubt sich nur
 einer der Diener einen Scherz,
 
 110
-00:05:51,300 --> 00:05:54,200
+00:05:52,480 --> 00:05:54,200
 oder es ist ein Einbrecher.
 
 111
@@ -984,7 +984,7 @@ Ich glaube, ich habe sie
 eben erst kennengelernt.
 
 229
-00:14:14,500 --> 00:14:17,800
+00:14:15,700 --> 00:14:17,000
 Arme kleine Heidi.
 
 230
@@ -1620,11 +1620,11 @@ Bald.
 Sobald es der Herr Geheimrat erlaubt.
 
 377
-00:20:57,890 --> 00:20:58,630
+00:20:57,890 --> 00:20:58,890
 Im Frühjahr.
 
 378
-00:20:58,670 --> 00:21:00,330
+00:20:59,310 --> 00:21:00,520
 Klara...
 
 379

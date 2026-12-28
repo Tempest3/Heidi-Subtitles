@@ -701,7 +701,7 @@ I beg you.
 Come in.
 
 164
-00:07:54,000 --> 00:07:55,260
+00:07:54,600 --> 00:07:55,260
 Oh, Grandmother.
 
 165
@@ -782,7 +782,7 @@ I'm glad you're here.
 Let me give you a hug, my child.
 
 184
-00:08:42,000 --> 00:08:46,200
+00:08:43,860 --> 00:08:46,400
 Where's the little girl from Switzerland?
 
 185
@@ -1383,7 +1383,7 @@ Just wait and see.
 This one seems to be a little out of tune.
 
 326
-00:16:51,800 --> 00:16:54,100
+00:16:52,580 --> 00:16:54,110
 Oh, the musical scale!
 
 327
@@ -1429,7 +1429,7 @@ One, two...
 Nice!
 
 337
-00:17:53,900 --> 00:17:55,800
+00:17:54,880 --> 00:17:56,500
 Good.
 
 338

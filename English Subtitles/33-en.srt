@@ -381,11 +381,11 @@ supposed ghost tonight,
 but I'd like to have our doctor with us.
 
 92
-00:05:14,930 --> 00:05:15,960
+00:05:14,930 --> 00:05:16,165
 Please come in.
 
 93
-00:05:16,000 --> 00:05:18,100
+00:05:17,000 --> 00:05:18,000
 Hello.
 
 94
@@ -451,12 +451,12 @@ No, you don't have to.
 I'm perfectly healthy.
 
 109
-00:05:47,200 --> 00:05:51,260
+00:05:47,200 --> 00:05:51,400
 Maybe one of the servants
 is just playing a joke,
 
 110
-00:05:51,300 --> 00:05:54,200
+00:05:52,480 --> 00:05:54,200
 or it's a burglar.
 
 111
@@ -965,7 +965,7 @@ I think I've only now
 really gotten to know her.
 
 229
-00:14:14,500 --> 00:14:17,800
+00:14:15,700 --> 00:14:17,000
 Poor little Heidi.
 
 230
@@ -1593,11 +1593,11 @@ Soon.
 As soon as the doctor allows it.
 
 377
-00:20:57,890 --> 00:20:58,630
+00:20:57,890 --> 00:20:58,890
 In the spring.
 
 378
-00:20:58,670 --> 00:21:00,330
+00:20:59,310 --> 00:21:00,520
 Clara...
 
 379

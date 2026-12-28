@@ -148,12 +148,12 @@ My rolls!
 My rolls!
 
 37
-00:02:57,780 --> 00:03:00,190
+00:02:57,100 --> 00:02:59,840
 I really do go to a lot of
 trouble with the child,
 
 38
-00:03:00,190 --> 00:03:02,860
+00:02:59,840 --> 00:03:02,860
 as you can confirm,
 but I just can't handle her.
 
@@ -437,7 +437,7 @@ That one looks exactly like my ibex.
 Shh, Heidi, not so loud.
 
 104
-00:06:02,000 --> 00:06:05,400
+00:06:03,240 --> 00:06:05,320
 Where did we leave off?
 
 105
@@ -763,11 +763,11 @@ I'm curious about your father.
 I'm sure you won't be disappointed.
 
 180
-00:11:18,800 --> 00:11:22,300
+00:11:19,860 --> 00:11:22,180
 Tinette, come here! This instant!
 
 181
-00:11:23,830 --> 00:11:24,490
+00:11:22,500 --> 00:11:24,490
 Yes, Miss Rottenmeier, what is it?
 
 182
@@ -914,7 +914,7 @@ I want to give them to Grandmother.
 They're the white rolls for Grandmother.
 
 215
-00:14:14,800 --> 00:14:19,060
+00:14:16,040 --> 00:14:19,060
 They'll be burned this instant.
 They're bound to be contaminated.
 
@@ -1115,7 +1115,7 @@ Heidi, stay here!
 No!
 
 261
-00:16:22,600 --> 00:16:25,530
+00:16:23,700 --> 00:16:25,530
 I'm about to start crying, too.
 
 262
@@ -1429,7 +1429,7 @@ lay the bad wolf, asleep.
 What a dreadful fairy tale.
 
 331
-00:20:59,140 --> 00:21:01,316
+00:20:57,820 --> 00:20:59,996
 How did it go on? Tell me!
 
 332

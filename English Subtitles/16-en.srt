@@ -165,11 +165,11 @@ Now watch closely, Josef.
 Catch!
 
 40
-00:03:55,300 --> 00:03:58,100
+00:03:56,300 --> 00:03:58,100
 Now!
 
 41
-00:04:07,000 --> 00:04:11,700
+00:04:08,200 --> 00:04:10,720
 You really are more boring than I thought.
 
 42
@@ -288,7 +288,7 @@ He who digs a pit for others
 falls into it himself.
 
 70
-00:05:38,990 --> 00:05:40,578
+00:05:37,500 --> 00:05:39,600
 Was that my surprise?
 
 71
@@ -337,7 +337,7 @@ letter in my bag earlier.
 He said I have to be sure to hand it over.
 
 82
-00:06:05,900 --> 00:06:09,000
+00:06:07,100 --> 00:06:08,600
 Goodbye!
 
 83
@@ -396,7 +396,7 @@ Seven, nine, ten, here I come!
 I know where you are!
 
 96
-00:08:15,500 --> 00:08:19,700
+00:08:16,700 --> 00:08:19,420
 What a beautiful bell.
 
 97
@@ -439,11 +439,11 @@ What do you say we hang
 the bell around his neck?
 
 106
-00:08:57,900 --> 00:09:02,600
+00:09:00,500 --> 00:09:02,400
 This is even more fun.
 
 107
-00:09:40,400 --> 00:09:42,860
+00:09:41,600 --> 00:09:42,835
 Why are you stopping?
 
 108
@@ -639,7 +639,7 @@ Do you give plenty of milk, at least?
 Let me see.
 
 154
-00:12:05,220 --> 00:12:05,520
+00:12:03,260 --> 00:12:04,260
 It's good.
 
 155
@@ -1328,7 +1328,7 @@ He looks right through you,
 as if you weren't there.
 
 316
-00:20:01,600 --> 00:20:04,600
+00:20:02,640 --> 00:20:04,346
 Grandfather, I'm back!
 
 317
@@ -1336,7 +1336,7 @@ Grandfather, I'm back!
 At last!
 
 318
-00:20:07,860 --> 00:20:10,742
+00:20:06,080 --> 00:20:09,200
 I was down in Dörfli and visited Schnucki.
 
 319

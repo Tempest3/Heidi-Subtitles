@@ -105,7 +105,7 @@ Haus hier rausgekommen.
 Ich bin hier zu Hause.
 
 26
-00:01:51,400 --> 00:01:54,000
+00:01:52,600 --> 00:01:54,340
 Kein Grund zum Seufzen.
 
 27
@@ -455,15 +455,15 @@ Hast du schon gefrühstückt heute?
 Nicht genug.
 
 108
-00:05:33,800 --> 00:05:35,860
+00:05:33,800 --> 00:05:35,900
 Auf geht's, beeilt euch!
 
 109
-00:05:35,900 --> 00:05:38,000
+00:05:36,900 --> 00:05:37,940
 Peter!
 
 110
-00:05:45,800 --> 00:05:52,000
+00:05:46,860 --> 00:05:51,560
 Wartet doch auf mich! Peter,
 Schnucki, Schwänli, Bärli!
 
@@ -775,12 +775,12 @@ Ich kenne jedenfalls keine ohne.
 Bitte.
 
 181
-00:10:47,150 --> 00:10:51,055
+00:10:48,670 --> 00:10:51,798
 Ähm, ein Uhrtürmchen könnte auch reichen,
 oder das Dach von der Bank,
 
 182
-00:10:51,055 --> 00:10:54,910
+00:10:51,798 --> 00:10:54,910
 oder ein Fahnenmast,
 aber von dem fällst du mir dann noch runter.
 
@@ -946,7 +946,7 @@ So viel du willst. Klara ist sehr nett.
 Komm mit, ich zeig dir, wo er steht.
 
 221
-00:15:56,000 --> 00:15:59,200
+00:15:57,200 --> 00:15:59,100
 Es ist abgeschlossen.
 
 222
@@ -954,7 +954,7 @@ Es ist abgeschlossen.
 Wir kommen schon irgendwie rein.
 
 223
-00:16:05,200 --> 00:16:07,700
+00:16:06,380 --> 00:16:07,380
 Hallo!
 
 224
@@ -987,7 +987,7 @@ Vergiss ja mein Geld nicht.
 Nein!
 
 231
-00:16:36,200 --> 00:16:41,340
+00:16:38,900 --> 00:16:41,340
 Hoppla, zieh du mal dran,
 du bist größer als ich.
 
@@ -1190,11 +1190,11 @@ Ja, was sagst du?
 Ist das nicht eine schöne Aussicht?
 
 278
-00:19:52,200 --> 00:19:55,300
+00:19:53,200 --> 00:19:55,200
 Aber wo sind die Berge?
 
 279
-00:20:01,630 --> 00:20:02,770
+00:20:00,400 --> 00:20:02,200
 Ich will runter, danke.
 
 280
@@ -1280,12 +1280,12 @@ dann sieht man grüne Täler.
 Aber das versteht ihr ja alle nicht.
 
 298
-00:21:09,620 --> 00:21:12,728
+00:21:08,940 --> 00:21:12,455
 Unter dem Himmel steht manchmal ein Adler,
 und wenn man ganz leise ist,
 
 299
-00:21:12,728 --> 00:21:16,316
+00:21:12,455 --> 00:21:16,043
 dann sieht man die Murmeltiere
 und die Steinböcke.
 

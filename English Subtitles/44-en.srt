@@ -92,7 +92,7 @@ What's this?
 Josef, good morning, Josef!
 
 24
-00:02:15,000 --> 00:02:18,300
+00:02:16,200 --> 00:02:18,140
 What's he looking for there?
 
 25
@@ -537,7 +537,7 @@ And who's to say they
 don't bite after all?
 
 130
-00:08:52,000 --> 00:08:55,500
+00:08:53,200 --> 00:08:55,300
 Get away from here, you monster!
 
 131
@@ -578,7 +578,7 @@ I want to give them to her. I'm fed up.
 Who do you want to give them to?
 
 140
-00:09:17,600 --> 00:09:21,700
+00:09:19,960 --> 00:09:21,500
 Miss Rottenmeier!
 
 141
@@ -598,11 +598,11 @@ Peter! Peter! Help!
 What?
 
 145
-00:09:30,000 --> 00:09:32,010
+00:09:30,000 --> 00:09:32,100
 Get this monster away from here!
 
 146
-00:09:32,050 --> 00:09:34,210
+00:09:32,730 --> 00:09:34,470
 Save me, it wants to bite me!
 
 147
@@ -734,11 +734,11 @@ Oh, not bad at all,
 but it's good that nobody sees it.
 
 178
-00:11:08,700 --> 00:11:11,400
+00:11:08,700 --> 00:11:11,320
 Miss Clara!
 
 179
-00:11:12,020 --> 00:11:13,400
+00:11:11,360 --> 00:11:13,400
 For heaven's sake, you can't do that!
 
 180
@@ -1124,7 +1124,7 @@ I simply can't stand this stench.
 Excuse me.
 
 272
-00:15:41,700 --> 00:15:45,000
+00:15:42,900 --> 00:15:45,100
 Can you drink the water, too?
 
 273
@@ -1132,7 +1132,7 @@ Can you drink the water, too?
 Go ahead and try it. It tastes good.
 
 274
-00:15:53,050 --> 00:15:55,130
+00:15:50,600 --> 00:15:53,810
 That tastes horrible! You're mean, Heidi.
 
 275
@@ -1280,11 +1280,11 @@ I'll lie down, too, all right?
 Clara?
 
 310
-00:18:01,400 --> 00:18:03,576
+00:17:59,660 --> 00:18:02,000
 None of them are used to the air.
 
 311
-00:18:13,560 --> 00:18:14,800
+00:18:12,500 --> 00:18:14,500
 It's so beautiful here.
 
 312

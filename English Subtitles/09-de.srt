@@ -202,11 +202,11 @@ es schneit, es schneit.
 Es soll noch mehr schneien, immer mehr!
 
 50
-00:03:11,500 --> 00:03:15,400
+00:03:12,700 --> 00:03:15,300
 Bald wird alles weiß sein.
 
 51
-00:03:56,800 --> 00:04:00,600
+00:03:57,960 --> 00:04:00,520
 Ich bin ganz mit Schnee zugedeckt.
 
 52
@@ -227,7 +227,7 @@ Großvater!
 Hast du den vielen Schnee gesehen?
 
 56
-00:04:14,000 --> 00:04:17,400
+00:04:15,200 --> 00:04:16,900
 Ist das schön!
 
 57
@@ -280,7 +280,7 @@ Endlich haben wir Winter.
 sogar oben auf den Bäumen.
 
 68
-00:05:24,800 --> 00:05:27,000
+00:05:26,000 --> 00:05:27,180
 Warum rauscht ihr?
 
 69
@@ -288,7 +288,7 @@ Warum rauscht ihr?
 Wollt ihr mir etwas sagen?
 
 70
-00:05:41,800 --> 00:05:46,200
+00:05:43,100 --> 00:05:46,218
 Komm wieder ins Haus,
 Heidi. Du erkältest dich.
 
@@ -332,7 +332,7 @@ Ich kann's ja mal versuchen.
 Hör aber gut hin!
 
 80
-00:06:18,880 --> 00:06:19,580
+00:06:17,660 --> 00:06:19,260
 Hörst du etwas?
 
 81
@@ -387,11 +387,11 @@ Aber macht nichts,
 ich kann auch ohne dich auskommen, Josef.
 
 93
-00:06:56,710 --> 00:06:58,560
+00:06:56,710 --> 00:06:58,710
 Auf Wiedersehen, Großvater.
 
 94
-00:06:58,600 --> 00:07:01,600
+00:06:59,520 --> 00:07:01,320
 Dieses Kind.
 
 95
@@ -412,7 +412,7 @@ Wenigstens bist du jetzt mal wach.
 Hurra!
 
 99
-00:07:35,100 --> 00:07:38,800
+00:07:36,300 --> 00:07:38,947
 Ich werde dich zuschaufeln, bist du...
 
 100
@@ -561,7 +561,7 @@ wie unter einem Dach.
 Die Zweige schützen ihn.
 
 133
-00:09:50,000 --> 00:09:53,600
+00:09:51,200 --> 00:09:53,760
 Soll ich ihm nicht auch
 schon etwas Heu holen?
 
@@ -644,7 +644,7 @@ Da ist er!
 Lass es dir gut schmecken!
 
 152
-00:11:00,300 --> 00:11:05,600
+00:11:01,500 --> 00:11:05,540
 Komm! Er hat sich hinter
 einem anderen Baum versteckt.
 
@@ -705,19 +705,19 @@ Für Heidi hatten die verschneiten Berge
 ihren eigenen, ganz besonderen Zauber.
 
 165
-00:12:36,500 --> 00:12:39,100
+00:12:37,700 --> 00:12:39,100
 Da, nimm.
 
 166
-00:12:48,500 --> 00:12:52,300
+00:12:49,700 --> 00:12:52,100
 Das hätte ich noch nicht gedacht.
 
 167
-00:12:55,500 --> 00:12:58,500
+00:12:56,700 --> 00:12:57,700
 Schmeckt's?
 
 168
-00:13:04,630 --> 00:13:05,990
+00:13:02,900 --> 00:13:05,990
 Ja, sag mal, willst du denn
 alles allein auffressen?
 
@@ -836,7 +836,7 @@ Die Winter in den Bergen sind sehr einsam,
 mein Kind, ich weiß das gut.
 
 195
-00:15:51,130 --> 00:15:53,370
+00:15:49,970 --> 00:15:53,370
 Nein, einsam bin ich nicht.
 Du und Josef, ihr seid doch da.
 
@@ -896,7 +896,7 @@ In der Hütte schmilzt er doch sofort,
 der arme Schneemann.
 
 208
-00:16:55,000 --> 00:16:57,800
+00:16:56,200 --> 00:16:57,600
 Geh wieder raus.
 
 209
@@ -1062,7 +1062,7 @@ Wenn es nicht in den Kopf hineinwill,
 muss es eben draufgehen.
 
 245
-00:19:29,300 --> 00:19:31,700
+00:19:30,440 --> 00:19:31,700
 Haha, das möchte ich sehen!
 
 246
@@ -1165,7 +1165,7 @@ Schön.
 Mach's gut.
 
 270
-00:20:30,000 --> 00:20:32,900
+00:20:31,020 --> 00:20:32,680
 Auf Wiedersehen!
 
 271
@@ -1173,7 +1173,7 @@ Auf Wiedersehen!
 Auf Wiedersehen!
 
 272
-00:20:37,200 --> 00:20:38,140
+00:20:36,200 --> 00:20:38,100
 Das war ein schöner Tag.
 
 273
@@ -1261,11 +1261,11 @@ Aber natürlich!
 Gut, dann hole ich dich ab.
 
 293
-00:21:29,500 --> 00:21:32,700
+00:21:30,700 --> 00:21:32,520
 Was ist das für ein Tag heute!
 
 294
-00:21:39,300 --> 00:21:41,900
+00:21:40,500 --> 00:21:42,090
 Heute bin ich eingeladen worden.
 
 295

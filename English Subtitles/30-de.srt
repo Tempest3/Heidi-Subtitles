@@ -59,12 +59,12 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:23,400 --> 00:01:25,960
+00:01:22,560 --> 00:01:26,560
 Ich bin wieder zurück,
 Großmutter. Guten Tag.
 
 17
-00:01:26,000 --> 00:01:30,600
+00:01:27,160 --> 00:01:31,110
 Eigentlich sollte ich ja Blumen pflücken,
 aber ich habe keine gefunden.
 
@@ -875,7 +875,7 @@ du dich nicht zu kümmern.
 Ich mach das dann.
 
 200
-00:11:43,900 --> 00:11:45,400
+00:11:44,720 --> 00:11:45,720
 Danke.
 
 201
@@ -982,7 +982,7 @@ Da muss man aber schon ein Stück laufen.
 Komm mit, wir zeigen es dir.
 
 225
-00:13:32,400 --> 00:13:37,060
+00:13:33,200 --> 00:13:37,060
 Wir sind da, da unten, die, die meine ich.
 
 226
@@ -1109,7 +1109,7 @@ Ja, natürlich, ich weiß, was du meinst.
 Hier!
 
 254
-00:15:42,600 --> 00:15:47,000
+00:15:43,840 --> 00:15:46,840
 Geschafft! Sie sind drin!
 Gefangen! Wir haben sie!
 
@@ -1181,7 +1181,7 @@ Ich gehe und lasse Sie rein.
 Vorsichtig!
 
 271
-00:17:03,770 --> 00:17:04,990
+00:17:04,430 --> 00:17:05,430
 Oje.
 
 272
@@ -1451,7 +1451,7 @@ so jung und unbeschwert zu sein?
 Wie meint sie das nur?
 
 332
-00:20:41,650 --> 00:20:42,690
+00:20:40,600 --> 00:20:42,500
 Das war wunderbar, Heidi.
 
 333
@@ -1508,7 +1508,7 @@ Es war so schön da.
 Dazu muss sie aber erst gesund werden.
 
 345
-00:21:37,600 --> 00:21:39,500
+00:21:38,480 --> 00:21:40,100
 Schön.
 
 346

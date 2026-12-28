@@ -931,11 +931,11 @@ Give me back my hat!
 No! I want my hat back.
 
 218
-00:12:05,650 --> 00:12:07,297
+00:12:04,590 --> 00:12:06,830
 Why is she so mean?
 
 219
-00:12:17,100 --> 00:12:21,630
+00:12:18,300 --> 00:12:21,630
 My hat, a hat of my own, all to myself.
 
 220
@@ -959,12 +959,12 @@ Grandfather gave me a hat! Hop!
 And land slowly.
 
 225
-00:13:15,000 --> 00:13:17,200
+00:13:16,200 --> 00:13:18,940
 Do you want to fly back
 home to the mountains?
 
 226
-00:13:17,240 --> 00:13:18,820
+00:13:18,980 --> 00:13:20,700
 I'd love to, too.
 
 227
@@ -1068,7 +1068,7 @@ you horrid child!
 No, Heidi, no!
 
 251
-00:15:18,700 --> 00:15:20,800
+00:15:19,680 --> 00:15:22,000
 I didn't mean to do anything bad.
 
 252
@@ -1147,7 +1147,7 @@ Come along! What is it?
 What's the matter with her?
 
 269
-00:17:49,270 --> 00:17:50,710
+00:17:47,900 --> 00:17:50,710
 Mademoiselle, come, quick, quick,
 quick, this dreadful child!
 
@@ -1195,7 +1195,7 @@ They won't do anything to you.
 Here, look, they're so sweet.
 
 280
-00:18:44,500 --> 00:18:47,000
+00:18:45,680 --> 00:18:46,800
 Just look.
 
 281
@@ -1279,7 +1279,7 @@ Screaming won't help you at all.
 You had it coming.
 
 299
-00:20:47,000 --> 00:20:50,200
+00:20:49,940 --> 00:20:52,680
 Oh, the bird's back!
 
 300
@@ -1382,7 +1382,7 @@ and higher and higher,
 and they fly and fly and fly and fly.
 
 323
-00:21:57,600 --> 00:22:00,400
+00:21:58,260 --> 00:22:00,300
 Did I hurt your feelings?
 
 324

@@ -80,7 +80,7 @@ Schwänli, Bärli, Peter kommt!
 Guten Morgen, Geißlein!
 
 21
-00:01:39,400 --> 00:01:43,200
+00:01:40,460 --> 00:01:43,200
 Peter, hast du einen Brief mitgebracht?
 
 22
@@ -790,7 +790,7 @@ als wäre dir eben ein Geist
 Du hast ja keine Ahnung.
 
 183
-00:08:33,800 --> 00:08:37,740
+00:08:35,000 --> 00:08:37,740
 Klara, Klara, Klara, Klara.
 
 184
@@ -960,7 +960,7 @@ Aber Heidi, das macht mir doch nichts aus.
 Du wirst mir schon irgendwie helfen.
 
 222
-00:10:16,800 --> 00:10:19,000
+00:10:18,000 --> 00:10:19,000
 Großmutter!
 
 223
@@ -1176,7 +1176,7 @@ Ach, da bist du.
 Klara!
 
 271
-00:13:07,400 --> 00:13:10,400
+00:13:08,580 --> 00:13:10,380
 Wer da wohl drin sitzt?
 
 272
@@ -1197,7 +1197,7 @@ Sie bekommen sonst Zug.
 Ich höre sie!
 
 276
-00:13:25,000 --> 00:13:28,700
+00:13:25,960 --> 00:13:28,800
 Klara, Klara, Klara!
 
 277
@@ -1221,7 +1221,7 @@ Heidi, was hast du gesagt?
 Klara!
 
 282
-00:13:38,700 --> 00:13:43,400
+00:13:40,780 --> 00:13:43,160
 Klara, guten Tag, endlich!
 
 283
@@ -1734,7 +1734,7 @@ das eine oder andere selbst zu machen,
 desto besser.
 
 402
-00:19:06,300 --> 00:19:09,600
+00:19:07,600 --> 00:19:09,820
 Für die ganze Zeit, Sebastian?
 
 403
@@ -1800,7 +1800,7 @@ da oben geht die Sonne unter.
 Das tut sie hier auch.
 
 417
-00:19:54,300 --> 00:19:59,500
+00:19:55,700 --> 00:19:59,700
 Großvater, Klara möchte,
 dass wir noch heute hoch zur Hütte steigen.
 
@@ -1942,7 +1942,7 @@ Ich habe doch gewusst,
 dass es hier so was gibt.
 
 449
-00:21:10,800 --> 00:21:13,400
+00:21:12,020 --> 00:21:13,340
 Psst, hier bin ich.
 
 450

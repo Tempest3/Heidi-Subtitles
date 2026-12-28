@@ -78,17 +78,17 @@ A very good morning to you!
 Did you sleep well, Josef?
 
 20
-00:01:34,000 --> 00:01:38,600
+00:01:35,560 --> 00:01:38,678
 Quick, hurry up, Grandfather!
 Today's the day!
 
 21
-00:01:39,210 --> 00:01:41,860
+00:01:39,210 --> 00:01:42,681
 Morning, Heidi.
 Did you fall out of bed this morning?
 
 22
-00:01:41,900 --> 00:01:44,700
+00:01:43,100 --> 00:01:44,276
 When are we leaving?
 
 23
@@ -113,7 +113,7 @@ Today?
 That's much too dangerous.
 
 28
-00:02:12,000 --> 00:02:15,000
+00:02:13,200 --> 00:02:14,800
 It's still snowing.
 
 29
@@ -182,15 +182,15 @@ and the sun glittered on the ice.
 At last! It isn't snowing anymore.
 
 44
-00:03:09,010 --> 00:03:10,128
+00:03:08,100 --> 00:03:09,600
 It's clear again.
 
 45
-00:03:20,050 --> 00:03:21,360
+00:03:18,890 --> 00:03:21,310
 This time Grandfather has to go with me!
 
 46
-00:03:21,400 --> 00:03:26,480
+00:03:23,500 --> 00:03:26,480
 Grandfather, the sun's shining again!
 
 47
@@ -228,7 +228,7 @@ It's still much too
 loose and much too deep.
 
 55
-00:04:12,960 --> 00:04:14,560
+00:04:11,600 --> 00:04:14,600
 I've eaten everything up,
 down to the last crumb.
 
@@ -266,7 +266,7 @@ Of course. I'll put on the
 big woolen scarf, too.
 
 64
-00:04:43,500 --> 00:04:47,800
+00:04:44,700 --> 00:04:47,800
 Be careful! It's icy everywhere!
 
 65
@@ -282,7 +282,7 @@ In a minute!
 First look at the tree!
 
 68
-00:05:04,690 --> 00:05:07,161
+00:05:03,150 --> 00:05:05,910
 Suddenly it looks like a jewel.
 
 69
@@ -290,7 +290,7 @@ Suddenly it looks like a jewel.
 Oh, how lovely!
 
 70
-00:05:13,700 --> 00:05:14,180
+00:05:11,700 --> 00:05:14,140
 Where did you have the sled hidden?
 
 71
@@ -347,7 +347,7 @@ I won't fall off.
 Don't worry.
 
 84
-00:05:54,200 --> 00:05:57,660
+00:05:55,400 --> 00:05:57,520
 This is even steeper!
 
 85
@@ -355,7 +355,7 @@ This is even steeper!
 We'll go even faster here!
 
 86
-00:06:14,900 --> 00:06:18,900
+00:06:16,700 --> 00:06:19,288
 Slow down,
 you'll drive us through the wall!
 
@@ -1390,11 +1390,11 @@ Give your grandmother my regards.
 Yes, I will.
 
 327
-00:18:34,620 --> 00:18:35,100
+00:18:34,620 --> 00:18:35,620
 Farewell.
 
 328
-00:18:35,100 --> 00:18:38,400
+00:18:36,300 --> 00:18:38,300
 Come back soon!
 
 329
@@ -1462,12 +1462,12 @@ You simply have to love her.
 I hope she comes back soon.
 
 345
-00:19:24,980 --> 00:19:28,720
+00:19:24,980 --> 00:19:27,780
 Tomorrow morning we have to go
 down to Grandmother's again.
 
 346
-00:19:28,720 --> 00:19:32,191
+00:19:27,820 --> 00:19:31,291
 And then we have to take along
 a hammer and lots of nails.
 
@@ -1713,7 +1713,7 @@ just as Heidi had wished.
 But he didn't want to talk to anyone.
 
 403
-00:22:24,000 --> 00:22:32,100
+00:22:25,100 --> 00:22:31,480
 Goodbye, until next time!
 I'll be back. Goodbye!
 

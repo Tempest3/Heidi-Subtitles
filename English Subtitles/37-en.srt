@@ -173,7 +173,7 @@ A letter for me from Clara
 Sesemann in Frankfurt.
 
 43
-00:02:33,900 --> 00:02:36,900
+00:02:35,060 --> 00:02:36,620
 Clara wrote!
 
 44
@@ -457,7 +457,7 @@ but I'll go along and repair the hut.
 Oh yes, Grandfather, let's do that.
 
 110
-00:06:06,000 --> 00:06:09,460
+00:06:06,960 --> 00:06:09,460
 I'll go in first and tell
 her that we're here.
 
@@ -586,7 +586,7 @@ and then sent the boy up the tower
 at night to wind the clock."
 
 140
-00:07:49,000 --> 00:07:51,960
+00:07:47,600 --> 00:07:51,960
 "In the hut, a light burned on the table.
 
 141
@@ -619,11 +619,11 @@ served them to hide their thieving here.
 When the lad now asked for the details..."
 
 147
-00:08:11,900 --> 00:08:14,076
+00:08:11,900 --> 00:08:13,700
 I loved that so much as a child.
 
 148
-00:08:15,600 --> 00:08:16,440
+00:08:13,700 --> 00:08:16,440
 "But a woman was guarding
 a treasure here."
 
@@ -863,7 +863,7 @@ Very!
 There, look.
 
 203
-00:10:53,750 --> 00:10:55,397
+00:10:52,600 --> 00:10:54,410
 This is what I learned with.
 
 204
@@ -1122,7 +1122,7 @@ Exactly.
 I hope it's a girl!
 
 264
-00:15:04,900 --> 00:15:07,800
+00:15:06,100 --> 00:15:07,865
 Do you know what I'll do then?
 
 265
@@ -1184,15 +1184,15 @@ I was asleep.
 He put me to bed.
 
 279
-00:16:28,800 --> 00:16:30,860
+00:16:30,000 --> 00:16:31,600
 Grandfather! Grandfather!
 
 280
-00:16:30,900 --> 00:16:33,060
+00:16:31,660 --> 00:16:33,640
 Is she here? Has she been born?
 
 281
-00:16:33,100 --> 00:16:35,600
+00:16:34,000 --> 00:16:35,647
 I'll give you three guesses!
 
 282
@@ -1395,7 +1395,7 @@ No, no more "but still"!
 It has to be!
 
 329
-00:19:38,420 --> 00:19:40,240
+00:19:37,600 --> 00:19:40,040
 So, isn't Schwänli pregnant anymore?
 
 330

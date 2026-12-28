@@ -968,11 +968,11 @@ He actually threatened to throw us
 out because the children are so loud.
 
 226
-00:12:30,600 --> 00:12:33,800
+00:12:31,800 --> 00:12:33,900
 That's a well! Hooray!
 
 227
-00:12:34,680 --> 00:12:36,092
+00:12:33,940 --> 00:12:35,620
 Fresh water at last!
 
 228
@@ -1216,7 +1216,7 @@ You seem to have gone to a
 lot of trouble over my water.
 
 284
-00:16:06,000 --> 00:16:08,800
+00:16:06,840 --> 00:16:08,160
 Ah, good.
 
 285
@@ -1307,7 +1307,7 @@ I don't know why you're laughing so hard.
 Yes, I believe you, my child.
 
 305
-00:17:33,400 --> 00:17:42,760
+00:17:34,400 --> 00:17:42,540
 <i>♪ A bird comes a-flying,
 settles down on my foot, ♪</i>
 
@@ -1448,7 +1448,7 @@ You'll see, this time everything will go
 well here in the house while I'm away.
 
 337
-00:19:30,200 --> 00:19:32,190
+00:19:31,020 --> 00:19:32,200
 Well, you two?
 
 338
@@ -1610,7 +1610,7 @@ Say, Clara,
 what kind of grandmother is that,
 
 376
-00:21:40,180 --> 00:21:42,660
+00:21:41,100 --> 00:21:42,660
 the one your father was talking about?
 
 377
@@ -1725,11 +1725,11 @@ told Clara strange stories
 from the mountains.
 
 402
-00:23:05,400 --> 00:23:08,913
+00:23:05,400 --> 00:23:08,590
 Clara found it all very funny,
 
 403
-00:23:08,913 --> 00:23:12,860
+00:23:08,590 --> 00:23:12,320
 but Miss Rottenmeier had no
 sympathy for it whatsoever.
 

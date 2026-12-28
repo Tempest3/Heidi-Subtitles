@@ -168,11 +168,11 @@ Schön aufgepasst, Josef.
 Fang!
 
 40
-00:03:55,300 --> 00:03:58,100
+00:03:56,300 --> 00:03:58,100
 Jetzt!
 
 41
-00:04:07,000 --> 00:04:11,700
+00:04:08,200 --> 00:04:10,720
 Du bist doch langweiliger, als ich dachte.
 
 42
@@ -293,7 +293,7 @@ Wer anderen eine Grube gräbt,
 fällt selbst hinein.
 
 70
-00:05:38,990 --> 00:05:40,578
+00:05:37,500 --> 00:05:39,600
 War das meine Überraschung?
 
 71
@@ -344,7 +344,7 @@ Er hat gesagt,
 ich soll ihn unbedingt abgeben.
 
 82
-00:06:05,900 --> 00:06:09,000
+00:06:07,100 --> 00:06:08,600
 Auf Wiedersehen!
 
 83
@@ -404,7 +404,7 @@ Sieben, neun, zehn, ich komme!
 Ich weiß, wo du bist!
 
 96
-00:08:15,500 --> 00:08:19,700
+00:08:16,700 --> 00:08:19,420
 Ist das aber eine schöne Glocke.
 
 97
@@ -448,11 +448,11 @@ Was hältst du davon,
 wenn wir dem die Glocke um den Hals hängen?
 
 106
-00:08:57,900 --> 00:09:02,600
+00:09:00,500 --> 00:09:02,400
 Das macht noch viel mehr Spaß.
 
 107
-00:09:40,400 --> 00:09:42,860
+00:09:41,600 --> 00:09:42,835
 Warum hältst du an?
 
 108
@@ -650,7 +650,7 @@ Gibst du wenigstens viel Milch?
 Lass mich mal sehen.
 
 154
-00:12:05,220 --> 00:12:05,520
+00:12:03,260 --> 00:12:04,260
 Sie ist gut.
 
 155
@@ -1353,7 +1353,7 @@ Er sieht durch einen durch,
 als wäre man Luft.
 
 316
-00:20:01,600 --> 00:20:04,600
+00:20:02,640 --> 00:20:04,346
 Großvater, ich bin wieder da!
 
 317
@@ -1361,7 +1361,7 @@ Großvater, ich bin wieder da!
 Na endlich!
 
 318
-00:20:07,860 --> 00:20:10,742
+00:20:06,080 --> 00:20:09,200
 Ich war unten in Dörfli
 und hab Schnucki besucht.
 

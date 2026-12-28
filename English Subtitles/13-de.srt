@@ -84,7 +84,7 @@ ein paar Ziegen dazubekommen hast?
 Ja.
 
 22
-00:02:19,500 --> 00:02:22,000
+00:02:20,700 --> 00:02:21,920
 Da bin ich wieder.
 
 23
@@ -122,7 +122,7 @@ Schließlich muss ich
 nicht mehr in die Schule.
 
 31
-00:03:48,700 --> 00:03:53,800
+00:03:50,080 --> 00:03:53,620
 Guten Morgen!
 Seit wann bist du denn schon auf?
 
@@ -140,7 +140,7 @@ Heute kommt der Peter mit der Ziegenherde.
 Guten Morgen, Josef. Aufstehen!
 
 35
-00:04:12,400 --> 00:04:15,760
+00:04:13,160 --> 00:04:15,748
 Guten Morgen, Schwänli.
 Guten Morgen, Bärli.
 
@@ -180,7 +180,7 @@ seiner Herde den Hang herauf.
 Heidi!
 
 44
-00:04:55,700 --> 00:04:58,700
+00:04:56,880 --> 00:04:58,645
 Das geht schneller als Laufen.
 
 45
@@ -371,7 +371,7 @@ Da, Peter, schau,
 da oben turnen zwei Eichhörnchen.
 
 89
-00:07:14,300 --> 00:07:17,800
+00:07:15,020 --> 00:07:17,740
 Ein Vogelschwarm!
 
 90
@@ -383,7 +383,7 @@ Die ersten Vögel kommen zurück.
 Ob Piep dabei ist?
 
 92
-00:07:31,400 --> 00:07:33,600
+00:07:33,460 --> 00:07:34,600
 Hallo, Piepmatz!
 
 93
@@ -391,7 +391,7 @@ Hallo, Piepmatz!
 Ach was, wieso soll der denn dabei sein?
 
 94
-00:07:37,500 --> 00:07:42,000
+00:07:38,680 --> 00:07:41,915
 Piep, kennst du mich denn nicht mehr?
 Ich bin's, Heidi!
 
@@ -401,7 +401,7 @@ Sagt mal, ist unter euch ein Vogel,
 der Piep heißt und manchmal auch Piepmatz?
 
 96
-00:07:51,200 --> 00:07:53,600
+00:07:55,060 --> 00:07:56,360
 Er muss dabei sein.
 
 97
@@ -413,12 +413,12 @@ Er sieht ganz genau so aus wie ihr!
 Ich bin die Heidi.
 
 99
-00:08:11,350 --> 00:08:13,570
+00:08:10,200 --> 00:08:13,037
 Wenn ihr ihn irgendwo trefft,
 dann sagt ihm doch bitte,
 
 100
-00:08:13,570 --> 00:08:16,629
+00:08:13,037 --> 00:08:16,095
 dass ich ihn nicht vergessen
 habe und auf ihn warte.
 
@@ -441,7 +441,7 @@ den sie im letzten Sommer aufgezogen hatte,
 eines Tages wiedersehen würde.
 
 105
-00:08:38,100 --> 00:08:44,400
+00:08:39,780 --> 00:08:43,940
 Ich weiß es genau. Ihr findet ihn bestimmt.
 Ihr müsst ihn finden.
 
@@ -495,7 +495,7 @@ Weißt du was? Du hast einfach recht.
 Juhu!
 
 117
-00:09:58,900 --> 00:10:03,700
+00:10:01,960 --> 00:10:03,620
 Ich hab gewonnen!
 
 118
@@ -518,7 +518,7 @@ schon lange nicht mehr.
 Hallo! Hallo! Hallo!
 
 122
-00:10:53,300 --> 00:10:57,800
+00:10:54,500 --> 00:10:57,640
 Peter, wach auf! Da oben fliegt ein Adler!
 
 123
@@ -531,7 +531,7 @@ Wach doch auf,
 wann kann man schon einen Adler sehen?
 
 125
-00:11:15,800 --> 00:11:20,100
+00:11:17,000 --> 00:11:20,059
 Flieg doch hier herum,
 bis der Peter aufgewacht ist.
 
@@ -611,7 +611,7 @@ Heidi?
 Eben war sie doch noch da.
 
 144
-00:13:25,900 --> 00:13:32,800
+00:13:30,100 --> 00:13:32,440
 Heidi! Heidi, wo steckst du?
 
 145
@@ -725,7 +725,7 @@ Ich hoffe trotzdem,
 dass mich damit keiner sieht.
 
 172
-00:14:23,030 --> 00:14:24,148
+00:14:22,100 --> 00:14:23,610
 Was macht sie denn?
 
 173
@@ -761,7 +761,7 @@ Du musst ihn schon umbehalten!
 Aber friss ihn bitte ja nicht auf!
 
 181
-00:14:54,200 --> 00:14:59,400
+00:14:55,260 --> 00:14:59,240
 Das ist die schönste Ziegenherde
 auf der ganzen Welt.
 
@@ -793,7 +793,7 @@ aber für sie hatte der Sommer begonnen.
 Du siehst vielleicht blöd aus.
 
 188
-00:15:24,600 --> 00:15:27,100
+00:15:25,620 --> 00:15:27,040
 Das Wetter ändert sich.
 
 189
@@ -805,7 +805,7 @@ Warum ist es auf einmal so dunkel?
 Ein Gewitter!
 
 191
-00:17:00,700 --> 00:17:03,800
+00:17:01,900 --> 00:17:03,665
 Es hat schon wieder aufgehört.
 
 192
@@ -891,7 +891,7 @@ einfach wegzulaufen!
 Es hat doch gar nichts getan!
 
 211
-00:18:00,600 --> 00:18:02,800
+00:18:01,760 --> 00:18:02,760
 Aufhören!
 
 212
@@ -1167,7 +1167,7 @@ So helft mir doch! Hilfe!
 Josef, mein lieber, guter Josef.
 
 274
-00:20:44,000 --> 00:20:46,800
+00:20:45,200 --> 00:20:46,240
 Alma!
 
 275

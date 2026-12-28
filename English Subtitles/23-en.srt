@@ -100,7 +100,7 @@ I'm so tired, I can't walk anymore.
 Shh, be quiet!
 
 25
-00:02:27,000 --> 00:02:28,000
+00:02:26,180 --> 00:02:27,720
 Little kitten.
 
 26
@@ -132,7 +132,7 @@ Of course.
 Thank you, I'll pick one out, all right?
 
 33
-00:02:52,790 --> 00:02:53,966
+00:02:51,870 --> 00:02:53,650
 Out you go.
 
 34
@@ -217,7 +217,7 @@ have little white paws.
 Very good, my little kitten.
 
 53
-00:03:49,700 --> 00:03:52,600
+00:03:50,900 --> 00:03:52,520
 Let's go on.
 
 54
@@ -583,7 +583,7 @@ And you, kitten, are you happy, too?
 The coast is clear.
 
 141
-00:07:36,790 --> 00:07:37,110
+00:07:35,900 --> 00:07:37,110
 Be quiet.
 
 142
@@ -1264,7 +1264,7 @@ Yes!
 Please play!
 
 303
-00:16:15,000 --> 00:16:18,300
+00:16:16,100 --> 00:16:18,140
 Clara, look, by his feet.
 
 304
@@ -1392,7 +1392,7 @@ The Greeks!
 Strange.
 
 333
-00:18:02,700 --> 00:18:04,500
+00:18:03,900 --> 00:18:04,900
 Come in!
 
 334
@@ -1578,7 +1578,7 @@ Mercy! Help!
 Help! Sebastian! Tinette!
 
 376
-00:20:07,500 --> 00:20:09,190
+00:20:06,780 --> 00:20:09,040
 Where did that one come from?
 
 377
@@ -1649,7 +1649,7 @@ I guess that was too
 much for the poor thing.
 
 393
-00:21:05,600 --> 00:21:08,400
+00:21:06,700 --> 00:21:08,420
 It's never been so much fun here.
 
 394

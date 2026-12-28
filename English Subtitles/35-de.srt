@@ -80,7 +80,7 @@ du bist wieder zu Hause.
 Endlich, endlich, endlich, endlich.
 
 21
-00:01:48,900 --> 00:01:51,180
+00:01:49,920 --> 00:01:51,180
 Mein kleines Mädchen.
 
 22
@@ -736,7 +736,7 @@ Ja, tatsächlich!
 Peter!
 
 174
-00:10:49,800 --> 00:10:51,400
+00:10:50,900 --> 00:10:52,520
 Heidi!
 
 175
@@ -957,7 +957,7 @@ Was jetzt?
 Es ist genau wie früher.
 
 227
-00:13:43,960 --> 00:13:45,901
+00:13:42,900 --> 00:13:45,500
 Setzt ihr euch jetzt in Bewegung?
 
 228
@@ -1221,12 +1221,12 @@ Josef!
 Na ja.
 
 290
-00:17:08,050 --> 00:17:11,160
+00:17:08,050 --> 00:17:11,521
 Wieso treibst du dich hier herum,
 mitten in der Nacht?
 
 291
-00:17:11,200 --> 00:17:13,000
+00:17:12,860 --> 00:17:13,550
 Peter!
 
 292
@@ -1613,7 +1613,7 @@ Juhu!
 Juhu!
 
 383
-00:21:04,500 --> 00:21:07,400
+00:21:05,540 --> 00:21:07,040
 Sie ist wieder da!
 
 384
@@ -1637,12 +1637,12 @@ Bist du auch so froh?
 Ja, mein Kind, sehr froh.
 
 389
-00:22:48,340 --> 00:22:52,854
+00:22:47,620 --> 00:22:52,555
 Am nächsten Morgen ging Heidi gleich nach
 Sonnenaufgang zum ersten Mal seit langer,
 
 390
-00:22:52,854 --> 00:22:56,677
+00:22:52,555 --> 00:22:56,500
 langer Zeit mit dem Peter und
 den Ziegen hinauf auf die Weide.
 

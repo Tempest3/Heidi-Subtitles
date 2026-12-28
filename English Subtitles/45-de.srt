@@ -59,7 +59,7 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:37,700 --> 00:01:40,600
+00:01:39,100 --> 00:01:40,520
 Du, Heidi.
 
 17
@@ -237,7 +237,7 @@ Jetzt muss ich nur noch
 Klara dazu überreden.
 
 58
-00:04:13,300 --> 00:04:15,800
+00:04:14,500 --> 00:04:15,900
 Guten Morgen, Klara!
 
 59
@@ -450,7 +450,7 @@ Klara, hier, zieh sie an!
 Klara!
 
 109
-00:06:03,000 --> 00:06:06,600
+00:06:03,600 --> 00:06:06,500
 Klara! Zieh die Bremse an!
 
 110
@@ -514,7 +514,7 @@ Morgen, Peter.
 Wartest du noch auf eine Ziege?
 
 125
-00:06:51,100 --> 00:06:54,000
+00:06:52,300 --> 00:06:54,020
 Ich kann es einfach nicht.
 
 126
@@ -786,7 +786,7 @@ Danke, Peter, das ist lieb von dir.
 Und jetzt wird die Hose angezogen.
 
 189
-00:09:50,900 --> 00:09:54,300
+00:09:52,100 --> 00:09:54,200
 Peter, wir sind fertig.
 
 190
@@ -944,7 +944,7 @@ auf die Ziegen aufzupassen.
 Bestimmt nicht!
 
 227
-00:12:06,660 --> 00:12:08,520
+00:12:04,520 --> 00:12:08,520
 Kannst du nicht mehr? Willst du mich
 nicht mal absetzen und Pause machen?
 
@@ -1037,7 +1037,7 @@ Das braucht er auch.
 Wir sind da!
 
 249
-00:13:41,660 --> 00:13:42,380
+00:13:40,500 --> 00:13:42,380
 Einfach wunderhübsch.
 
 250
@@ -1045,11 +1045,11 @@ Einfach wunderhübsch.
 Ja.
 
 251
-00:13:58,700 --> 00:14:01,700
+00:13:59,900 --> 00:14:01,500
 Fang auf!
 
 252
-00:14:05,200 --> 00:14:08,560
+00:14:06,600 --> 00:14:08,365
 Hör auf, lass doch die Blumen!
 
 253
@@ -1753,12 +1753,12 @@ Zum ersten Mal wünschte sich Klara
 nichts sehnlicher, als laufen zu können.
 
 419
-00:22:46,520 --> 00:22:50,646
+00:22:45,860 --> 00:22:50,320
 Am nächsten Morgen waren die Tränen vergessen,
 und voller Freude
 
 420
-00:22:50,646 --> 00:22:55,100
+00:22:50,320 --> 00:22:55,120
 begrüßte Klara Tiere,
 Blumen und Berge bereits wie alte Bekannte.
 

@@ -275,7 +275,7 @@ Heidi, what's keeping you this time?
 Stop dawdling!
 
 66
-00:06:12,280 --> 00:06:14,398
+00:06:11,680 --> 00:06:14,100
 The mountain's too steep. I'm hot.
 
 67
@@ -609,16 +609,16 @@ Oh, it's you!
 There you are again.
 
 147
-00:10:54,900 --> 00:10:57,730
+00:10:54,900 --> 00:10:58,660
 Well, is leaping up the mountain a
 bit easier after your cold bath?
 
 148
-00:10:57,770 --> 00:11:00,130
+00:10:58,700 --> 00:10:59,994
 Hey, you rotten beast!
 
 149
-00:11:00,170 --> 00:11:01,970
+00:11:00,710 --> 00:11:02,000
 What's keeping you?
 
 150
@@ -666,7 +666,7 @@ Did you hurt yourself?
 No.
 
 161
-00:11:39,200 --> 00:11:41,000
+00:11:38,800 --> 00:11:41,020
 Now you fell for it!
 
 162
@@ -784,7 +784,7 @@ This old thing's coming off now.
 Hooray!
 
 190
-00:13:06,740 --> 00:13:07,740
+00:13:06,040 --> 00:13:07,140
 This too.
 
 191
@@ -1126,11 +1126,11 @@ I've got everything!
 Thank you. Quick as the wind.
 
 273
-00:17:38,100 --> 00:17:39,600
+00:17:38,100 --> 00:17:39,460
 There's a hut back there.
 
 274
-00:17:40,050 --> 00:17:41,815
+00:17:39,500 --> 00:17:41,265
 I think we're there already.
 
 275
@@ -1385,7 +1385,7 @@ and please try to understand me.
 It'll be all right.
 
 333
-00:20:46,290 --> 00:20:47,525
+00:20:45,270 --> 00:20:46,900
 Farewell, Aunt Dete!
 
 334

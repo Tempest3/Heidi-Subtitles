@@ -85,7 +85,7 @@ a few more goats this year?
 Yes.
 
 22
-00:02:19,500 --> 00:02:22,000
+00:02:20,700 --> 00:02:21,920
 I'm back.
 
 23
@@ -123,7 +123,7 @@ After all, I don't have
 to go to school anymore.
 
 31
-00:03:48,700 --> 00:03:53,800
+00:03:50,080 --> 00:03:53,620
 Good morning! How long have you been up?
 
 32
@@ -141,7 +141,7 @@ herd of goats today.
 Good morning, Josef. Get up!
 
 35
-00:04:12,400 --> 00:04:15,760
+00:04:13,160 --> 00:04:15,748
 Good morning, Schwänli.
 Good morning, Bärli.
 
@@ -181,7 +181,7 @@ coming up the slope with his herd.
 Heidi!
 
 44
-00:04:55,700 --> 00:04:58,700
+00:04:56,880 --> 00:04:58,645
 This is faster than running.
 
 45
@@ -369,7 +369,7 @@ There, Peter, look,
 two squirrels are climbing around up there.
 
 89
-00:07:14,300 --> 00:07:17,800
+00:07:15,020 --> 00:07:17,740
 A flock of birds!
 
 90
@@ -381,7 +381,7 @@ The first birds are coming back.
 I wonder if Piep is with them.
 
 92
-00:07:31,400 --> 00:07:33,600
+00:07:33,460 --> 00:07:34,600
 Hello, birdie!
 
 93
@@ -389,7 +389,7 @@ Hello, birdie!
 Oh, come on, why would he be with them?
 
 94
-00:07:37,500 --> 00:07:42,000
+00:07:38,680 --> 00:07:41,915
 Piep, don't you know me anymore?
 It's me, Heidi!
 
@@ -399,7 +399,7 @@ Tell me, is there a bird among you
 called Piep, and sometimes Birdie?
 
 96
-00:07:51,200 --> 00:07:53,600
+00:07:55,060 --> 00:07:56,360
 He must be with you.
 
 97
@@ -411,12 +411,12 @@ He looks exactly like you!
 I'm Heidi.
 
 99
-00:08:11,350 --> 00:08:13,570
+00:08:10,200 --> 00:08:13,037
 If you meet him anywhere,
 please tell him that I
 
 100
-00:08:13,570 --> 00:08:16,629
+00:08:13,037 --> 00:08:16,095
 haven't forgotten him and
 that I'm waiting for him.
 
@@ -439,7 +439,7 @@ little bird she had
 raised last summer again.
 
 105
-00:08:38,100 --> 00:08:44,400
+00:08:39,780 --> 00:08:43,940
 I know it for sure. You'll find him.
 You have to find him.
 
@@ -492,7 +492,7 @@ You know what? You're absolutely right.
 Yippee!
 
 117
-00:09:58,900 --> 00:10:03,700
+00:10:01,960 --> 00:10:03,620
 I won!
 
 118
@@ -515,7 +515,7 @@ healthy in a long time.
 Hello! Hello! Hello!
 
 122
-00:10:53,300 --> 00:10:57,800
+00:10:54,500 --> 00:10:57,640
 Peter, wake up!
 There's an eagle flying up there!
 
@@ -529,7 +529,7 @@ Wake up, will you!
 How often do you get to see an eagle?
 
 125
-00:11:15,800 --> 00:11:20,100
+00:11:17,000 --> 00:11:20,059
 Fly around here until Peter wakes up.
 
 126
@@ -609,7 +609,7 @@ Heidi?
 She was here just a moment ago.
 
 144
-00:13:25,900 --> 00:13:32,800
+00:13:30,100 --> 00:13:32,440
 Heidi! Heidi, where are you?
 
 145
@@ -722,7 +722,7 @@ I do quite like it.
 I still hope nobody sees me in it.
 
 172
-00:14:23,030 --> 00:14:24,148
+00:14:22,100 --> 00:14:23,610
 What's she doing?
 
 173
@@ -758,7 +758,7 @@ You have to keep it on!
 But please don't you dare eat it!
 
 181
-00:14:54,200 --> 00:14:59,400
+00:14:55,260 --> 00:14:59,240
 This is the most beautiful herd
 of goats in the whole world.
 
@@ -789,7 +789,7 @@ but for her, summer had begun.
 You sure look silly.
 
 188
-00:15:24,600 --> 00:15:27,100
+00:15:25,620 --> 00:15:27,040
 The weather's changing.
 
 189
@@ -801,7 +801,7 @@ Why is it so dark all of a sudden?
 A thunderstorm!
 
 191
-00:17:00,700 --> 00:17:03,800
+00:17:01,900 --> 00:17:03,665
 It's stopped again already.
 
 192
@@ -886,7 +886,7 @@ I'll teach you to run off like that!
 It didn't do anything!
 
 211
-00:18:00,600 --> 00:18:02,800
+00:18:01,760 --> 00:18:02,760
 Stop it!
 
 212
@@ -1153,7 +1153,7 @@ Won't somebody help me! Help!
 Josef, my dear, good Josef.
 
 274
-00:20:44,000 --> 00:20:46,800
+00:20:45,200 --> 00:20:46,240
 Alma!
 
 275

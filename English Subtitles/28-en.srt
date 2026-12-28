@@ -168,11 +168,11 @@ Pardon?
 Anna, apple, afternoon, Annemarie,
 
 41
-00:02:36,000 --> 00:02:43,200
+00:02:37,660 --> 00:02:45,420
 ape, arrow, albatross, all sorts,
 
 42
-00:02:44,000 --> 00:02:50,800
+00:02:45,460 --> 00:02:48,500
 anxious, ant,
 
 43
@@ -555,7 +555,7 @@ game for the first time?
 One, two, three!
 
 133
-00:07:12,800 --> 00:07:16,900
+00:07:14,040 --> 00:07:16,840
 Hooray! I won, I won, I won!
 
 134
@@ -567,11 +567,11 @@ I'm afraid you lost, Grandmother.
 We're still a long way from the attic.
 
 136
-00:07:21,590 --> 00:07:22,590
+00:07:21,590 --> 00:07:22,050
 True.
 
 137
-00:07:24,150 --> 00:07:24,590
+00:07:22,090 --> 00:07:24,570
 Then you'll have to try harder.
 
 138
@@ -775,7 +775,7 @@ So many books!
 This is the magic land that I mean.
 
 185
-00:10:21,800 --> 00:10:23,790
+00:10:22,900 --> 00:10:23,790
 Come along, Heidi.
 
 186
@@ -787,7 +787,7 @@ What are you waiting for?
 Ah!
 
 188
-00:10:46,870 --> 00:10:48,790
+00:10:45,330 --> 00:10:48,500
 When I was a child, I often came here.
 
 189
@@ -830,7 +830,7 @@ I don't understand it.
 Maybe I should tidy up sometime after all.
 
 198
-00:11:50,800 --> 00:11:53,600
+00:11:51,560 --> 00:11:53,340
 My mountains!
 
 199
@@ -890,7 +890,7 @@ I think I know what I
 can comfort you with.
 
 212
-00:13:32,400 --> 00:13:35,200
+00:13:33,500 --> 00:13:35,040
 That's it!
 
 213
@@ -920,7 +920,7 @@ Poor Clara's never been out in nature.
 And perhaps it'll comfort Heidi a little.
 
 219
-00:14:01,400 --> 00:14:04,330
+00:14:02,860 --> 00:14:04,100
 A picnic, where?
 
 220
@@ -1242,7 +1242,7 @@ A little jumping wouldn't
 do you any harm, actually.
 
 293
-00:18:00,500 --> 00:18:02,660
+00:18:01,440 --> 00:18:02,660
 Are you ready?
 
 294
@@ -1250,7 +1250,7 @@ Are you ready?
 Yes.
 
 295
-00:18:06,610 --> 00:18:07,870
+00:18:05,000 --> 00:18:07,870
 Clara, how pretty you look, my child.
 
 296
@@ -1270,7 +1270,7 @@ Have the horses been fed?
 Yes!
 
 300
-00:20:26,400 --> 00:20:30,200
+00:20:27,400 --> 00:20:30,020
 Clara, we're here! We're here, Clara!
 
 301
@@ -1278,7 +1278,7 @@ Clara, we're here! We're here, Clara!
 Hooray! We're here! Hooray!
 
 302
-00:20:41,400 --> 00:20:44,100
+00:20:42,280 --> 00:20:43,900
 Come, get out!
 
 303
@@ -1320,11 +1320,11 @@ It's so peaceful out here.
 I'm glad I brought the two of them here.
 
 312
-00:21:25,600 --> 00:21:31,200
+00:21:26,980 --> 00:21:31,520
 Thank you, Heidi. How pretty they are.
 
 313
-00:21:32,000 --> 00:21:36,200
+00:21:34,220 --> 00:21:35,940
 Pretty, so very pretty.
 
 314
@@ -1332,11 +1332,11 @@ Pretty, so very pretty.
 I never want to go back to the city.
 
 315
-00:21:48,800 --> 00:21:51,900
+00:21:50,000 --> 00:21:52,000
 Shall we go over there?
 
 316
-00:22:06,900 --> 00:22:07,980
+00:22:05,800 --> 00:22:07,900
 Heidi, look, what's that there?
 
 317
@@ -1356,7 +1356,7 @@ He has round spots.
 Yes.
 
 321
-00:22:17,940 --> 00:22:19,116
+00:22:16,460 --> 00:22:18,260
 And up there, birds.
 
 322

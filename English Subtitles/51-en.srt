@@ -241,11 +241,11 @@ We're going to trick him now.
 Yoo-hoo!
 
 59
-00:03:17,600 --> 00:03:20,560
+00:03:17,600 --> 00:03:19,680
 Hello! Hello, Peter, good evening!
 
 60
-00:03:20,600 --> 00:03:22,860
+00:03:19,720 --> 00:03:20,720
 Good evening!
 
 61
@@ -651,7 +651,7 @@ I'll come back this evening.
 Don't worry, I'll never give up again.
 
 156
-00:08:39,400 --> 00:08:42,400
+00:08:40,540 --> 00:08:42,300
 I don't understand it.
 
 157
@@ -948,7 +948,7 @@ Of course, I'll get you some.
 Wait, all right?
 
 226
-00:12:51,500 --> 00:12:55,200
+00:12:53,680 --> 00:12:55,340
 Heidi, quick, come!
 
 227

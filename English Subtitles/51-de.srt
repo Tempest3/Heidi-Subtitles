@@ -241,11 +241,11 @@ Den kriegen wir jetzt dran.
 Huhu!
 
 59
-00:03:17,600 --> 00:03:20,560
+00:03:17,600 --> 00:03:19,680
 Hallo! Hallo, Peter, guten Abend!
 
 60
-00:03:20,600 --> 00:03:22,860
+00:03:19,720 --> 00:03:20,720
 Guten Abend!
 
 61
@@ -658,7 +658,7 @@ Mach dir keine Sorgen,
 ich gebe nie mehr auf.
 
 156
-00:08:39,400 --> 00:08:42,400
+00:08:40,540 --> 00:08:42,300
 Ich verstehe das nicht.
 
 157
@@ -958,7 +958,7 @@ Natürlich, ich hol sie dir.
 Warte, ja?
 
 226
-00:12:51,500 --> 00:12:55,200
+00:12:53,680 --> 00:12:55,340
 Heidi, schnell, komm doch!
 
 227

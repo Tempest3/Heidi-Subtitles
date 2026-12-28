@@ -88,7 +88,7 @@ her fingers and milk goats,
 and she was very proud of that.
 
 22
-00:01:57,700 --> 00:02:01,500
+00:01:58,900 --> 00:02:01,300
 Right, Peter, catch your bag.
 
 23
@@ -104,7 +104,7 @@ You've made great progress.
 You can even land.
 
 26
-00:02:12,850 --> 00:02:14,690
+00:02:11,700 --> 00:02:13,850
 Now all we need is milk.
 
 27
@@ -131,7 +131,7 @@ I'd never have thought
 you'd learn it so quickly.
 
 32
-00:02:32,900 --> 00:02:35,360
+00:02:34,220 --> 00:02:35,360
 Have you come to help me?
 
 33
@@ -147,7 +147,7 @@ Do you want some?
 I can't hold on!
 
 36
-00:02:44,000 --> 00:02:49,400
+00:02:46,480 --> 00:02:49,020
 Peter, help me! Hold on to me!
 
 37
@@ -213,7 +213,7 @@ try to get used to it.
 Wind!
 
 51
-00:03:40,100 --> 00:03:43,160
+00:03:40,760 --> 00:03:43,160
 I want to go high up in the air,
 like an eagle.
 
@@ -239,7 +239,7 @@ Why don't you try it,
 too? It's really fun.
 
 57
-00:04:05,500 --> 00:04:11,400
+00:04:06,780 --> 00:04:11,380
 There's a cloud coming!
 What do I do with the cloud, Peter? A cloud!
 
@@ -282,7 +282,7 @@ That one took a long time
 to get to the bottom.
 
 67
-00:05:05,100 --> 00:05:08,300
+00:05:06,300 --> 00:05:08,000
 Goodbye, Peter!
 
 68
@@ -465,7 +465,7 @@ From tomorrow on, you're staying here.
 But that's, but no, but...
 
 110
-00:07:14,000 --> 00:07:15,780
+00:07:12,000 --> 00:07:15,620
 Good morning, birdie.
 Where were you yesterday afternoon?
 
@@ -505,7 +505,7 @@ because it's still early.
 There won't be any wind, for sure.
 
 119
-00:08:07,600 --> 00:08:09,700
+00:08:11,780 --> 00:08:13,210
 There you are.
 
 120
@@ -597,7 +597,7 @@ They're used to me.
 I was always with them.
 
 141
-00:08:59,700 --> 00:09:03,800
+00:09:00,900 --> 00:09:03,540
 I'm sure today it won't...
 
 142
@@ -642,7 +642,7 @@ Come here, you two!
 Hurry up a bit. Come on!
 
 152
-00:09:35,200 --> 00:09:39,500
+00:09:36,400 --> 00:09:38,753
 And I meant you too, come here!
 
 153
@@ -667,7 +667,7 @@ At last! And you, too! Over here!
 Don't split up!
 
 158
-00:10:26,200 --> 00:10:30,400
+00:10:27,740 --> 00:10:30,200
 This way, Schnucki, stay here!
 
 159
@@ -886,11 +886,11 @@ You won't do it right.
 Why not?
 
 209
-00:13:11,920 --> 00:13:14,860
+00:13:11,920 --> 00:13:14,920
 Any little child can stir milk around.
 
 210
-00:13:14,900 --> 00:13:18,640
+00:13:16,100 --> 00:13:18,640
 I'll prove it to you.
 Give me your stick, please.
 
@@ -964,7 +964,7 @@ I really don't need you.
 Is that you, Grandfather?
 
 228
-00:15:07,500 --> 00:15:09,450
+00:15:08,680 --> 00:15:09,450
 I guess it was nothing.
 
 229
@@ -1031,7 +1031,7 @@ Oh, Schnucki, Schnucki,
 what a dear little creature you are.
 
 244
-00:16:59,900 --> 00:17:11,100
+00:17:01,320 --> 00:17:05,740
 Schnucki! Schnucki! Schnucki!
 
 245
@@ -1090,7 +1090,7 @@ Maybe, but the Alm-Öhi said I
 should do it when she runs away.
 
 258
-00:18:20,500 --> 00:18:24,700
+00:18:21,700 --> 00:18:24,140
 Oh no!
 
 259
@@ -1227,7 +1227,7 @@ but no cheese without goats.
 It almost adds up.
 
 289
-00:20:52,200 --> 00:20:56,300
+00:20:53,400 --> 00:20:56,020
 Peter, don't walk past, come here!
 
 290
@@ -1239,7 +1239,7 @@ Was it nice at the pasture today?
 No, stop biting my skirt all the time!
 
 292
-00:21:07,090 --> 00:21:08,170
+00:21:05,570 --> 00:21:07,900
 That goes for you too, Schnucki.
 
 293

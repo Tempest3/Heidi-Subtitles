@@ -105,7 +105,7 @@ of this house, either.
 This is my home.
 
 26
-00:01:51,400 --> 00:01:54,000
+00:01:52,600 --> 00:01:54,340
 That's no reason to sigh.
 
 27
@@ -452,15 +452,15 @@ Have you had breakfast yet today?
 Not enough.
 
 108
-00:05:33,800 --> 00:05:35,860
+00:05:33,800 --> 00:05:35,900
 Off we go, hurry up!
 
 109
-00:05:35,900 --> 00:05:38,000
+00:05:36,900 --> 00:05:37,940
 Peter!
 
 110
-00:05:45,800 --> 00:05:52,000
+00:05:46,860 --> 00:05:51,560
 Wait for me! Peter,
 Schnucki, Schwänli, Bärli!
 
@@ -768,12 +768,12 @@ I don't know of any without one, anyway.
 Please.
 
 181
-00:10:47,150 --> 00:10:51,055
+00:10:48,670 --> 00:10:51,798
 Um, a little clock tower might do,
 too, or the roof of the bank,
 
 182
-00:10:51,055 --> 00:10:54,910
+00:10:51,798 --> 00:10:54,910
 or a flagpole,
 but you'd only go and fall off that.
 
@@ -938,7 +938,7 @@ As much as you want. Clara's very nice.
 Come along, I'll show you where it is.
 
 221
-00:15:56,000 --> 00:15:59,200
+00:15:57,200 --> 00:15:59,100
 It's locked.
 
 222
@@ -946,7 +946,7 @@ It's locked.
 We'll get in somehow.
 
 223
-00:16:05,200 --> 00:16:07,700
+00:16:06,380 --> 00:16:07,380
 Hello!
 
 224
@@ -979,7 +979,7 @@ And don't forget my money.
 No!
 
 231
-00:16:36,200 --> 00:16:41,340
+00:16:38,900 --> 00:16:41,340
 Oops, you pull it, you're taller than me.
 
 232
@@ -1174,11 +1174,11 @@ Well, what do you say?
 Isn't that a beautiful view?
 
 278
-00:19:52,200 --> 00:19:55,300
+00:19:53,200 --> 00:19:55,200
 But where are the mountains?
 
 279
-00:20:01,630 --> 00:20:02,770
+00:20:00,400 --> 00:20:02,200
 I want to get down, thank you.
 
 280
@@ -1261,11 +1261,11 @@ you see green valleys.
 But none of you understand that.
 
 298
-00:21:09,620 --> 00:21:12,728
+00:21:08,940 --> 00:21:12,455
 Sometimes an eagle hovers in the sky,
 
 299
-00:21:12,728 --> 00:21:16,316
+00:21:12,455 --> 00:21:16,043
 and if you're very quiet,
 you see the marmots and the ibexes.
 

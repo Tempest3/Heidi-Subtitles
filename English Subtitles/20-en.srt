@@ -430,7 +430,7 @@ Please sit down.
 Hm?
 
 103
-00:05:43,000 --> 00:05:48,200
+00:05:46,700 --> 00:05:48,760
 A whole basket full of white rolls!
 
 104
@@ -648,7 +648,7 @@ I want Heidi to call me Peter.
 Peter!
 
 153
-00:08:50,900 --> 00:08:54,600
+00:08:52,100 --> 00:08:54,460
 Oh, where am I?
 
 154
@@ -725,7 +725,7 @@ Please take this outrageous
 child to bed at once!
 
 172
-00:10:48,600 --> 00:10:51,800
+00:10:49,800 --> 00:10:51,506
 Piep, piep, piep, piep, come!
 
 173
@@ -733,11 +733,11 @@ Piep, piep, piep, piep, come!
 Ow! Ow!
 
 174
-00:11:09,200 --> 00:11:11,160
+00:11:09,200 --> 00:11:11,300
 Where am I?
 
 175
-00:11:11,200 --> 00:11:13,260
+00:11:12,100 --> 00:11:13,260
 Oh, right, in Frankfurt.
 
 176
@@ -758,7 +758,7 @@ The window could be behind there,
 but why do they cover it up?
 
 180
-00:11:59,920 --> 00:12:01,038
+00:11:58,940 --> 00:12:00,400
 I'll manage.
 
 181
@@ -779,7 +779,7 @@ I have to see if it's raining today.
 I want to go home again, please.
 
 185
-00:13:28,100 --> 00:13:33,560
+00:13:29,120 --> 00:13:33,560
 Little Schnucki, Josef, Peter,
 Grandfather, I want to go home.
 
@@ -793,7 +793,7 @@ Bärli, Schwänli, Grandmother, Peter,
 please come and get me, come, come and get me.
 
 188
-00:13:44,200 --> 00:13:48,100
+00:13:45,400 --> 00:13:47,600
 Grandfather, Peter, I'm here!
 
 189
@@ -805,7 +805,7 @@ Catch me, I can't stop anymore!
 Peter, little Schnucki, wait!
 
 191
-00:14:12,200 --> 00:14:15,400
+00:14:13,400 --> 00:14:15,000
 Ow, my head.
 
 192
@@ -1076,7 +1076,7 @@ Rottenmeier doesn't catch you.
 Yes, I will.
 
 255
-00:17:53,800 --> 00:17:56,600
+00:17:55,020 --> 00:17:56,500
 Sebastian, Sebastian!
 
 256
@@ -1179,7 +1179,7 @@ I'd so like to see the sun.
 Just a moment, all right?
 
 280
-00:19:14,970 --> 00:19:15,430
+00:19:12,530 --> 00:19:14,000
 Oh, thank you.
 
 281

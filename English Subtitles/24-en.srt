@@ -65,7 +65,7 @@ Of course, a thunderstorm.
 It's thundering.
 
 17
-00:02:34,800 --> 00:02:38,800
+00:02:35,740 --> 00:02:38,400
 Heidi, hurry up! Come on, quick!
 
 18
@@ -89,7 +89,7 @@ Mau Mau, alone up there,
 she must be scared!
 
 23
-00:03:23,800 --> 00:03:26,760
+00:03:24,880 --> 00:03:26,760
 That's some terrible thunder today.
 
 24
@@ -251,7 +251,7 @@ How are we supposed to sleep otherwise?
 You know that tickles.
 
 61
-00:06:34,100 --> 00:06:35,394
+00:06:32,960 --> 00:06:34,420
 Good morning, Mau Mau.
 
 62
@@ -349,7 +349,7 @@ teeth and then come.
 That went well.
 
 83
-00:07:38,400 --> 00:07:40,400
+00:07:39,220 --> 00:07:40,220
 Quick, get back.
 
 84
@@ -545,7 +545,7 @@ when she laps up her milk.
 Yes, hooray, we'll do that.
 
 128
-00:09:35,160 --> 00:09:36,454
+00:09:34,100 --> 00:09:36,060
 Shh, I hear something.
 
 129
@@ -558,7 +558,7 @@ the children, Sebastian.
 Very good, Madame.
 
 131
-00:09:57,200 --> 00:09:59,400
+00:09:58,400 --> 00:09:59,400
 She's gone.
 
 132
@@ -680,7 +680,7 @@ That's what I'm here for.
 What's this?
 
 160
-00:11:52,500 --> 00:11:54,900
+00:11:53,700 --> 00:11:55,250
 Now it's my turn again.
 
 161
@@ -846,12 +846,12 @@ give Mau Mau to Tinette.
 Please don't hurt her, all right?
 
 199
-00:13:44,800 --> 00:13:48,800
+00:13:45,600 --> 00:13:48,247
 Out with that cat,
 out of the house at once!
 
 200
-00:13:55,900 --> 00:14:00,900
+00:13:57,060 --> 00:14:01,060
 Miss Clara, was that the whole truth before,
 that the cat belongs to you?
 
@@ -981,7 +981,7 @@ Mau Mau!
 Clara! Clara, help me!
 
 230
-00:15:58,600 --> 00:16:02,960
+00:16:00,740 --> 00:16:02,960
 No, I want my cat.
 
 231
@@ -1118,7 +1118,7 @@ Johann? Stop!
 Johann! Stop!
 
 262
-00:19:56,000 --> 00:20:02,300
+00:19:59,460 --> 00:20:03,250
 You impossible creature,
 what are you doing out here in the street?
 
@@ -1131,7 +1131,7 @@ Now come along!
 No, I don't want to come along!
 
 265
-00:20:09,390 --> 00:20:11,214
+00:20:08,290 --> 00:20:10,750
 You naughty child, get in!
 
 266

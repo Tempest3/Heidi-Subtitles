@@ -91,7 +91,7 @@ Nanu?
 Josef, guten Morgen, Josef!
 
 24
-00:02:15,000 --> 00:02:18,300
+00:02:16,200 --> 00:02:18,140
 Was sucht er da nur?
 
 25
@@ -541,7 +541,7 @@ Und wer sagt mir,
 dass die nicht doch beißen?
 
 130
-00:08:52,000 --> 00:08:55,500
+00:08:53,200 --> 00:08:55,300
 Mach, dass du wegkommst, Scheusal!
 
 131
@@ -583,7 +583,7 @@ Ich will sie ihr geben, ich bin's leid.
 Wem willst du sie geben?
 
 140
-00:09:17,600 --> 00:09:21,700
+00:09:19,960 --> 00:09:21,500
 Fräulein Rottenmeier!
 
 141
@@ -603,11 +603,11 @@ Peter! Peter! Hilfe!
 Wie?
 
 145
-00:09:30,000 --> 00:09:32,010
+00:09:30,000 --> 00:09:32,100
 Hol dieses Ungeheuer hier weg!
 
 146
-00:09:32,050 --> 00:09:34,210
+00:09:32,730 --> 00:09:34,470
 Rettet mich, es will mich beißen!
 
 147
@@ -739,11 +739,11 @@ Ach, gar nicht so schlecht,
 aber gut, dass es niemand sieht.
 
 178
-00:11:08,700 --> 00:11:11,400
+00:11:08,700 --> 00:11:11,320
 Fräulein Klara!
 
 179
-00:11:12,020 --> 00:11:13,400
+00:11:11,360 --> 00:11:13,400
 Um Gottes willen,
 das können Sie doch nicht!
 
@@ -1142,7 +1142,7 @@ einfach nicht aushalten.
 Entschuldigen Sie mich.
 
 272
-00:15:41,700 --> 00:15:45,000
+00:15:42,900 --> 00:15:45,100
 Kann man das Wasser auch trinken?
 
 273
@@ -1150,7 +1150,7 @@ Kann man das Wasser auch trinken?
 Versuch es ruhig mal, es schmeckt gut.
 
 274
-00:15:53,050 --> 00:15:55,130
+00:15:50,600 --> 00:15:53,810
 Das schmeckt ja scheußlich,
 du bist gemein, Heidi.
 
@@ -1303,11 +1303,11 @@ Ich leg mich auch hin, ja?
 Klara?
 
 310
-00:18:01,400 --> 00:18:03,576
+00:17:59,660 --> 00:18:02,000
 Die sind alle die Luft nicht gewöhnt.
 
 311
-00:18:13,560 --> 00:18:14,800
+00:18:12,500 --> 00:18:14,500
 Ist das schön hier.
 
 312

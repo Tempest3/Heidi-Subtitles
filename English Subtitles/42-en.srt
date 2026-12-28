@@ -81,7 +81,7 @@ Schwänli, Bärli, Peter's coming!
 Good morning, Geißlein!
 
 21
-00:01:39,400 --> 00:01:43,200
+00:01:40,460 --> 00:01:43,200
 Peter, did you bring a letter?
 
 22
@@ -771,7 +771,7 @@ you've just seen a ghost.
 You have no idea.
 
 183
-00:08:33,800 --> 00:08:37,740
+00:08:35,000 --> 00:08:37,740
 Clara, Clara, Clara, Clara.
 
 184
@@ -937,7 +937,7 @@ But Heidi, I don't mind that.
 You'll help me somehow.
 
 222
-00:10:16,800 --> 00:10:19,000
+00:10:18,000 --> 00:10:19,000
 Grandmother!
 
 223
@@ -1148,7 +1148,7 @@ Oh, there you are.
 Clara!
 
 271
-00:13:07,400 --> 00:13:10,400
+00:13:08,580 --> 00:13:10,380
 I wonder who's sitting in there.
 
 272
@@ -1169,7 +1169,7 @@ or you'll catch a chill.
 I can hear her!
 
 276
-00:13:25,000 --> 00:13:28,700
+00:13:25,960 --> 00:13:28,800
 Clara, Clara, Clara!
 
 277
@@ -1193,7 +1193,7 @@ Heidi, what did you say?
 Clara!
 
 282
-00:13:38,700 --> 00:13:43,400
+00:13:40,780 --> 00:13:43,160
 Clara, hello, at last!
 
 283
@@ -1702,7 +1702,7 @@ the sooner you get used to
 doing a thing or two yourself, the better.
 
 402
-00:19:06,300 --> 00:19:09,600
+00:19:07,600 --> 00:19:09,820
 For the whole time, Sebastian?
 
 403
@@ -1766,7 +1766,7 @@ Please say yes. The sun sets up there.
 It does here, too.
 
 417
-00:19:54,300 --> 00:19:59,500
+00:19:55,700 --> 00:19:59,700
 Grandfather, Clara wants us
 to go up to the hut today.
 
@@ -1905,7 +1905,7 @@ There's a bear out there.
 I knew they had those here.
 
 449
-00:21:10,800 --> 00:21:13,400
+00:21:12,020 --> 00:21:13,340
 Psst, here I am.
 
 450

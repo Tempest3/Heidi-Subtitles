@@ -60,11 +60,11 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:23,400 --> 00:01:25,960
+00:01:22,560 --> 00:01:26,560
 I'm back again, Grandmother. Hello.
 
 17
-00:01:26,000 --> 00:01:30,600
+00:01:27,160 --> 00:01:31,110
 I was supposed to pick flowers,
 actually, but I didn't find any.
 
@@ -857,7 +857,7 @@ about the sunshine.
 I'll take care of that.
 
 200
-00:11:43,900 --> 00:11:45,400
+00:11:44,720 --> 00:11:45,720
 Thank you.
 
 201
@@ -963,7 +963,7 @@ That's a bit of a walk, though.
 Come along, we'll show you.
 
 225
-00:13:32,400 --> 00:13:37,060
+00:13:33,200 --> 00:13:37,060
 We're here, down there,
 those are the ones I mean.
 
@@ -1089,7 +1089,7 @@ Yes, of course, I know what you mean.
 Here!
 
 254
-00:15:42,600 --> 00:15:47,000
+00:15:43,840 --> 00:15:46,840
 We did it! They're in!
 Caught! We've got them!
 
@@ -1160,7 +1160,7 @@ I'll go and let you in.
 Careful!
 
 271
-00:17:03,770 --> 00:17:04,990
+00:17:04,430 --> 00:17:05,430
 Oh dear.
 
 272
@@ -1419,7 +1419,7 @@ so young and carefree?
 Whatever does she mean by that?
 
 332
-00:20:41,650 --> 00:20:42,690
+00:20:40,600 --> 00:20:42,500
 That was wonderful, Heidi.
 
 333
@@ -1474,7 +1474,7 @@ It was so lovely there.
 But she has to get well first.
 
 345
-00:21:37,600 --> 00:21:39,500
+00:21:38,480 --> 00:21:40,100
 Nice.
 
 346

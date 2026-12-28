@@ -63,7 +63,7 @@
 Natürlich, ein Gewitter. Es donnert.
 
 17
-00:02:34,800 --> 00:02:38,800
+00:02:35,740 --> 00:02:38,400
 Heidi, beeil dich! Komm, schnell!
 
 18
@@ -87,7 +87,7 @@ Mau Mau, allein da oben,
 die hat bestimmt Angst!
 
 23
-00:03:23,800 --> 00:03:26,760
+00:03:24,880 --> 00:03:26,760
 Das kracht ja furchtbar heute.
 
 24
@@ -250,7 +250,7 @@ Wie sollen wir wohl sonst schlafen?
 Du weißt doch, dass das kitzelt.
 
 61
-00:06:34,100 --> 00:06:35,394
+00:06:32,960 --> 00:06:34,420
 Guten Morgen, Mau Mau.
 
 62
@@ -347,7 +347,7 @@ Putz lieber die Zähne und dann komm.
 Das ging gut.
 
 83
-00:07:38,400 --> 00:07:40,400
+00:07:39,220 --> 00:07:40,220
 Schnell zurück.
 
 84
@@ -547,7 +547,7 @@ wenn sie schlabbert.
 Ja, hurra, das wird gemacht.
 
 128
-00:09:35,160 --> 00:09:36,454
+00:09:34,100 --> 00:09:36,060
 Psst, ich höre etwas.
 
 129
@@ -560,7 +560,7 @@ um die Kinder, Sebastian.
 Sehr wohl, Madame.
 
 131
-00:09:57,200 --> 00:09:59,400
+00:09:58,400 --> 00:09:59,400
 Sie ist weg.
 
 132
@@ -686,7 +686,7 @@ Dafür bin ich doch hier.
 Nanu?
 
 160
-00:11:52,500 --> 00:11:54,900
+00:11:53,700 --> 00:11:55,250
 Jetzt bin ich wieder dran.
 
 161
@@ -854,12 +854,12 @@ Du musst Mau Mau leider Tinette geben.
 Tun Sie ihr bitte nicht weh, ja?
 
 199
-00:13:44,800 --> 00:13:48,800
+00:13:45,600 --> 00:13:48,247
 Raus mit der Katze,
 sofort raus aus dem Haus!
 
 200
-00:13:55,900 --> 00:14:00,900
+00:13:57,060 --> 00:14:01,060
 Fräulein Klara, war das vorhin die volle Wahrheit,
 dass die Katze Ihnen gehört?
 
@@ -993,7 +993,7 @@ Mau Mau!
 Klara! Klara, hilf mir doch!
 
 230
-00:15:58,600 --> 00:16:02,960
+00:16:00,740 --> 00:16:02,960
 Nein, ich will meine Katze.
 
 231
@@ -1130,7 +1130,7 @@ Johann? Halt!
 Johann! Anhalten!
 
 262
-00:19:56,000 --> 00:20:02,300
+00:19:59,460 --> 00:20:03,250
 Du unmögliches Geschöpf,
 was hast du hier auf der Straße zu suchen?
 
@@ -1143,7 +1143,7 @@ So, komm!
 Nein, ich will nicht mitkommen!
 
 265
-00:20:09,390 --> 00:20:11,214
+00:20:08,290 --> 00:20:10,750
 Du ungezogenes Kind, steig ein!
 
 266

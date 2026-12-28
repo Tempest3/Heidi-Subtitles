@@ -444,7 +444,7 @@ Es ist ein komisches Kind.
 Beeil dich, Großvater!
 
 104
-00:07:27,000 --> 00:07:28,400
+00:07:27,420 --> 00:07:28,420
 Na endlich!
 
 105
@@ -789,7 +789,7 @@ Bitte viel.
 Wetten, ich schaff's ohne Absetzen.
 
 185
-00:12:27,440 --> 00:12:29,360
+00:12:27,980 --> 00:12:29,360
 Na, was habe ich gesagt?
 
 186
@@ -1090,11 +1090,11 @@ Warte, Peter!
 Wo warst du denn so lange?
 
 257
-00:18:16,200 --> 00:18:17,600
+00:18:16,200 --> 00:18:17,500
 Und du bist auch da.
 
 258
-00:18:19,340 --> 00:18:23,634
+00:18:17,540 --> 00:18:21,834
 Ich habe mir schon die Augen nach euch
 ausgeschaut. Wo warst du so lange?
 

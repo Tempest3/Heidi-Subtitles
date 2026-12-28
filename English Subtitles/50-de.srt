@@ -59,7 +59,7 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:36,340 --> 00:01:37,160
+00:01:35,400 --> 00:01:37,160
 Guten Morgen, Klara.
 
 17
@@ -489,7 +489,7 @@ Eins, zwei.
 Eins, zwei.
 
 119
-00:05:46,960 --> 00:05:48,340
+00:05:45,560 --> 00:05:48,240
 Guten Morgen, ist sie schon gelaufen?
 
 120
@@ -605,7 +605,7 @@ Jetzt pass mal auf,
 ich versuche es wieder.
 
 147
-00:07:19,500 --> 00:07:23,000
+00:07:20,700 --> 00:07:22,880
 Du hast sie bewegt! Alle beide!
 
 148
@@ -648,7 +648,7 @@ Geißlein, komm,
 du sollst auch welche haben.
 
 157
-00:07:56,000 --> 00:07:59,400
+00:07:57,200 --> 00:07:58,900
 Was sagst du dazu?
 
 158
@@ -673,11 +673,11 @@ Ja, jetzt weiß ich es auch.
 Ist die Klara schon gelaufen?
 
 163
-00:08:21,100 --> 00:08:23,600
+00:08:21,100 --> 00:08:23,400
 Guten Abend, Peter, guten Abend.
 
 164
-00:08:24,500 --> 00:08:25,600
+00:08:23,400 --> 00:08:25,600
 Los, sag schnell,
 bist du schon aufgestanden?
 
@@ -1093,7 +1093,7 @@ und deswegen weinst du.
 Nein, nicht nur deswegen.
 
 258
-00:14:14,400 --> 00:14:17,000
+00:14:15,580 --> 00:14:16,820
 Klara, ruhig.
 
 259
@@ -1264,7 +1264,7 @@ Jetzt war ich Jahre nicht mehr hier oben,
 und es ist alles noch so, wie es war.
 
 296
-00:17:05,700 --> 00:17:09,000
+00:17:07,840 --> 00:17:08,880
 Heidi! Klara!
 
 297
@@ -1403,11 +1403,11 @@ Josef, komm, hier!
 Halt! So schnell nun auch wieder nicht!
 
 329
-00:18:43,400 --> 00:18:45,860
+00:18:43,400 --> 00:18:46,000
 Auf Wiedersehen, ihr beiden! Bis morgen!
 
 330
-00:18:45,900 --> 00:18:49,200
+00:18:46,880 --> 00:18:48,880
 Auf Wiedersehen! Bis morgen!
 
 331
@@ -1678,7 +1678,7 @@ Festhalten!
 Heidi!
 
 394
-00:22:11,000 --> 00:22:13,770
+00:22:11,660 --> 00:22:13,770
 Ich halte dich! Vorsicht, Klara!
 
 395

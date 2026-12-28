@@ -654,7 +654,7 @@ We'll see which of the two
 of us is the stupid one.
 
 148
-00:08:04,900 --> 00:08:07,500
+00:08:06,100 --> 00:08:07,400
 Are you finished?
 
 149
@@ -984,7 +984,7 @@ Grandfather, I'm going to Frankfurt
 with her to buy white rolls.
 
 224
-00:11:05,970 --> 00:11:07,676
+00:11:04,100 --> 00:11:06,910
 Goodbye, see you later!
 
 225
@@ -1275,7 +1275,7 @@ I just don't know why.
 Why did the Alm-Öhi let her go?
 
 292
-00:15:47,000 --> 00:15:54,860
+00:15:48,080 --> 00:15:54,860
 And one, and two, and three,
 and four, and five,
 
@@ -1349,7 +1349,7 @@ finally brought up properly.
 Goodbye.
 
 309
-00:16:47,400 --> 00:16:50,000
+00:16:48,600 --> 00:16:49,800
 No, no, no.
 
 310
@@ -1395,7 +1395,7 @@ Every morning I looked
 forward to her coming.
 
 320
-00:18:01,600 --> 00:18:05,800
+00:18:03,320 --> 00:18:05,900
 Right, now I'm going to give
 him a piece of my mind.
 
@@ -1444,7 +1444,7 @@ Only half of it.
 Come on, then.
 
 332
-00:19:42,310 --> 00:19:43,369
+00:19:41,300 --> 00:19:42,800
 Why is she gone?
 
 333
@@ -1493,7 +1493,7 @@ And the city changes people.
 They get spoiled there.
 
 344
-00:20:29,700 --> 00:20:33,960
+00:20:30,900 --> 00:20:33,959
 Heidi won't change, not even in that city.
 
 345
@@ -1502,11 +1502,11 @@ Heidi will always be our Heidi,
 all her life, won't she?
 
 346
-00:20:51,400 --> 00:20:53,900
+00:20:52,280 --> 00:20:53,900
 Peter.
 
 347
-00:21:23,500 --> 00:21:28,000
+00:21:25,440 --> 00:21:27,820
 It's all so mean!
 
 348

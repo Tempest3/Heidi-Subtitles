@@ -214,11 +214,11 @@ Du bist kein Hund, du bist ein Faultier.
 Großvater!
 
 52
-00:03:33,900 --> 00:03:37,600
+00:03:35,100 --> 00:03:37,440
 Ihr beiden habt wohl keine Augen im Kopf.
 
 53
-00:03:38,320 --> 00:03:39,496
+00:03:37,480 --> 00:03:38,820
 Die lernen es nie.
 
 54
@@ -426,7 +426,7 @@ Endlich, Peter pfeift.
 Es wird aber auch Zeit.
 
 102
-00:06:48,100 --> 00:06:51,400
+00:06:49,240 --> 00:06:51,000
 Peter, guten Morgen!
 
 103
@@ -1009,7 +1009,7 @@ Ein Murmeltier!
 Das haben Peter und ich entdeckt!
 
 237
-00:13:17,200 --> 00:13:20,600
+00:13:18,560 --> 00:13:20,500
 Rein mit dir, Geißlein.
 
 238
@@ -1631,7 +1631,7 @@ Ich möchte, dass Klara mich besuchen kommt,
 und sie möchte es doch auch.
 
 377
-00:19:36,050 --> 00:19:37,050
+00:19:38,100 --> 00:19:39,800
 Unser Holzkübel!
 
 378

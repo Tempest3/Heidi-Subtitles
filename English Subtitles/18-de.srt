@@ -670,7 +670,7 @@ Wir werden ja sehen,
 wer von uns beiden der Dumme ist.
 
 148
-00:08:04,900 --> 00:08:07,500
+00:08:06,100 --> 00:08:07,400
 Seid ihr fertig?
 
 149
@@ -1007,7 +1007,7 @@ Großvater, ich fahre mit nach
 Frankfurt und kaufe weiße Brötchen.
 
 224
-00:11:05,970 --> 00:11:07,676
+00:11:04,100 --> 00:11:06,910
 Auf Wiedersehen, bis nachher!
 
 225
@@ -1303,7 +1303,7 @@ Ich weiß nur nicht, warum.
 Warum hat der Almöhi sie gehen lassen?
 
 292
-00:15:47,000 --> 00:15:54,860
+00:15:48,080 --> 00:15:54,860
 Und eins, und zwei, und drei,
 und vier, und fünf,
 
@@ -1378,7 +1378,7 @@ dass sie endlich richtig erzogen wird.
 Auf Wiedersehen.
 
 309
-00:16:47,400 --> 00:16:50,000
+00:16:48,600 --> 00:16:49,800
 Nein, nein, nein.
 
 310
@@ -1425,7 +1425,7 @@ Jeden Morgen hab ich mich darauf gefreut,
 dass sie kommt.
 
 320
-00:18:01,600 --> 00:18:05,800
+00:18:03,320 --> 00:18:05,900
 So, dem sage ich jetzt meine Meinung.
 
 321
@@ -1473,7 +1473,7 @@ Nur die Hälfte.
 Dann komm.
 
 332
-00:19:42,310 --> 00:19:43,369
+00:19:41,300 --> 00:19:42,800
 Warum ist sie weg?
 
 333
@@ -1524,7 +1524,7 @@ Und die Stadt verändert die Menschen.
 Sie werden dort verdorben.
 
 344
-00:20:29,700 --> 00:20:33,960
+00:20:30,900 --> 00:20:33,959
 Heidi wird nicht anders,
 auch nicht in dieser Stadt.
 
@@ -1534,11 +1534,11 @@ Heidi wird ihr ganzes Leben lang
 unsere Heidi bleiben, oder?
 
 346
-00:20:51,400 --> 00:20:53,900
+00:20:52,280 --> 00:20:53,900
 Peter.
 
 347
-00:21:23,500 --> 00:21:28,000
+00:21:25,440 --> 00:21:27,820
 Das ist alles gemein!
 
 348

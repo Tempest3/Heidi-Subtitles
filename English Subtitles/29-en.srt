@@ -205,11 +205,11 @@ What's wrong with her?
 Clara can't walk.
 
 51
-00:03:44,800 --> 00:03:47,986
+00:03:45,940 --> 00:03:48,449
 Clara, we caught the butterfly!
 
 52
-00:03:47,986 --> 00:03:51,300
+00:03:48,449 --> 00:03:51,100
 The two boys helped me.
 
 53
@@ -237,7 +237,7 @@ Maybe we'll see you again.
 Goodbye.
 
 59
-00:04:05,000 --> 00:04:06,800
+00:04:05,940 --> 00:04:06,940
 Clara?
 
 60
@@ -555,7 +555,7 @@ So suddenly you don't care about her.
 And I always thought that you loved her.
 
 135
-00:07:18,000 --> 00:07:20,200
+00:07:19,140 --> 00:07:20,140
 Heidi!
 
 136
@@ -729,7 +729,7 @@ Where are you, children?
 Heidi! Clara!
 
 177
-00:09:43,040 --> 00:09:43,660
+00:09:41,800 --> 00:09:43,620
 Come on, let's hide.
 
 178
@@ -741,7 +741,7 @@ Yes!
 Quiet!
 
 180
-00:09:46,400 --> 00:09:49,700
+00:09:47,960 --> 00:09:49,640
 Children! Children!
 
 181
@@ -757,11 +757,11 @@ Children, Clara, Heidi!
 We have to keep going, or she'll find us.
 
 184
-00:10:07,400 --> 00:10:10,560
+00:10:07,400 --> 00:10:09,660
 Oh, where could the children have gone?
 
 185
-00:10:10,600 --> 00:10:13,600
+00:10:09,700 --> 00:10:12,000
 They were here somewhere just now.
 
 186
@@ -787,7 +787,7 @@ it to Miss Rottenmeier?
 The poor little things.
 
 191
-00:10:36,310 --> 00:10:40,604
+00:10:34,000 --> 00:10:38,930
 That it had to happen to me,
 of all people. I can never forgive myself.
 
@@ -859,7 +859,7 @@ There are cows!
 There's a pasture!
 
 208
-00:12:01,600 --> 00:12:04,800
+00:12:02,500 --> 00:12:04,800
 And there are even goats over there.
 
 209
@@ -998,7 +998,7 @@ Heidi, how well you do that,
 just as well as the farmer's wife.
 
 240
-00:14:27,510 --> 00:14:30,686
+00:14:26,000 --> 00:14:29,430
 Only yesterday you told
 me that eating's boring.
 
@@ -1129,7 +1129,7 @@ Please don't wake them, all right?
 Yes, Madame, I'll do my best.
 
 270
-00:16:50,400 --> 00:16:52,680
+00:16:51,580 --> 00:16:52,680
 Something's wrong.
 
 271

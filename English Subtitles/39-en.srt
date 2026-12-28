@@ -146,7 +146,7 @@ Come home with me and warm up first.
 Now there's a good idea for once.
 
 37
-00:02:39,300 --> 00:02:43,500
+00:02:40,500 --> 00:02:43,420
 That was good. Thank you.
 
 38
@@ -268,7 +268,7 @@ Snow all over, ugh, wet.
 Ow!
 
 66
-00:04:22,160 --> 00:04:22,860
+00:04:21,000 --> 00:04:22,860
 Hello, I'm home!
 
 67
@@ -590,7 +590,7 @@ Good luck.
 Yes, thank you.
 
 140
-00:08:37,400 --> 00:08:40,100
+00:08:38,600 --> 00:08:40,520
 Grandfather, he got something off!
 
 141
@@ -733,7 +733,7 @@ You must be crazy.
 We'll see about that.
 
 175
-00:10:33,200 --> 00:10:36,270
+00:10:34,600 --> 00:10:36,270
 But we always go sledding together.
 
 176
@@ -745,7 +745,7 @@ I'm not taking part in the race either.
 Why not?
 
 178
-00:10:48,800 --> 00:10:52,560
+00:10:50,200 --> 00:10:52,560
 If I'm not allowed to,
 you can at least take part.
 
@@ -998,11 +998,11 @@ the fox..." Too bad.
 We'll hear that tomorrow.
 
 237
-00:13:30,930 --> 00:13:31,930
+00:13:30,930 --> 00:13:31,760
 At last!
 
 238
-00:13:33,520 --> 00:13:35,932
+00:13:31,800 --> 00:13:34,212
 Pack up your things! Let's go!
 
 239
@@ -1139,7 +1139,7 @@ Actually, I have to go home.
 I'm not supposed to be late for dinner.
 
 269
-00:14:35,100 --> 00:14:37,900
+00:14:36,300 --> 00:14:37,888
 Grandfather, we're back!
 
 270
@@ -1303,7 +1303,7 @@ Here we go!
 Yes, even faster than the others!
 
 308
-00:16:20,600 --> 00:16:22,800
+00:16:21,840 --> 00:16:22,840
 Stop!
 
 309
@@ -1403,7 +1403,7 @@ If only that were all.
 It doesn't even go straight.
 
 332
-00:18:22,400 --> 00:18:26,130
+00:18:23,600 --> 00:18:26,160
 Heidi, don't look so disappointed.
 
 333
@@ -1449,7 +1449,7 @@ Stop!
 Peter! Peter! Peter!
 
 343
-00:21:02,700 --> 00:21:05,560
+00:21:03,900 --> 00:21:05,460
 You've got him now!
 
 344

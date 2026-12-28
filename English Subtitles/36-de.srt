@@ -59,7 +59,7 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:34,800 --> 00:01:38,800
+00:01:35,960 --> 00:01:38,607
 Na, du Faulpelz, spürst du gar nichts?
 
 17
@@ -126,7 +126,7 @@ Ich bin nicht mehr in Frankfurt,
 und ich hab gedacht, ich hab nur geträumt.
 
 32
-00:02:58,700 --> 00:03:00,500
+00:02:59,700 --> 00:03:00,700
 Hau ruck!
 
 33
@@ -328,23 +328,23 @@ Aber ich hab doch heute
 gar keinen Geburtstag.
 
 80
-00:06:16,000 --> 00:06:20,800
+00:06:17,040 --> 00:06:20,860
 Hurra! Juhu! Hurra!
 
 81
-00:06:42,000 --> 00:06:44,900
+00:06:42,980 --> 00:06:44,500
 Hurra, wir sind da!
 
 82
-00:06:48,600 --> 00:06:52,000
+00:06:49,600 --> 00:06:52,100
 Ich bin als Erste da!
 
 83
-00:06:58,300 --> 00:07:00,700
+00:06:59,020 --> 00:07:00,620
 Gewonnen!
 
 84
-00:07:05,600 --> 00:07:07,600
+00:07:06,700 --> 00:07:08,500
 Ich bin zurück.
 
 85
@@ -361,11 +361,11 @@ Echo!
 Ich bin wieder zu Hause!
 
 88
-00:07:23,000 --> 00:07:25,100
+00:07:23,980 --> 00:07:24,980
 Echo!
 
 89
-00:07:28,900 --> 00:07:32,000
+00:07:29,960 --> 00:07:32,489
 Erst mal das Frühstück sicherstellen.
 
 90
@@ -580,7 +580,7 @@ du hast es gut, du kannst fliegen.
 Peter, schau!
 
 138
-00:10:17,000 --> 00:10:19,600
+00:10:19,080 --> 00:10:21,700
 Warte auf mich, ich komme mit dir!
 
 139
@@ -812,7 +812,7 @@ Dann zeig mal.
 Mach dich auf was gefasst.
 
 192
-00:13:52,000 --> 00:13:54,600
+00:13:52,900 --> 00:13:54,820
 Psst, leise.
 
 193
@@ -840,7 +840,7 @@ Oh, ein Vogelnest.
 Vielleicht gehören die Piep.
 
 199
-00:14:18,400 --> 00:14:21,290
+00:14:19,400 --> 00:14:21,290
 Die sind niedlich, was?
 
 200
@@ -848,7 +848,7 @@ Die sind niedlich, was?
 Süß, sie sind bestimmt von Piep.
 
 201
-00:14:25,200 --> 00:14:27,800
+00:14:26,100 --> 00:14:27,700
 Die Mutter, da!
 
 202
@@ -995,7 +995,7 @@ Peter, hilf mir doch.
 Wie denn?
 
 237
-00:16:11,600 --> 00:16:13,870
+00:16:12,360 --> 00:16:13,760
 Komm zurück!
 
 238
@@ -1155,7 +1155,7 @@ Ich muss, es bleibt mir
 gar nichts anderes übrig.
 
 273
-00:18:25,900 --> 00:18:28,460
+00:18:27,000 --> 00:18:28,460
 Nicht springen!
 
 274
@@ -1285,12 +1285,12 @@ Ja, und dann ging die Sonne unter,
 und die Berge haben geleuchtet.
 
 304
-00:21:26,300 --> 00:21:29,300
+00:21:26,300 --> 00:21:29,000
 Ja, schön. Aber jetzt rate mal,
 was ich habe.
 
 305
-00:21:29,860 --> 00:21:31,272
+00:21:29,040 --> 00:21:31,260
 Was denn? Meinen Koffer?
 
 306
@@ -1357,7 +1357,7 @@ Mein altes Kleid!
 Mein Lieblingskleid!
 
 321
-00:22:22,000 --> 00:22:26,200
+00:22:22,800 --> 00:22:25,700
 Mein altes Kleid! Mein Lieblingskleid!
 
 322

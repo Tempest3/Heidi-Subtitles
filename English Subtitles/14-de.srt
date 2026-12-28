@@ -59,7 +59,7 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:30,900 --> 00:01:33,100
+00:01:31,940 --> 00:01:32,940
 Peter!
 
 17
@@ -149,7 +149,7 @@ Ich bin deine Freundin.
 Das bildest du dir nur ein...
 
 37
-00:02:50,600 --> 00:02:53,700
+00:02:51,760 --> 00:02:53,620
 Du bist komisch.
 
 38
@@ -611,7 +611,7 @@ Es gibt nun mal Dinge,
 mit denen du dich abfinden musst.
 
 144
-00:08:50,400 --> 00:08:52,400
+00:08:49,540 --> 00:08:51,360
 Nun beruhige dich, Heidi.
 
 145
@@ -655,7 +655,7 @@ Wo bringen Sie sie denn hin?
 Das dürfen Sie nicht! Nein!
 
 154
-00:09:51,300 --> 00:09:54,660
+00:09:52,500 --> 00:09:54,600
 Schnucki, bleib bei mir!
 
 155
@@ -671,7 +671,7 @@ Heidi!
 Komm zu dir, mein Kind, wach auf!
 
 158
-00:10:12,400 --> 00:10:15,560
+00:10:13,600 --> 00:10:15,500
 Sie haben sie weggebracht.
 
 159
@@ -934,7 +934,7 @@ Ich komme nicht dran,
 mein Arm ist zu kurz.
 
 217
-00:12:57,600 --> 00:13:00,160
+00:12:58,540 --> 00:13:00,160
 Warum hilfst du mir denn nicht?
 
 218
@@ -1009,7 +1009,7 @@ Das sind andere.
 Das sind die richtigen.
 
 235
-00:14:31,200 --> 00:14:34,120
+00:14:32,400 --> 00:14:34,120
 Heidi und Peter arbeiteten hart.
 
 236
@@ -1043,7 +1043,7 @@ dass sie mit Peters Hilfe
 Schnucki retten konnte.
 
 242
-00:15:04,000 --> 00:15:09,700
+00:15:08,280 --> 00:15:09,600
 Was ist, Heidi?
 
 243
@@ -1071,7 +1071,7 @@ Da steht sie doch.
 Gott sei Dank!
 
 249
-00:15:28,600 --> 00:15:30,600
+00:15:29,800 --> 00:15:30,800
 Danke.
 
 250
@@ -1127,7 +1127,7 @@ Ich sehe sie nicht.
 Heidi! Heidi!
 
 262
-00:16:12,300 --> 00:16:14,400
+00:16:13,500 --> 00:16:14,500
 Heidi!
 
 263
@@ -1270,17 +1270,17 @@ um Holz zu schlagen,
 vergaß auch er die kleine Ziege nicht.
 
 295
-00:18:25,500 --> 00:18:28,760
+00:18:25,500 --> 00:18:29,500
 Danke schön, Großvater. Hier,
 Schnucki, das ist für dich, da, friss.
 
 296
-00:18:28,800 --> 00:18:31,941
+00:18:29,700 --> 00:18:32,340
 So ging es viele Tage,
 aber dann begann es auf einmal
 
 297
-00:18:31,941 --> 00:18:35,260
+00:18:32,340 --> 00:18:35,260
 zu regnen und wollte und
 wollte nicht wieder aufhören.
 
@@ -1384,7 +1384,7 @@ nichts mehr von den Kräutern gehabt.
 Da sind sie ja!
 
 320
-00:20:59,100 --> 00:21:01,200
+00:21:00,220 --> 00:21:01,700
 Heidi!
 
 321
@@ -1396,7 +1396,7 @@ Heidi!
 Peter, hilf mir!
 
 323
-00:21:23,600 --> 00:21:27,000
+00:21:24,360 --> 00:21:27,100
 Heidi! Halt dich fest! Festhalten!
 
 324
@@ -1404,11 +1404,11 @@ Heidi! Halt dich fest! Festhalten!
 Beeil dich! Ich kann nicht mehr!
 
 325
-00:21:36,000 --> 00:21:38,600
+00:21:37,200 --> 00:21:38,500
 Nicht loslassen!
 
 326
-00:21:44,000 --> 00:21:48,000
+00:21:45,000 --> 00:21:47,600
 Nur noch einen einzigen
 Moment durchhalten.
 
@@ -1441,7 +1441,7 @@ Ich habe Angst.
 Nicht loslassen!
 
 334
-00:22:25,500 --> 00:22:31,200
+00:22:26,700 --> 00:22:30,800
 Und Heidi nahm sich wieder einmal vor,
 endlich auf Peter zu hören.
 

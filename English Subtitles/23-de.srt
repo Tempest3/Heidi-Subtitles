@@ -101,7 +101,7 @@ ich kann nicht mehr laufen.
 Pssst, sei still!
 
 25
-00:02:27,000 --> 00:02:28,000
+00:02:26,180 --> 00:02:27,720
 Kleines Kätzchen.
 
 26
@@ -133,7 +133,7 @@ Natürlich.
 Danke, ich such mir eins aus, ja?
 
 33
-00:02:52,790 --> 00:02:53,966
+00:02:51,870 --> 00:02:53,650
 Du gehst schön raus.
 
 34
@@ -218,7 +218,7 @@ haben weiße Tätzchen.
 Sehr schön brav, mein Kätzchen.
 
 53
-00:03:49,700 --> 00:03:52,600
+00:03:50,900 --> 00:03:52,520
 Gehen wir weiter.
 
 54
@@ -595,7 +595,7 @@ Und du, Kätzchen, bist du auch froh?
 Die Luft ist rein.
 
 141
-00:07:36,790 --> 00:07:37,110
+00:07:35,900 --> 00:07:37,110
 Seid leise.
 
 142
@@ -1287,7 +1287,7 @@ Doch!
 Bitte spiel!
 
 303
-00:16:15,000 --> 00:16:18,300
+00:16:16,100 --> 00:16:18,140
 Klara, schau, an seinen Füßen.
 
 304
@@ -1417,7 +1417,7 @@ Die Griechen!
 Merkwürdig.
 
 333
-00:18:02,700 --> 00:18:04,500
+00:18:03,900 --> 00:18:04,900
 Herein!
 
 334
@@ -1607,7 +1607,7 @@ Erbarmung! Hilfe!
 Hilfe! Sebastian! Tinette!
 
 376
-00:20:07,500 --> 00:20:09,190
+00:20:06,780 --> 00:20:09,040
 Wo kommt die denn her?
 
 377
@@ -1678,7 +1678,7 @@ haben Sie Beschwerden?
 Das war wohl zu viel für die Ärmste.
 
 393
-00:21:05,600 --> 00:21:08,400
+00:21:06,700 --> 00:21:08,420
 So lustig war es hier noch nie.
 
 394

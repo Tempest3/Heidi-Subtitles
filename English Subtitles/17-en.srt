@@ -794,7 +794,7 @@ Well?
 So it wasn't so nice.
 
 182
-00:11:42,640 --> 00:11:45,111
+00:11:41,240 --> 00:11:43,711
 How can you milk the goats now?
 
 183
@@ -961,7 +961,7 @@ Thank you very much.
 Thank you, too.
 
 221
-00:14:09,000 --> 00:14:13,960
+00:14:10,020 --> 00:14:13,180
 She's from the city, you can tell.
 
 222
@@ -1106,11 +1106,11 @@ Now she had returned.
 I interrupted you.
 
 254
-00:15:43,490 --> 00:15:45,810
+00:15:43,490 --> 00:15:45,902
 You were just talking when I arrived.
 
 255
-00:15:45,850 --> 00:15:49,030
+00:15:47,150 --> 00:15:49,030
 Yes, yes, exactly.
 
 256

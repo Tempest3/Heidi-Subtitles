@@ -948,11 +948,11 @@ Geben Sie mir meinen Hut zurück!
 Nein! Ich möchte meinen Hut wiederhaben.
 
 218
-00:12:05,650 --> 00:12:07,297
+00:12:04,590 --> 00:12:06,830
 Warum ist sie nur so gemein?
 
 219
-00:12:17,100 --> 00:12:21,630
+00:12:18,300 --> 00:12:21,630
 Mein Hut, ein eigener Hut,
 ganz für mich allein.
 
@@ -981,12 +981,12 @@ Hut geschenkt, hopp!
 Und langsam landen.
 
 225
-00:13:15,000 --> 00:13:17,200
+00:13:16,200 --> 00:13:18,940
 Möchtest du wieder nach
 Hause in die Berge fliegen?
 
 226
-00:13:17,240 --> 00:13:18,820
+00:13:18,980 --> 00:13:20,700
 Ich möchte auch so gerne.
 
 227
@@ -1091,7 +1091,7 @@ du grässliches Kind!
 Nein, Heidi, nein!
 
 251
-00:15:18,700 --> 00:15:20,800
+00:15:19,680 --> 00:15:22,000
 Ich wollte doch nichts Böses tun.
 
 252
@@ -1169,7 +1169,7 @@ Geh mit! Was ist denn?
 Was hat sie denn?
 
 269
-00:17:49,270 --> 00:17:50,710
+00:17:47,900 --> 00:17:50,710
 Mademoiselle, kommen Sie, schnell, schnell,
 schnell, dieses schreckliche Kind!
 
@@ -1219,7 +1219,7 @@ Sie tun doch gar nichts.
 Hier, schau mal, sie sind so süß.
 
 280
-00:18:44,500 --> 00:18:47,000
+00:18:45,680 --> 00:18:46,800
 Schau doch mal.
 
 281
@@ -1305,7 +1305,7 @@ Schreien nutzt dir überhaupt nichts,
 du hast es gar nicht anders verdient.
 
 299
-00:20:47,000 --> 00:20:50,200
+00:20:49,940 --> 00:20:52,680
 Oh, der Vogel ist zurück!
 
 300
@@ -1411,7 +1411,7 @@ und immer höher und fliegen und
 fliegen und fliegen und fliegen.
 
 323
-00:21:57,600 --> 00:22:00,400
+00:21:58,260 --> 00:22:00,300
 Hab ich dich beleidigt?
 
 324

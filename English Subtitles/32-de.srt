@@ -343,7 +343,7 @@ Haben Sie nach mir rufen lassen?
 Ja, kommen Sie herein!
 
 80
-00:06:34,900 --> 00:06:37,560
+00:06:36,000 --> 00:06:37,500
 Bitte lesen Sie mir vor.
 
 81
@@ -529,7 +529,7 @@ Sie ist meine aller-, allerbeste Freundin.
 Oh, Fräulein Klara!
 
 122
-00:08:38,400 --> 00:08:42,800
+00:08:39,380 --> 00:08:43,027
 Was ist denn? Sie wissen doch,
 Sie dürfen sich nicht aufregen.
 
@@ -762,7 +762,7 @@ Dankbarkeit zeigen.
 Und nun komm mit.
 
 176
-00:13:02,000 --> 00:13:05,060
+00:13:03,000 --> 00:13:05,060
 Großvater, Peter, Schnucki,
 
 177
@@ -1044,7 +1044,7 @@ Aber ich habe es dir doch angesehen.
 Dann hast du dich eben geirrt.
 
 242
-00:18:02,500 --> 00:18:06,900
+00:18:03,600 --> 00:18:06,900
 Ich möchte nach Hause.
 Ich möchte wieder zum Großvater.
 
@@ -1282,12 +1282,12 @@ Da, da, da, da kommt jemand.
 Hilfe!
 
 297
-00:22:50,230 --> 00:22:54,030
+00:22:49,470 --> 00:22:53,618
 Die Aufregung im Hause Sesemann über
 das vermeintliche Gespenst war so groß,
 
 298
-00:22:54,030 --> 00:22:59,265
+00:22:53,618 --> 00:22:58,853
 dass Fräulein Rottenmeier ein Telegramm nach
 Paris schickte und Herrn Sesemann zurückbat.
 

@@ -214,12 +214,12 @@ You're not a dog, you're a sloth.
 Grandfather!
 
 52
-00:03:33,900 --> 00:03:37,600
+00:03:35,100 --> 00:03:37,440
 I guess you two don't
 have eyes in your heads.
 
 53
-00:03:38,320 --> 00:03:39,496
+00:03:37,480 --> 00:03:38,820
 They'll never learn.
 
 54
@@ -424,7 +424,7 @@ Finally, Peter's whistling.
 It's about time.
 
 102
-00:06:48,100 --> 00:06:51,400
+00:06:49,240 --> 00:06:51,000
 Peter, good morning!
 
 103
@@ -993,7 +993,7 @@ A marmot!
 Peter and I discovered it!
 
 237
-00:13:17,200 --> 00:13:20,600
+00:13:18,560 --> 00:13:20,500
 In you go, Geißlein.
 
 238
@@ -1591,7 +1591,7 @@ I want Clara to come and visit me,
 and she wants to, too.
 
 377
-00:19:36,050 --> 00:19:37,050
+00:19:38,100 --> 00:19:39,800
 Our wooden pail!
 
 378

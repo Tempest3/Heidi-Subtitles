@@ -774,7 +774,7 @@ Du sollst doch in meiner Nähe bleiben.
 So weit war ich doch gar nicht weg.
 
 186
-00:10:35,400 --> 00:10:38,500
+00:10:36,060 --> 00:10:38,707
 Ich möchte wissen, wo der Rabe hinfliegt.
 
 187
@@ -808,12 +808,12 @@ wo er hinfliegt.
 Du weißt es also gar nicht.
 
 194
-00:11:11,980 --> 00:11:14,071
+00:11:11,100 --> 00:11:13,691
 Sag mal, willst du oder
 kannst du mir nicht sagen,
 
 195
-00:11:14,071 --> 00:11:15,920
+00:11:13,691 --> 00:11:15,920
 wo der Rabe da jetzt hinfliegen will?
 
 196
@@ -1167,11 +1167,11 @@ Ziege geschlagen, versprochen?
 Wir müssen nach Hause!
 
 278
-00:16:57,200 --> 00:16:59,259
+00:16:57,200 --> 00:16:58,640
 Können wir denn nicht noch bleiben?
 
 279
-00:16:59,320 --> 00:17:00,820
+00:16:58,680 --> 00:17:00,820
 Ich habe die Murmeltiere
 noch nicht gesehen.
 

@@ -81,7 +81,7 @@ you're back home.
 Finally, finally, finally, finally.
 
 21
-00:01:48,900 --> 00:01:51,180
+00:01:49,920 --> 00:01:51,180
 My little girl.
 
 22
@@ -718,7 +718,7 @@ Yes, it really is!
 Peter!
 
 174
-00:10:49,800 --> 00:10:51,400
+00:10:50,900 --> 00:10:52,520
 Heidi!
 
 175
@@ -935,7 +935,7 @@ Now what?
 It's just like it used to be.
 
 227
-00:13:43,960 --> 00:13:45,901
+00:13:42,900 --> 00:13:45,500
 Will you get moving now?
 
 228
@@ -1198,12 +1198,12 @@ Josef!
 Well, well.
 
 290
-00:17:08,050 --> 00:17:11,160
+00:17:08,050 --> 00:17:11,521
 Why are you hanging around here
 in the middle of the night?
 
 291
-00:17:11,200 --> 00:17:13,000
+00:17:12,860 --> 00:17:13,550
 Peter!
 
 292
@@ -1585,7 +1585,7 @@ Yippee!
 Yippee!
 
 383
-00:21:04,500 --> 00:21:07,400
+00:21:05,540 --> 00:21:07,040
 She's back!
 
 384
@@ -1609,12 +1609,12 @@ Are you as happy as I am?
 Yes, my child, very happy.
 
 389
-00:22:48,340 --> 00:22:52,854
+00:22:47,620 --> 00:22:52,555
 The next morning, right after sunrise,
 Heidi went up to the pasture
 
 390
-00:22:52,854 --> 00:22:56,677
+00:22:52,555 --> 00:22:56,500
 with Peter and the goats for the
 first time in a long, long time.
 

@@ -983,11 +983,11 @@ Hat er mir doch tatsächlich mit der Kündigung gedroht,
 weil die Kinder so laut sind.
 
 226
-00:12:30,600 --> 00:12:33,800
+00:12:31,800 --> 00:12:33,900
 Das ist ein Brunnen! Hurra!
 
 227
-00:12:34,680 --> 00:12:36,092
+00:12:33,940 --> 00:12:35,620
 Endlich frisches Wasser!
 
 228
@@ -1232,7 +1232,7 @@ Du scheinst dir sehr viel Mühe mit
 meinem Wasser gegeben zu haben.
 
 284
-00:16:06,000 --> 00:16:08,800
+00:16:06,840 --> 00:16:08,160
 Ah, gut.
 
 285
@@ -1325,7 +1325,7 @@ warum Sie so sehr lachen.
 Ja, das glaube ich dir, mein Kind.
 
 305
-00:17:33,400 --> 00:17:42,760
+00:17:34,400 --> 00:17:42,540
 <i>♪ Kommt ein Vogel geflogen,
 setzt sich nieder auf mein' Fuß, ♪</i>
 
@@ -1472,7 +1472,7 @@ diesmal wird während meiner
 Abwesenheit hier im Haus alles gut gehen.
 
 337
-00:19:30,200 --> 00:19:32,190
+00:19:31,020 --> 00:19:32,200
 Na, ihr beiden?
 
 338
@@ -1638,7 +1638,7 @@ Du, Klara,
 was ist das für eine Großmutter,
 
 376
-00:21:40,180 --> 00:21:42,660
+00:21:41,100 --> 00:21:42,660
 von der dein Vater geredet hat?
 
 377
@@ -1758,12 +1758,12 @@ und erzählte Klara merkwürdige
 Geschichten aus den Bergen.
 
 402
-00:23:05,400 --> 00:23:08,913
+00:23:05,400 --> 00:23:08,590
 Klara fand das alles sehr lustig,
 aber Fräulein
 
 403
-00:23:08,913 --> 00:23:12,860
+00:23:08,590 --> 00:23:12,320
 Rottenmeier hatte überhaupt
 kein Verständnis dafür.
 

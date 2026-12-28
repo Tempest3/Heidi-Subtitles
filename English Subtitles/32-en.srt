@@ -337,7 +337,7 @@ Did you send for me?
 Yes, come in!
 
 80
-00:06:34,900 --> 00:06:37,560
+00:06:36,000 --> 00:06:37,500
 Please read to me.
 
 81
@@ -517,7 +517,7 @@ She's my very, very best friend.
 Oh, Miss Clara!
 
 122
-00:08:38,400 --> 00:08:42,800
+00:08:39,380 --> 00:08:43,027
 What's the matter?
 You know that you mustn't get upset.
 
@@ -745,7 +745,7 @@ little more gratitude.
 And now come along.
 
 176
-00:13:02,000 --> 00:13:05,060
+00:13:03,000 --> 00:13:05,060
 Grandfather, Peter, Schnucki,
 
 177
@@ -1023,7 +1023,7 @@ But I could see it in your face.
 Then you were mistaken.
 
 242
-00:18:02,500 --> 00:18:06,900
+00:18:03,600 --> 00:18:06,900
 I want to go home.
 I want to go back to Grandfather.
 
@@ -1259,12 +1259,12 @@ There, there, there, somebody's coming.
 Help!
 
 297
-00:22:50,230 --> 00:22:54,030
+00:22:49,470 --> 00:22:53,618
 The uproar over the supposed ghost in
 the Sesemann house was so great that
 
 298
-00:22:54,030 --> 00:22:59,265
+00:22:53,618 --> 00:22:58,853
 Miss Rottenmeier sent a telegram to Paris
 and asked Mr. Sesemann to come back.
 

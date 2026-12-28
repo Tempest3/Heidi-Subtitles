@@ -141,7 +141,7 @@ ich hole dich schon ein.
 Tantchen?
 
 35
-00:02:36,200 --> 00:02:37,800
+00:02:37,400 --> 00:02:38,440
 Guten Morgen, Josef.
 
 36
@@ -171,7 +171,7 @@ schon pfeifen gehört?
 Ich habe Angst, er ist krank.
 
 42
-00:03:14,270 --> 00:03:16,976
+00:03:12,600 --> 00:03:15,306
 Oh, da kommen diese
 grässlichen Ziegen wieder!
 
@@ -275,7 +275,7 @@ oder willst du sie haben?
 Egal!
 
 66
-00:04:37,500 --> 00:04:39,800
+00:04:38,580 --> 00:04:39,580
 Peter!
 
 67
@@ -825,7 +825,7 @@ Warum gehst du nicht etwas langsamer?
 Darum!
 
 193
-00:11:15,000 --> 00:11:16,080
+00:11:13,400 --> 00:11:16,000
 Oh, es gießt in Strömen.
 
 194
@@ -1030,12 +1030,12 @@ Ich hoffe nur, es stimmt,
 was Sie da behaupten.
 
 240
-00:14:15,170 --> 00:14:18,505
+00:14:15,810 --> 00:14:18,832
 Es ging einen langen,
 breiten Weg durch einen Wald, und dann kam es
 
 241
-00:14:18,505 --> 00:14:21,990
+00:14:18,832 --> 00:14:21,990
 auf einmal zu einer Waldlichtung mit
 einer wunderschönen Blumenwiese.
 
@@ -1140,7 +1140,7 @@ Es sieht so aus.
 Oh, Heidi, Hilfe!
 
 264
-00:16:04,400 --> 00:16:07,500
+00:16:05,060 --> 00:16:07,060
 Klara, geht es dir gut?
 
 265

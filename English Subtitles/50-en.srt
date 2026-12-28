@@ -60,7 +60,7 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:36,340 --> 00:01:37,160
+00:01:35,400 --> 00:01:37,160
 Good morning, Clara.
 
 17
@@ -486,7 +486,7 @@ One, two.
 One, two.
 
 119
-00:05:46,960 --> 00:05:48,340
+00:05:45,560 --> 00:05:48,240
 Good morning. Has she walked yet?
 
 120
@@ -600,7 +600,7 @@ One, two, one, two, one, two.
 Now watch, I'll try it again.
 
 147
-00:07:19,500 --> 00:07:23,000
+00:07:20,700 --> 00:07:22,880
 You moved them! Both of them!
 
 148
@@ -641,7 +641,7 @@ One, two, one...
 Geißlein, come, you'll get some, too.
 
 157
-00:07:56,000 --> 00:07:59,400
+00:07:57,200 --> 00:07:58,900
 What do you say to that?
 
 158
@@ -666,11 +666,11 @@ Yes, now I know it, too.
 Has Clara walked yet?
 
 163
-00:08:21,100 --> 00:08:23,600
+00:08:21,100 --> 00:08:23,400
 Good evening, Peter, good evening.
 
 164
-00:08:24,500 --> 00:08:25,600
+00:08:23,400 --> 00:08:25,600
 Go on, tell me quickly,
 did you stand up yet?
 
@@ -1074,7 +1074,7 @@ and that's why you're crying.
 No, not only because of that.
 
 258
-00:14:14,400 --> 00:14:17,000
+00:14:15,580 --> 00:14:16,820
 Clara, hush.
 
 259
@@ -1241,7 +1241,7 @@ I haven't been up here for years,
 and everything's still the way it was.
 
 296
-00:17:05,700 --> 00:17:09,000
+00:17:07,840 --> 00:17:08,880
 Heidi! Clara!
 
 297
@@ -1380,11 +1380,11 @@ Josef, come here!
 Stop! Not that fast!
 
 329
-00:18:43,400 --> 00:18:45,860
+00:18:43,400 --> 00:18:46,000
 Goodbye, you two! See you tomorrow!
 
 330
-00:18:45,900 --> 00:18:49,200
+00:18:46,880 --> 00:18:48,880
 Goodbye! See you tomorrow!
 
 331
@@ -1654,7 +1654,7 @@ Hold on!
 Heidi!
 
 394
-00:22:11,000 --> 00:22:13,770
+00:22:11,660 --> 00:22:13,770
 I've got you! Careful, Clara!
 
 395

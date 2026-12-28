@@ -435,7 +435,7 @@ She's a funny child.
 Hurry up, Grandfather!
 
 104
-00:07:27,000 --> 00:07:28,400
+00:07:27,420 --> 00:07:28,420
 At last!
 
 105
@@ -778,7 +778,7 @@ Lots, please.
 Bet I can do it without stopping.
 
 185
-00:12:27,440 --> 00:12:29,360
+00:12:27,980 --> 00:12:29,360
 Well, what did I say?
 
 186
@@ -1078,11 +1078,11 @@ Wait, Peter!
 Where have you been all this time?
 
 257
-00:18:16,200 --> 00:18:17,600
+00:18:16,200 --> 00:18:17,500
 And you're here too.
 
 258
-00:18:19,340 --> 00:18:23,634
+00:18:17,540 --> 00:18:21,834
 I've been looking out for you all day.
 What took you so long?
 

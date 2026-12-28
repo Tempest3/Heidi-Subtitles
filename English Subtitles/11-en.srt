@@ -122,7 +122,7 @@ I am.
 She's so cheerful.
 
 30
-00:02:24,790 --> 00:02:28,910
+00:02:23,300 --> 00:02:27,829
 If only it would finally stop snowing,
 so that I can go outside again.
 
@@ -210,7 +210,7 @@ That's exactly what I'm going to do now.
 Snow! A hare!
 
 50
-00:03:30,800 --> 00:03:33,000
+00:03:32,000 --> 00:03:33,480
 I'll be right back.
 
 51
@@ -240,15 +240,15 @@ there are a few grains in there, too.
 Come on down!
 
 57
-00:04:08,400 --> 00:04:12,000
+00:04:09,600 --> 00:04:11,953
 Grandfather, it's stopped snowing!
 
 58
-00:04:14,100 --> 00:04:16,600
+00:04:14,100 --> 00:04:15,970
 It's stopped snowing, just now,
 
 59
-00:04:17,330 --> 00:04:19,570
+00:04:16,010 --> 00:04:19,570
 and there are lots of white hares
 sitting under the big tree.
 
@@ -376,15 +376,15 @@ What's going on there?
 A dog!
 
 89
-00:05:42,400 --> 00:05:45,200
+00:05:43,600 --> 00:05:44,900
 Come here!
 
 90
-00:05:48,180 --> 00:05:50,651
+00:05:46,900 --> 00:05:49,520
 Get out of here, you nasty dog!
 
 91
-00:05:59,900 --> 00:06:03,700
+00:06:01,080 --> 00:06:03,220
 Josef, Josef, come back!
 
 92
@@ -692,7 +692,7 @@ And you two should come inside now, too.
 Gladly. It's cold.
 
 163
-00:09:09,000 --> 00:09:12,800
+00:09:10,340 --> 00:09:12,580
 One, two, there's another one.
 
 164
@@ -973,7 +973,7 @@ Come over here!
 There's a trail of blood here!
 
 230
-00:12:17,400 --> 00:12:20,400
+00:12:18,960 --> 00:12:21,300
 That fellow's tough.
 He's giving us trouble.
 
@@ -1246,7 +1246,7 @@ Be careful, Grandfather, please!
 Hello! Hello! Hey!
 
 293
-00:17:10,520 --> 00:17:11,991
+00:17:09,440 --> 00:17:11,300
 Oh, it's cold outside.
 
 294
@@ -1267,7 +1267,7 @@ They can warm themselves by the fire.
 And then we'll milk them both.
 
 298
-00:18:27,220 --> 00:18:29,360
+00:18:25,580 --> 00:18:29,286
 I hope you two at least
 had a successful hunt.
 
@@ -1294,7 +1294,7 @@ When Grandfather comes home,
 he'll surely be happy about it.
 
 304
-00:19:06,400 --> 00:19:08,600
+00:19:07,600 --> 00:19:09,220
 Help!
 
 305
@@ -1311,7 +1311,7 @@ I hope nothing's happened to him.
 Don't know.
 
 308
-00:20:16,200 --> 00:20:19,490
+00:20:17,300 --> 00:20:19,480
 That's Josef barking.
 
 309
@@ -1331,7 +1331,7 @@ Alm-Öhi!
 Grandfather!
 
 313
-00:20:34,000 --> 00:20:37,400
+00:20:35,120 --> 00:20:37,220
 Yes, there they come, back there.
 
 314
@@ -1493,7 +1493,7 @@ But he himself didn't want
 anything to do with it.
 
 349
-00:22:31,900 --> 00:22:34,600
+00:22:32,900 --> 00:22:34,500
 Grandmother, we're here!
 
 350

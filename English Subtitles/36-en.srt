@@ -60,7 +60,7 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:34,800 --> 00:01:38,800
+00:01:35,960 --> 00:01:38,607
 Well, you lazybones,
 don't you feel anything?
 
@@ -127,7 +127,7 @@ I'm not in Frankfurt anymore,
 and I thought I'd only dreamed it.
 
 32
-00:02:58,700 --> 00:03:00,500
+00:02:59,700 --> 00:03:00,700
 Heave-ho!
 
 33
@@ -326,23 +326,23 @@ Happy birthday!
 But it's not my birthday today.
 
 80
-00:06:16,000 --> 00:06:20,800
+00:06:17,040 --> 00:06:20,860
 Hooray! Yippee! Hooray!
 
 81
-00:06:42,000 --> 00:06:44,900
+00:06:42,980 --> 00:06:44,500
 Hooray, we're here!
 
 82
-00:06:48,600 --> 00:06:52,000
+00:06:49,600 --> 00:06:52,100
 I'm here first!
 
 83
-00:06:58,300 --> 00:07:00,700
+00:06:59,020 --> 00:07:00,620
 I won!
 
 84
-00:07:05,600 --> 00:07:07,600
+00:07:06,700 --> 00:07:08,500
 I'm back.
 
 85
@@ -359,11 +359,11 @@ Echo!
 I'm back home!
 
 88
-00:07:23,000 --> 00:07:25,100
+00:07:23,980 --> 00:07:24,980
 Echo!
 
 89
-00:07:28,900 --> 00:07:32,000
+00:07:29,960 --> 00:07:32,489
 First,
 let's put breakfast in a safe place.
 
@@ -575,7 +575,7 @@ You're lucky, you can fly.
 Peter, look!
 
 138
-00:10:17,000 --> 00:10:19,600
+00:10:19,080 --> 00:10:21,700
 Wait for me, I'm coming with you!
 
 139
@@ -803,7 +803,7 @@ Then show me.
 Brace yourself.
 
 192
-00:13:52,000 --> 00:13:54,600
+00:13:52,900 --> 00:13:54,820
 Shh, quiet.
 
 193
@@ -831,7 +831,7 @@ Oh, a bird's nest.
 Maybe they're Piep's.
 
 199
-00:14:18,400 --> 00:14:21,290
+00:14:19,400 --> 00:14:21,290
 They're cute, aren't they?
 
 200
@@ -839,7 +839,7 @@ They're cute, aren't they?
 Sweet. I'm sure they're Piep's.
 
 201
-00:14:25,200 --> 00:14:27,800
+00:14:26,100 --> 00:14:27,700
 The mother, there!
 
 202
@@ -986,7 +986,7 @@ Peter, help me.
 But how?
 
 237
-00:16:11,600 --> 00:16:13,870
+00:16:12,360 --> 00:16:13,760
 Come back!
 
 238
@@ -1144,7 +1144,7 @@ I don't think we'll ever catch her again.
 I have to. I have no other choice.
 
 273
-00:18:25,900 --> 00:18:28,460
+00:18:27,000 --> 00:18:28,460
 Don't jump!
 
 274
@@ -1275,11 +1275,11 @@ Yes, and then the sun went down,
 and the mountains were glowing.
 
 304
-00:21:26,300 --> 00:21:29,300
+00:21:26,300 --> 00:21:29,000
 Yes, nice. But now, guess what I have.
 
 305
-00:21:29,860 --> 00:21:31,272
+00:21:29,040 --> 00:21:31,260
 What? My suitcase?
 
 306
@@ -1345,7 +1345,7 @@ My old dress!
 My favorite dress!
 
 321
-00:22:22,000 --> 00:22:26,200
+00:22:22,800 --> 00:22:25,700
 My old dress! My favorite dress!
 
 322

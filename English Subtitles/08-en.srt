@@ -90,7 +90,7 @@ No, she's still sleeping like a log.
 But Piep, where are you hiding?
 
 23
-00:01:58,200 --> 00:02:01,480
+00:01:59,320 --> 00:02:01,480
 Peter, don't go yet, I'm coming.
 
 24
@@ -226,7 +226,7 @@ Oh, what a pity, that isn't Piep at all.
 So he really is gone.
 
 56
-00:03:59,600 --> 00:04:02,500
+00:04:00,800 --> 00:04:02,565
 Piep, there you are after all!
 
 57
@@ -276,7 +276,7 @@ Heidi!
 Josef, open up!
 
 68
-00:04:50,100 --> 00:04:53,700
+00:04:51,200 --> 00:04:53,380
 Piep, what's the matter?
 
 69
@@ -296,7 +296,7 @@ Stay here.
 Stay!
 
 73
-00:05:08,400 --> 00:05:12,900
+00:05:09,600 --> 00:05:12,700
 Stop! What are you doing with my bird?
 
 74
@@ -329,11 +329,11 @@ send Josef after her.
 Josef!
 
 81
-00:06:40,700 --> 00:06:43,700
+00:06:41,860 --> 00:06:43,600
 There's Dörfli.
 
 82
-00:07:33,000 --> 00:07:36,000
+00:07:34,180 --> 00:07:36,004
 Josef, where did you come from?
 
 83
@@ -363,11 +363,11 @@ I guess you're always tired.
 Come along, let's go back to Grandfather.
 
 89
-00:08:26,600 --> 00:08:29,600
+00:08:27,800 --> 00:08:29,400
 Oh, slow down!
 
 90
-00:08:31,320 --> 00:08:34,460
+00:08:30,140 --> 00:08:33,493
 Tell me,
 did you run away from Peter again?
 
@@ -843,7 +843,7 @@ Go away!
 Gone.
 
 202
-00:14:13,700 --> 00:14:16,560
+00:14:14,920 --> 00:14:16,560
 Stop! Don't fly away!
 
 203
@@ -865,11 +865,11 @@ Come down, let me catch you, you beast!
 Empty. Of course, it's not spring anymore.
 
 207
-00:14:41,700 --> 00:14:45,560
+00:14:41,700 --> 00:14:45,700
 No! Stop! Let go!
 
 208
-00:14:45,600 --> 00:14:49,700
+00:14:47,120 --> 00:14:49,600
 Stop it! Cut it out! Stop!
 
 209
@@ -935,7 +935,7 @@ his appetite, he'd eat them all up.
 It works!
 
 223
-00:16:32,100 --> 00:16:35,000
+00:16:33,260 --> 00:16:34,900
 I hope one comes.
 
 224
@@ -979,7 +979,7 @@ You're right, really.
 It's actually your food, after all.
 
 234
-00:17:29,460 --> 00:17:32,260
+00:17:27,760 --> 00:17:31,231
 Go and eat your grass,
 Schnucki. It's better for you.
 
@@ -1069,7 +1069,7 @@ Won't Peter be amazed when I
 tell him about it tomorrow!
 
 255
-00:18:51,440 --> 00:18:55,140
+00:18:50,200 --> 00:18:54,024
 Your beard's all messy.
 You should see yourself.
 
@@ -1084,7 +1084,7 @@ The main thing is that it tastes good.
 We can always wash our faces.
 
 258
-00:19:13,490 --> 00:19:15,137
+00:19:12,210 --> 00:19:14,130
 At last, it worked!
 
 259
@@ -1112,7 +1112,7 @@ I wanted to catch a little bird.
 Then the trap would have been good enough.
 
 265
-00:19:32,790 --> 00:19:34,496
+00:19:31,130 --> 00:19:32,970
 Stop, stop, stop, hold still!
 
 266
@@ -1120,7 +1120,7 @@ Stop, stop, stop, hold still!
 Dear Josef, good dog! Peter, hello!
 
 267
-00:19:55,700 --> 00:19:59,000
+00:19:56,900 --> 00:19:59,076
 I was in the forest with Grandfather.
 
 268

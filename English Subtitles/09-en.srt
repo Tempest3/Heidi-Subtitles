@@ -200,11 +200,11 @@ I want it to snow even more,
 more and more!
 
 50
-00:03:11,500 --> 00:03:15,400
+00:03:12,700 --> 00:03:15,300
 Soon everything will be white.
 
 51
-00:03:56,800 --> 00:04:00,600
+00:03:57,960 --> 00:04:00,520
 I'm all covered in snow.
 
 52
@@ -224,7 +224,7 @@ Grandfather!
 Have you seen all that snow?
 
 56
-00:04:14,000 --> 00:04:17,400
+00:04:15,200 --> 00:04:16,900
 How beautiful!
 
 57
@@ -275,7 +275,7 @@ There's snow everywhere,
 even up on the trees.
 
 68
-00:05:24,800 --> 00:05:27,000
+00:05:26,000 --> 00:05:27,180
 Why are you rustling?
 
 69
@@ -283,7 +283,7 @@ Why are you rustling?
 Do you want to tell me something?
 
 70
-00:05:41,800 --> 00:05:46,200
+00:05:43,100 --> 00:05:46,218
 Come back into the house,
 Heidi. You'll catch a cold.
 
@@ -327,7 +327,7 @@ I can always try.
 But listen carefully!
 
 80
-00:06:18,880 --> 00:06:19,580
+00:06:17,660 --> 00:06:19,260
 Do you hear anything?
 
 81
@@ -381,11 +381,11 @@ But never mind,
 I can get along without you, Josef.
 
 93
-00:06:56,710 --> 00:06:58,560
+00:06:56,710 --> 00:06:58,710
 Goodbye, Grandfather.
 
 94
-00:06:58,600 --> 00:07:01,600
+00:06:59,520 --> 00:07:01,320
 That child.
 
 95
@@ -405,7 +405,7 @@ At least you're awake for once.
 Hooray!
 
 99
-00:07:35,100 --> 00:07:38,800
+00:07:36,300 --> 00:07:38,947
 I'm going to bury you in snow,
 so that you...
 
@@ -555,7 +555,7 @@ tree as if under a roof.
 The branches protect him.
 
 133
-00:09:50,000 --> 00:09:53,600
+00:09:51,200 --> 00:09:53,760
 Shouldn't I go and get
 him some hay already?
 
@@ -636,7 +636,7 @@ There he is!
 Enjoy it!
 
 152
-00:11:00,300 --> 00:11:05,600
+00:11:01,500 --> 00:11:05,540
 Come on! He's hidden behind another tree.
 
 153
@@ -694,19 +694,19 @@ To Heidi, the snow-covered mountains
 had their own very special magic.
 
 165
-00:12:36,500 --> 00:12:39,100
+00:12:37,700 --> 00:12:39,100
 There, take it.
 
 166
-00:12:48,500 --> 00:12:52,300
+00:12:49,700 --> 00:12:52,100
 I didn't expect that so soon.
 
 167
-00:12:55,500 --> 00:12:58,500
+00:12:56,700 --> 00:12:57,700
 Do you like it?
 
 168
-00:13:04,630 --> 00:13:05,990
+00:13:02,900 --> 00:13:05,990
 Hey, do you want to eat
 it all up by yourself?
 
@@ -822,7 +822,7 @@ Winters in the mountains are very lonely,
 my child. I know that well.
 
 195
-00:15:51,130 --> 00:15:53,370
+00:15:49,970 --> 00:15:53,370
 No, I'm not lonely.
 You and Josef are here, after all.
 
@@ -881,7 +881,7 @@ But he'll melt right away in the hut,
 the poor snowman.
 
 208
-00:16:55,000 --> 00:16:57,800
+00:16:56,200 --> 00:16:57,600
 Go back outside.
 
 209
@@ -1041,7 +1041,7 @@ If it won't go into your head,
 it'll have to go on top of it.
 
 245
-00:19:29,300 --> 00:19:31,700
+00:19:30,440 --> 00:19:31,700
 Haha, I'd like to see that!
 
 246
@@ -1143,7 +1143,7 @@ Good.
 Take care.
 
 270
-00:20:30,000 --> 00:20:32,900
+00:20:31,020 --> 00:20:32,680
 Goodbye!
 
 271
@@ -1151,7 +1151,7 @@ Goodbye!
 Goodbye!
 
 272
-00:20:37,200 --> 00:20:38,140
+00:20:36,200 --> 00:20:38,100
 That was a lovely day.
 
 273
@@ -1240,11 +1240,11 @@ But of course!
 Good, then I'll come and get you.
 
 293
-00:21:29,500 --> 00:21:32,700
+00:21:30,700 --> 00:21:32,520
 What a day this is!
 
 294
-00:21:39,300 --> 00:21:41,900
+00:21:40,500 --> 00:21:42,090
 Today I got invited.
 
 295

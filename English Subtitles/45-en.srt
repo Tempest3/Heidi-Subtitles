@@ -60,7 +60,7 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:01:37,700 --> 00:01:40,600
+00:01:39,100 --> 00:01:40,520
 Hey, Heidi.
 
 17
@@ -235,7 +235,7 @@ and now he's afraid to come home.
 Now I just have to talk Clara into it.
 
 58
-00:04:13,300 --> 00:04:15,800
+00:04:14,500 --> 00:04:15,900
 Good morning, Clara!
 
 59
@@ -444,7 +444,7 @@ Clara, here, put them on!
 Clara!
 
 109
-00:06:03,000 --> 00:06:06,600
+00:06:03,600 --> 00:06:06,500
 Clara! Put on the brake!
 
 110
@@ -508,7 +508,7 @@ Morning, Peter.
 Are you still waiting for a goat?
 
 125
-00:06:51,100 --> 00:06:54,000
+00:06:52,300 --> 00:06:54,020
 I simply can't do it.
 
 126
@@ -777,7 +777,7 @@ Thank you, Peter, that's sweet of you.
 And now the pants go on.
 
 189
-00:09:50,900 --> 00:09:54,300
+00:09:52,100 --> 00:09:54,200
 Peter, we're ready.
 
 190
@@ -934,7 +934,7 @@ Don't overdo it!
 We won't!
 
 227
-00:12:06,660 --> 00:12:08,520
+00:12:04,520 --> 00:12:08,520
 Are you worn out? Don't you want
 to put me down and take a break?
 
@@ -1029,7 +1029,7 @@ He'll need it.
 We're here!
 
 249
-00:13:41,660 --> 00:13:42,380
+00:13:40,500 --> 00:13:42,380
 Simply beautiful.
 
 250
@@ -1037,11 +1037,11 @@ Simply beautiful.
 Yes.
 
 251
-00:13:58,700 --> 00:14:01,700
+00:13:59,900 --> 00:14:01,500
 Catch!
 
 252
-00:14:05,200 --> 00:14:08,560
+00:14:06,600 --> 00:14:08,365
 Stop it, leave the flowers!
 
 253
@@ -1737,12 +1737,12 @@ For the first time, Clara wished for
 nothing more than to be able to walk.
 
 419
-00:22:46,520 --> 00:22:50,646
+00:22:45,860 --> 00:22:50,320
 The next morning, the tears were forgotten,
 and Clara joyfully
 
 420
-00:22:50,646 --> 00:22:55,100
+00:22:50,320 --> 00:22:55,120
 greeted the animals,
 flowers and mountains like old friends.
 

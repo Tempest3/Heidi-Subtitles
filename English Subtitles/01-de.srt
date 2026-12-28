@@ -275,7 +275,7 @@ Heidi, wo bleibst du denn schon wieder?
 Trödel doch nicht so!
 
 66
-00:06:12,280 --> 00:06:14,398
+00:06:11,680 --> 00:06:14,100
 Der Berg ist zu steil, mir ist warm.
 
 67
@@ -624,16 +624,16 @@ Ach, du!
 Da bist du ja wieder.
 
 147
-00:10:54,900 --> 00:10:57,730
+00:10:54,900 --> 00:10:58,660
 Na, fällt dir das Springen auf den Berg
 jetzt etwas leichter nach dem kalten Bad?
 
 148
-00:10:57,770 --> 00:11:00,130
+00:10:58,700 --> 00:10:59,994
 Hey, du Mistvieh!
 
 149
-00:11:00,170 --> 00:11:01,970
+00:11:00,710 --> 00:11:02,000
 Wo bleibst du denn?
 
 150
@@ -681,7 +681,7 @@ Hast du dir wehgetan?
 Nein.
 
 161
-00:11:39,200 --> 00:11:41,000
+00:11:38,800 --> 00:11:41,020
 Jetzt bist du reingefallen.
 
 162
@@ -804,7 +804,7 @@ Das alte Ding kommt jetzt runter.
 Hurra!
 
 190
-00:13:06,740 --> 00:13:07,740
+00:13:06,040 --> 00:13:07,140
 Das auch.
 
 191
@@ -1157,11 +1157,11 @@ Ich hab alles!
 Danke. Schnell wie der Wind.
 
 273
-00:17:38,100 --> 00:17:39,600
+00:17:38,100 --> 00:17:39,460
 Da hinten ist eine Hütte.
 
 274
-00:17:40,050 --> 00:17:41,815
+00:17:39,500 --> 00:17:41,265
 Ich glaube, wir sind schon da.
 
 275
@@ -1417,7 +1417,7 @@ und versuche bitte, mich zu verstehen.
 Es wird gut werden.
 
 333
-00:20:46,290 --> 00:20:47,525
+00:20:45,270 --> 00:20:46,900
 Leb wohl, Tante Dete!
 
 334

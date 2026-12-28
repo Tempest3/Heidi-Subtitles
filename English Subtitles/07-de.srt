@@ -87,7 +87,7 @@ und darauf war sie sehr stolz,
 auf den Fingern pfeifen und Ziegen melken.
 
 22
-00:01:57,700 --> 00:02:01,500
+00:01:58,900 --> 00:02:01,300
 So, Peter, fang deine Tasche auf.
 
 23
@@ -103,7 +103,7 @@ Du hast große Fortschritte gemacht.
 Du kannst sogar landen.
 
 26
-00:02:12,850 --> 00:02:14,690
+00:02:11,700 --> 00:02:13,850
 Jetzt brauchen wir nur noch Milch.
 
 27
@@ -131,7 +131,7 @@ Ich hätte nie gedacht,
 dass du es so schnell lernst.
 
 32
-00:02:32,900 --> 00:02:35,360
+00:02:34,220 --> 00:02:35,360
 Kommst du, um mir zu helfen?
 
 33
@@ -148,7 +148,7 @@ Willst du was abhaben?
 Ich kann mich nicht halten!
 
 36
-00:02:44,000 --> 00:02:49,400
+00:02:46,480 --> 00:02:49,020
 Peter, hilf mir doch! Halt mich fest!
 
 37
@@ -217,7 +217,7 @@ mich daran zu gewöhnen.
 Wind!
 
 51
-00:03:40,100 --> 00:03:43,160
+00:03:40,760 --> 00:03:43,160
 Ich möchte hoch in die Luft,
 wie ein Adler.
 
@@ -244,7 +244,7 @@ Warum versuchst du es nicht auch?
 Es macht wirklich Spaß.
 
 57
-00:04:05,500 --> 00:04:11,400
+00:04:06,780 --> 00:04:11,380
 Da kommt eine Wolke! Was mache ich
 mit der Wolke, Peter? Eine Wolke!
 
@@ -287,7 +287,7 @@ Der hat aber lang gebraucht,
 bis er unten angekommen ist.
 
 67
-00:05:05,100 --> 00:05:08,300
+00:05:06,300 --> 00:05:08,000
 Auf Wiedersehen, Peter!
 
 68
@@ -476,7 +476,7 @@ Ab morgen bleibst du hier.
 Aber das, aber nein, aber...
 
 110
-00:07:14,000 --> 00:07:15,780
+00:07:12,000 --> 00:07:15,620
 Guten Morgen, Piepmatz.
 Wo warst du gestern Nachmittag?
 
@@ -516,7 +516,7 @@ Es weht noch nicht, weil es noch früh ist.
 Da weht bestimmt nichts.
 
 119
-00:08:07,600 --> 00:08:09,700
+00:08:11,780 --> 00:08:13,210
 Da seid ihr ja.
 
 120
@@ -607,7 +607,7 @@ Sie sind doch an mich gewöhnt.
 Ich war doch immer dabei.
 
 141
-00:08:59,700 --> 00:09:03,800
+00:09:00,900 --> 00:09:03,540
 Das wird heute ganz bestimmt nicht...
 
 142
@@ -654,7 +654,7 @@ Kommt ihr her, ihr beiden!
 Beeilt euch mal ein bisschen. Kommt!
 
 152
-00:09:35,200 --> 00:09:39,500
+00:09:36,400 --> 00:09:38,753
 Und dich hab ich auch gemeint, komm her!
 
 153
@@ -680,7 +680,7 @@ Endlich! Und ihr auch! Hierher!
 Nicht auseinander!
 
 158
-00:10:26,200 --> 00:10:30,400
+00:10:27,740 --> 00:10:30,200
 Hier entlang, Schnucki, bleib doch hier!
 
 159
@@ -903,12 +903,12 @@ Du wirst es nicht richtig machen.
 Warum?
 
 209
-00:13:11,920 --> 00:13:14,860
+00:13:11,920 --> 00:13:14,920
 Jedes kleine Kind kann doch
 in der Milch rumrühren.
 
 210
-00:13:14,900 --> 00:13:18,640
+00:13:16,100 --> 00:13:18,640
 Ich beweise es dir.
 Gib mir deinen Stock, bitte.
 
@@ -984,7 +984,7 @@ Ich brauch dich wirklich nicht.
 Bist du es, Großvater?
 
 228
-00:15:07,500 --> 00:15:09,450
+00:15:08,680 --> 00:15:09,450
 War wohl nichts.
 
 229
@@ -1052,7 +1052,7 @@ Ach, Schnucki, Schnucki,
 was bist du doch für ein liebes Tierchen.
 
 244
-00:16:59,900 --> 00:17:11,100
+00:17:01,320 --> 00:17:05,740
 Schnucki! Schnucki! Schnucki!
 
 245
@@ -1113,7 +1113,7 @@ Möglich, aber der Almöhi hat gesagt,
 ich soll es tun, wenn sie wegläuft.
 
 258
-00:18:20,500 --> 00:18:24,700
+00:18:21,700 --> 00:18:24,140
 Oh nein!
 
 259
@@ -1252,7 +1252,7 @@ aber keinen Käse ohne Ziegen.
 Die Rechnung geht beinahe auf.
 
 289
-00:20:52,200 --> 00:20:56,300
+00:20:53,400 --> 00:20:56,020
 Peter, geh nicht vorbei, komm her!
 
 290
@@ -1265,7 +1265,7 @@ Nein, du sollst nicht
 immer in den Rock beißen!
 
 292
-00:21:07,090 --> 00:21:08,170
+00:21:05,570 --> 00:21:07,900
 Das gilt auch für dich, Schnucki.
 
 293

@@ -60,7 +60,7 @@ need to be happy ♪</i>
 <i>♪ come back again ♪</i>
 
 16
-00:02:16,000 --> 00:02:18,660
+00:02:17,260 --> 00:02:18,660
 Geißlein, please stay here.
 
 17
@@ -795,7 +795,7 @@ Thank you.
 You're welcome.
 
 189
-00:11:27,200 --> 00:11:31,200
+00:11:28,380 --> 00:11:31,000
 Sebastian! Sebastian, I'm hungry!
 
 190
@@ -919,7 +919,7 @@ For Clara, she throws us
 away like an old scooter.
 
 219
-00:13:41,360 --> 00:13:42,220
+00:13:39,860 --> 00:13:42,220
 "Dear Clara, I hope you're well.
 
 220
@@ -1539,12 +1539,12 @@ She's my friend, you see.
 Don't cry.
 
 362
-00:19:58,800 --> 00:20:02,388
+00:19:58,800 --> 00:20:02,360
 I'm already curious to hear
 everything you'll have to tell.
 
 363
-00:20:03,590 --> 00:20:05,884
+00:20:02,400 --> 00:20:04,694
 I like you much better this way, Clara.
 
 364

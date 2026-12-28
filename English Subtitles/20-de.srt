@@ -439,7 +439,7 @@ Bitte setz dich.
 Hm?
 
 103
-00:05:43,000 --> 00:05:48,200
+00:05:46,700 --> 00:05:48,760
 Ein ganzer Korb voller weißer Brötchen!
 
 104
@@ -659,7 +659,7 @@ Heidi soll mich Peter nennen.
 Peter!
 
 153
-00:08:50,900 --> 00:08:54,600
+00:08:52,100 --> 00:08:54,460
 Oh, wo bin ich denn hier?
 
 154
@@ -738,7 +738,7 @@ Bringen Sie bitte sofort dieses
 unerhörte Kind ins Bett!
 
 172
-00:10:48,600 --> 00:10:51,800
+00:10:49,800 --> 00:10:51,506
 Piep, piep, piep, piep, komm!
 
 173
@@ -746,11 +746,11 @@ Piep, piep, piep, piep, komm!
 Aua! Au!
 
 174
-00:11:09,200 --> 00:11:11,160
+00:11:09,200 --> 00:11:11,300
 Wo bin ich denn hier?
 
 175
-00:11:11,200 --> 00:11:13,260
+00:11:12,100 --> 00:11:13,260
 Ach so, in Frankfurt.
 
 176
@@ -773,7 +773,7 @@ Dahinter könnte das Fenster sein,
 aber warum hängen die das zu?
 
 180
-00:11:59,920 --> 00:12:01,038
+00:11:58,940 --> 00:12:00,400
 Ich schaff's schon.
 
 181
@@ -793,7 +793,7 @@ Ich muss doch sehen, ob es heute regnet.
 Ich möchte bitte wieder nach Hause.
 
 185
-00:13:28,100 --> 00:13:33,560
+00:13:29,120 --> 00:13:33,560
 Schnuckilein, Josef, Peter,
 Großvater, ich möchte nach Hause.
 
@@ -807,7 +807,7 @@ Bärli, Schwänli, Großmutter, Peter,
 holt mich doch bitte, kommt, holt mich.
 
 188
-00:13:44,200 --> 00:13:48,100
+00:13:45,400 --> 00:13:47,600
 Großvater, Peter, ich bin da!
 
 189
@@ -820,7 +820,7 @@ ich kann nicht mehr anhalten!
 Peter, Schnuckilein, warte!
 
 191
-00:14:12,200 --> 00:14:15,400
+00:14:13,400 --> 00:14:15,000
 Au, mein Kopf.
 
 192
@@ -1097,7 +1097,7 @@ Rottenmeier dich nicht erwischt.
 Ja, das mache ich.
 
 255
-00:17:53,800 --> 00:17:56,600
+00:17:55,020 --> 00:17:56,500
 Sebastian, Sebastian!
 
 256
@@ -1203,7 +1203,7 @@ Ich möchte so gern die Sonne sehen.
 Einen kleinen Moment, ja?
 
 280
-00:19:14,970 --> 00:19:15,430
+00:19:12,530 --> 00:19:14,000
 Oh, danke.
 
 281

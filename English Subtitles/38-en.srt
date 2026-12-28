@@ -146,7 +146,7 @@ She wanted Grandfather to be pleased with
 her when he came home in the evening.
 
 35
-00:02:51,000 --> 00:02:55,300
+00:02:52,200 --> 00:02:55,140
 I'm glad that you're back.
 
 36
@@ -166,11 +166,11 @@ All for you, Grandfather.
 Wait!
 
 40
-00:03:47,800 --> 00:03:49,680
+00:03:47,800 --> 00:03:49,040
 Did you know, Geißlein,
 
 41
-00:03:49,720 --> 00:03:50,920
+00:03:49,080 --> 00:03:50,920
 that we're not staying
 at home this winter?
 
@@ -371,7 +371,7 @@ Come in!
 Uh, yes, I'm coming.
 
 88
-00:06:34,400 --> 00:06:37,580
+00:06:35,560 --> 00:06:37,580
 This is your stable, Geißlein.
 
 89
@@ -797,11 +797,11 @@ put this around you.
 Thank you, Alm-Öhi.
 
 187
-00:11:49,430 --> 00:11:50,430
+00:11:49,430 --> 00:11:49,660
 See you tomorrow!
 
 188
-00:11:50,600 --> 00:11:52,300
+00:11:49,700 --> 00:11:52,200
 And no new excuse.
 
 189

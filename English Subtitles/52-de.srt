@@ -59,11 +59,11 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:32,200 --> 00:01:42,600
+00:01:32,200 --> 00:01:41,960
 Eins, zwei, eins, zwei, eins, zwei, eins.
 
 17
-00:01:43,700 --> 00:01:44,280
+00:01:42,000 --> 00:01:44,280
 Nur noch ein ganz kleines Stück.
 
 18
@@ -148,7 +148,7 @@ Ich hätte das längst jedem erzählt.
 Du bist ja auch eine Tratschtante.
 
 36
-00:02:33,100 --> 00:02:34,800
+00:02:31,880 --> 00:02:34,800
 Haha, ich und eine Tratschtante,
 da lachen ja die Hühner.
 
@@ -361,7 +361,7 @@ Hoffentlich,
 hoffentlich behältst du recht, Brigitte.
 
 84
-00:05:02,600 --> 00:05:06,200
+00:05:03,660 --> 00:05:06,000
 Herzlich willkommen! Guten Tag!
 
 85
@@ -495,7 +495,7 @@ Mein Vater ist mitgekommen.
 Guten Tag.
 
 116
-00:06:17,500 --> 00:06:20,260
+00:06:18,640 --> 00:06:20,260
 Meinst du, wir sollen es jetzt machen?
 
 117
@@ -683,11 +683,11 @@ Ich habe Angst, Brigitte, ich habe Angst,
 dass sie Heidi mitnehmen.
 
 159
-00:08:33,130 --> 00:08:34,660
+00:08:33,130 --> 00:08:35,071
 Frag sie, sie läuft auf uns zu.
 
 160
-00:08:34,700 --> 00:08:38,160
+00:08:35,380 --> 00:08:38,160
 Ich bin gleich wieder zurück.
 Guten Tag, Großmutter.
 
@@ -1189,11 +1189,11 @@ Ich lese nicht gern.
 Auf Wiedersehen.
 
 275
-00:15:22,400 --> 00:15:23,760
+00:15:22,400 --> 00:15:23,900
 Auf Wiedersehen.
 
 276
-00:15:23,800 --> 00:15:27,800
+00:15:25,060 --> 00:15:27,707
 Vergesst nicht zu schreiben.
 Auf Wiedersehen.
 
@@ -1210,11 +1210,11 @@ Im nächsten Jahr komme ich wieder!
 Leb wohl, Klara! Auf Wiedersehen!
 
 280
-00:15:44,800 --> 00:15:48,200
+00:15:44,800 --> 00:15:47,760
 Leb wohl, Heidi! Auf Wiedersehen, Peter!
 
 281
-00:15:48,600 --> 00:15:50,800
+00:15:47,800 --> 00:15:50,000
 Auf Wiedersehen, Klara!
 
 282
@@ -1298,7 +1298,7 @@ Sie haben nichts mehr dagegen?
 Nichts.
 
 300
-00:18:34,200 --> 00:18:37,400
+00:18:35,400 --> 00:18:37,300
 Was siehst du denn da draußen?
 
 301
@@ -1381,11 +1381,11 @@ Hallo, Eisenbahn, bring uns die Klara!
 Hallo, Eisenbahn, bring uns die Klara!
 
 320
-00:20:30,600 --> 00:20:32,800
+00:20:31,800 --> 00:20:33,400
 Klara!
 
 321
-00:21:14,800 --> 00:21:17,760
+00:21:15,980 --> 00:21:17,760
 Noch war es nicht so weit.
 
 322

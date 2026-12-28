@@ -1006,20 +1006,20 @@ What do you say we go for one more
 long walk tomorrow, as a farewell?
 
 239
-00:11:50,900 --> 00:11:54,500
+00:11:51,900 --> 00:11:54,841
 There's an angler sitting
 on the bank of the Main.
 
 240
-00:12:00,400 --> 00:12:02,500
+00:12:01,300 --> 00:12:02,400
 Thank you.
 
 241
-00:12:55,800 --> 00:12:58,700
+00:12:56,700 --> 00:12:58,600
 Here they come!
 
 242
-00:13:03,100 --> 00:13:08,300
+00:13:04,300 --> 00:13:08,200
 A real bride at a real wedding.
 
 243
@@ -1049,7 +1049,7 @@ Yes, of course, at home in the mountains,
 but it was quite different.
 
 249
-00:13:55,600 --> 00:14:00,470
+00:13:56,500 --> 00:14:00,470
 Why don't we all go home
 together and play wedding?
 
@@ -1146,7 +1146,7 @@ If they're our guests,
 we have to say hello to them.
 
 272
-00:15:13,000 --> 00:15:15,860
+00:15:14,180 --> 00:15:15,900
 Congratulations, Clara!
 
 273
@@ -1154,7 +1154,7 @@ Congratulations, Clara!
 All the very best to the bride!
 
 274
-00:15:35,830 --> 00:15:38,183
+00:15:34,690 --> 00:15:37,043
 Musicians, come on, strike up a dance!
 
 275
@@ -1181,7 +1181,7 @@ Johann, I'm afraid it's
 time for the two of us now.
 
 280
-00:17:51,600 --> 00:17:55,100
+00:17:52,600 --> 00:17:55,000
 Dancing is so much fun, Clara.
 
 281
@@ -1213,7 +1213,7 @@ No, don't leave!
 Grandmother, don't leave! Stay with us!
 
 288
-00:18:40,600 --> 00:18:48,560
+00:18:41,760 --> 00:18:48,080
 Grandmother, Grandmother, stay here!
 Please don't leave! No! Grandmother!
 
@@ -1234,11 +1234,11 @@ And tell Clara that I'm very, very sorry.
 Goodbye! Please come back!
 
 293
-00:19:05,330 --> 00:19:06,918
+00:19:02,630 --> 00:19:04,810
 Goodbye, my child.
 
 294
-00:19:48,400 --> 00:19:50,730
+00:19:49,400 --> 00:19:50,740
 Ah, it's you, Tinette.
 
 295

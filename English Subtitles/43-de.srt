@@ -59,7 +59,7 @@
 <i>♪ komm doch wieder zurück ♪</i>
 
 16
-00:01:30,500 --> 00:01:35,000
+00:01:31,980 --> 00:01:34,720
 Heidi? Heidi, wach doch auf!
 
 17
@@ -143,7 +143,7 @@ Hältst du ihn bitte einen Moment fest?
 Ja, wird es gehen?
 
 36
-00:02:45,300 --> 00:02:47,700
+00:02:48,500 --> 00:02:50,800
 Klara! Was ist denn, Klara?
 
 37
@@ -509,7 +509,7 @@ Wir sollten frühstücken, Kinder.
 Adelheid, du bitte auch.
 
 123
-00:06:34,400 --> 00:06:37,760
+00:06:35,600 --> 00:06:37,620
 Hast du ihr Gesicht gesehen?
 
 124
@@ -517,7 +517,7 @@ Hast du ihr Gesicht gesehen?
 Ja.
 
 125
-00:06:40,240 --> 00:06:42,181
+00:06:39,300 --> 00:06:41,241
 Kommst du auch frühstücken?
 
 126
@@ -1275,7 +1275,7 @@ Ich möchte es so gern sehen.
 Dann wirst du es auch sehen.
 
 302
-00:18:31,280 --> 00:18:31,740
+00:18:29,720 --> 00:18:31,740
 Das ist mein Bett, Klara.
 
 303
@@ -1566,12 +1566,12 @@ Schön.
 Ganz nach Ihrem Wunsch.
 
 369
-00:20:58,390 --> 00:21:01,960
+00:20:58,390 --> 00:21:02,508
 Aber ich mache Sie dafür verantwortlich,
 falls dem Kind etwas zustößt.
 
 370
-00:21:02,000 --> 00:21:04,620
+00:21:03,200 --> 00:21:04,620
 Du kannst bleiben, Klara.
 
 371
@@ -1632,7 +1632,7 @@ Ja.
 Auf geht's.
 
 384
-00:21:38,800 --> 00:21:42,300
+00:21:40,000 --> 00:21:42,100
 Hallo, Peter!
 
 385
